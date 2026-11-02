@@ -1,0 +1,1211 @@
+<title>Lezzet Diyarı</title>
+<style>
+@font-face {
+  font-family: 'Alegreya SC';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya SC';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya SC';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f2.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya SC';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f3.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/f4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/f5.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f6.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f8.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f9.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f10.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f11.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f12.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f13.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+/* Layout: tek sütunlu telefon uygulaması: yapışkan karakter çubuğu, kayan sahne, sabit alt menü. Tek tema: gece mutfağı. */
+:root{
+  color-scheme: dark;
+  --bg:#121319; --panel:#1b1c25; --panel2:#232532; --line:#323549;
+  --ink:#ede6d4; --muted:#a39f93; --gold:#e3b04b; --hp:#e0604a; --xp:#5fb8a8;
+  --good:#86c77e; --bad:#e6705a;
+  --dT:#82addf; --dL:#e09a6c; --dD:#8fcf87; --dK:#c6a9e3; --dG:#d4c88e;
+  --f-display:"Alegreya SC", Georgia, "Times New Roman", serif;
+  --f-body:"Alegreya Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5;-webkit-tap-highlight-color:transparent}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--panel)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+h1,h2,h3{font-family:var(--f-display);font-weight:700;text-wrap:balance;margin:0;letter-spacing:.01em}
+p{margin:0}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+
+#hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--panel);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hrow{max-width:560px;margin:0 auto;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}
+.lvl{width:44px;height:44px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:var(--f-mono);font-weight:700;color:var(--gold);font-size:17px;line-height:1}
+.lvl small{display:block;font-size:9px;letter-spacing:.08em;color:var(--muted);margin-top:-12px}
+.bars{display:grid;gap:5px;min-width:0}
+.bar{position:relative;height:14px;background:var(--panel2);border-radius:3px;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:3px;transition:width .4s ease}
+.bar.hp i{background:var(--hp)} .bar.xp i{background:var(--xp)}
+.bar span{position:relative;display:block;font-family:var(--f-mono);font-size:10px;line-height:14px;padding-left:6px;color:var(--ink);text-shadow:0 1px 2px #000}
+.purse{text-align:right;font-family:var(--f-mono);font-size:13px;line-height:1.35;color:var(--gold)}
+.purse div:nth-child(2){color:var(--muted)}
+
+main{max-width:560px;margin:0 auto;padding-block:18px 110px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:18px}
+main > *{min-width:0}
+
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--panel);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
+nav .in{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
+nav button{background:none;border:0;padding:9px 2px 10px;display:grid;justify-items:center;gap:2px;color:var(--muted);font-size:11.5px;letter-spacing:.02em}
+nav button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+nav button.on{color:var(--gold)}
+nav button .dot{width:6px;height:6px;border-radius:50%;background:var(--hp);position:absolute;margin-left:18px}
+
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.sec{display:grid;gap:10px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;display:grid;gap:12px}
+.scene{border-left:3px solid var(--gold);padding:2px 0 2px 14px;color:var(--ink);font-size:16.5px;font-style:italic}
+.muted{color:var(--muted)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.spread{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+
+.btn{background:var(--gold);color:#1a1408;border:0;border-radius:8px;padding:12px 18px;font-weight:700;font-size:16px;min-height:48px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.small{min-height:36px;padding:6px 12px;font-size:14px}
+.btn.wide{width:100%}
+.btn:disabled{opacity:.4;cursor:default}
+
+.dom{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:4px;border:1px solid currentColor}
+.dom-T{color:var(--dT)} .dom-L{color:var(--dL)} .dom-D{color:var(--dD)} .dom-K{color:var(--dK)} .dom-G{color:var(--dG)}
+.dom.lv{color:var(--gold);border-style:dashed}
+.region.next{border-color:var(--gold)}
+.points b,.steps b{color:var(--gold);font-weight:700}
+
+.qtext{font-size:17.5px;font-weight:500;line-height:1.45}
+.opts{display:grid;gap:8px}
+.opt{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;text-align:left;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:12px;min-height:48px;font-size:15.5px;line-height:1.4}
+.opt .key{font-family:var(--f-mono);font-weight:700;color:var(--gold);font-size:14px;line-height:22px}
+.opt:not(:disabled):active{border-color:var(--gold)}
+.opt.right{border-color:var(--good);background:color-mix(in srgb,var(--good) 16%,var(--panel2))}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 16%,var(--panel2))}
+.opt.dim{opacity:.5}
+.opt.gone{opacity:.25;text-decoration:line-through}
+.opt:disabled{cursor:default}
+.explain{border-radius:8px;padding:12px 14px;font-size:15px;background:var(--panel2);border-left:3px solid var(--good)}
+.explain.no{border-left-color:var(--bad)}
+.explain b{display:block;font-family:var(--f-display);font-size:17px;margin-bottom:2px}
+
+.mon{display:grid;grid-template-columns:72px 1fr;gap:14px;align-items:center}
+.mon .face{font-size:52px;line-height:72px;text-align:center;background:var(--panel2);border-radius:10px;border:1px solid var(--line)}
+.mon.hit .face{animation:shake .35s}
+.pips{display:flex;gap:5px;margin-top:6px}
+.pips i{width:18px;height:10px;border-radius:2px;background:var(--hp)}
+.pips i.off{background:var(--panel2);border:1px solid var(--line)}
+@keyframes shake{0%,100%{transform:none}25%{transform:translateX(-6px) rotate(-4deg)}75%{transform:translateX(6px) rotate(4deg)}}
+.log{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);display:grid;gap:2px}
+.log div:last-child{color:var(--ink)}
+
+.region{display:grid;gap:8px;padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--panel)}
+.region .spread h3{font-size:19px}
+.region .desc{font-size:14.5px;color:var(--muted)}
+
+.tasks{display:grid;gap:8px}
+.task{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;font-size:15px}
+.task .box{width:20px;height:20px;border:2px solid var(--line);border-radius:4px;display:grid;place-items:center;color:var(--good);font-weight:700;font-size:14px}
+.task.done .box{border-color:var(--good)}
+.task.done .t{color:var(--muted);text-decoration:line-through}
+.task .r{font-family:var(--f-mono);font-size:12px;color:var(--gold)}
+
+.mast{display:grid;gap:8px}
+.mrow{display:grid;grid-template-columns:96px 1fr 44px;gap:10px;align-items:center;font-size:14px}
+.mrow .track{height:8px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.mrow .track i{display:block;height:100%;border-radius:4px}
+
+.card{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:14px;display:grid;gap:6px;text-align:left;width:100%}
+.card h3{font-size:18px}
+.card .b{font-size:15.5px}
+.card.closed .b{display:none}
+.card .seen{font-size:12px;color:var(--muted)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{background:transparent;border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:14px;color:var(--muted)}
+.chip.on{border-color:var(--gold);color:var(--gold)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.tabs button{background:none;border:0;padding:10px;color:var(--muted);font-weight:500}
+.tabs button.on{background:var(--panel2);color:var(--gold)}
+
+.points{margin:0;padding-left:20px;display:grid;gap:8px;font-size:16px}
+.tip{background:color-mix(in srgb,var(--gold) 12%,var(--panel));border:1px solid color-mix(in srgb,var(--gold) 40%,var(--line));border-radius:8px;padding:12px 14px;font-size:15px}
+.tip b{color:var(--gold)}
+.steps{display:grid;gap:8px;font-size:15.5px}
+.steps p{padding-left:12px;border-left:2px solid var(--xp)}
+.stepper{display:flex;gap:6px}
+.stepper i{flex:1;height:4px;border-radius:2px;background:var(--panel2)}
+.stepper i.on{background:var(--gold)}
+
+.timer{height:8px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.timer i{display:block;height:100%;background:var(--gold);transition:width 1s linear}
+.timer.low i{background:var(--hp)}
+.big{font-family:var(--f-mono);font-size:34px;font-weight:700;color:var(--gold);line-height:1}
+
+.classes{display:grid;gap:10px}
+.cls{text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;display:grid;gap:4px}
+.cls.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.cls b{font-family:var(--f-display);font-size:18px}
+input[type=text]{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:12px;color:var(--ink);font:inherit;font-size:17px}
+.title-xl{font-size:40px;line-height:1.05;color:var(--gold)}
+.reward{display:flex;gap:16px;flex-wrap:wrap;font-family:var(--f-mono);font-size:15px}
+.reward span{color:var(--gold)}
+
+#toasts{position:fixed;left:0;right:0;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:20;display:grid;justify-items:center;gap:6px;pointer-events:none;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.toast{background:var(--ink);color:var(--bg);border-radius:8px;padding:9px 14px;font-weight:700;font-size:14.5px;max-width:520px;animation:pop .25s ease-out}
+@keyframes pop{from{transform:translateY(8px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<header id="hdr" hidden></header>
+<main id="app"></main>
+<nav id="nav" hidden><div class="in">
+  <button data-act="nav" data-v="kamp" aria-label="Han"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 20l6-14 6 14M9.5 20l2.5-5 2.5 5"/></svg>Han</button>
+  <button data-act="nav" data-v="gorev" aria-label="Görev"><svg viewBox="0 0 24 24"><path d="M7 3h10v18l-5-3-5 3z"/><path d="M10 8h4M10 11h4"/></svg>Görev</button>
+  <button data-act="nav" data-v="zindan" aria-label="Mahzen"><svg viewBox="0 0 24 24"><path d="M5 19L16 8M14 6l4 4M4 20l3-1-2-2zM19 5l-2 0 2 2z"/><path d="M19 19L8 8M10 6L6 10"/></svg>Mahzen</button>
+  <button data-act="nav" data-v="duello" aria-label="Yarış"><svg viewBox="0 0 24 24"><path d="M13 2L5 14h6l-1 8 8-12h-6z"/></svg>Yarış</button>
+  <button data-act="nav" data-v="kutuphane" aria-label="Defter"><svg viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 012 2v13a2 2 0 00-2-2H4zM20 5h-6a2 2 0 00-2 2v13a2 2 0 012-2h6z"/></svg>Defter</button>
+</div></nav>
+<div id="toasts" aria-live="polite"></div>
+
+<script>
+/* ============ İÇERİK ============ */
+const DOM={T:{n:"Mutfak Temelleri",c:"var(--dT)"},L:{n:"Lezzet ve Teknik",c:"var(--dL)"},D:{n:"Dünya Mutfakları",c:"var(--dD)"},K:{n:"Kokteyl ve Bar",c:"var(--dK)"},G:{n:"Genel",c:"var(--dG)"}};
+const TIERS={1:{n:"Çırak",d:"Temel"},2:{n:"Kalfa",d:"Orta"},3:{n:"Usta",d:"İleri"}};
+
+// Dersler: temelden ileriye sıralı. lv = rütbe (1 Çırak, 2 Kalfa, 3 Usta)
+const LESSONS=[
+/* ---------- RÜTBE 1 · ÇIRAK ---------- */
+{d:"T",lv:1,title:"Mutfakta Hijyen ve Güvenlik",tags:["hijyen"],points:[
+"Bakteriler en hızlı yaklaşık 5°C ile 60°C arasında çoğalır. Buna <b>tehlike bölgesi</b> denir. Soğuk yiyecek 5°C'nin altında, sıcak yiyecek 60°C'nin üstünde tutulur.",
+"Pişmiş yemek oda sıcaklığında 2 saatten fazla bekletilmez. Hızlı soğutmak için sığ kaplara bölünür ve sonra buzdolabına konur.",
+"<b>Çapraz bulaşma</b>, çiğ etteki mikropların bıçak, tahta veya el yoluyla hazır yiyeceğe geçmesidir. Çiğ et ve sebze için ayrı tahta kullanılır. Yaygın renk kodu: kırmızı çiğ et, sarı tavuk, mavi balık, yeşil sebze ve meyve.",
+"Eller sabunla en az 20 saniye yıkanır. Çiğ ete dokunduktan sonra, çöpe dokunduktan sonra ve tuvaletten sonra mutlaka yıkanır.",
+"Donmuş et buzdolabında, soğuk akan suyun altında veya mikrodalgada çözülür. Tezgâhta çözdürülmez.",
+"Kızgın yağ tutuşursa üstüne asla su dökülmez. Ocak kapatılır ve tencerenin kapağı kapatılarak alev boğulur."],
+tip:"Bir soruda 'çiğ tavuk' ve 'salata' aynı cümlede geçiyorsa cevap neredeyse her zaman çapraz bulaşmayı önlemekle ilgilidir.",
+ex:{q:"Akşam yemeğinden kalan büyük bir tencere nohut yemeği var. Yemek hâlâ sıcak. En güvenli saklama yöntemi hangisi?",o:["Tencereyi sabaha kadar ocağın üstünde soğumaya bırakmak","Yemeği sığ kaplara bölüp kısa sürede buzdolabına koymak","Sıcak tencereyi kapağı kapalı hâlde doğrudan derin dondurucuya koymak","Ertesi gün iyice kaynatacağın için nasıl saklandığını önemsememek"],a:1,steps:[
+"Sorun ne? Büyük ve sıcak bir tencere, tehlike bölgesinde (5–60°C) uzun süre kalır. Ortası saatlerce ılık kalabilir.",
+"Ocakta bırakmak tam olarak bu riski yaratır. Tekrar kaynatmak da güvenli değildir, çünkü bazı bakterilerin ürettiği toksinler ısıya dayanıklıdır.",
+"Derin dondurucuya koymak yemeği çok yavaş soğutur ve dondurucudaki diğer yiyecekleri ısıtır.",
+"Doğru yol: yemeği sığ kaplara böl ve en geç 2 saat içinde buzdolabına koy. Cevap B."]}},
+
+{d:"T",lv:1,title:"Bıçak Teknikleri ve Mise en Place",tags:["bicak"],points:[
+"<b>Mise en place</b> Fransızcada 'her şey yerli yerinde' demektir. Pişirmeye başlamadan önce tüm malzemeler yıkanır, doğranır, ölçülür ve kaplara konur.",
+"Bıçak, sap ile bıçak ağzının birleştiği yerden baş parmak ve işaret parmağıyla kavranır. Buna <b>çimdik tutuşu</b> (pinch grip) denir ve en çok kontrolü bu tutuş verir.",
+"Diğer el <b>pençe</b> şeklinde tutulur. Parmak uçları içe kıvrılır ve bıçak boğumlara yaslanır. Böylece parmak ucu kesilmez.",
+"Temel kesimler: <b>julienne</b> kibrit çöpü inceliğinde ince uzun çubuktur. <b>Brunoise</b> yaklaşık 3 mm'lik minik küptür ve julienne'in çaprazlama doğranmasıyla elde edilir. <b>Chiffonade</b> fesleğen gibi yaprakların rulo yapılıp ince şerit kesilmesidir.",
+"Kör bıçak keskin bıçaktan daha tehlikelidir, çünkü daha çok güç gerektirir ve kayar. <b>Masat</b> (honing steel) ağzı düzeltir, <b>bileği taşı</b> ise ağzı gerçekten bileyler.",
+"Aynı boyutta doğranan parçalar aynı sürede pişer. Bu yüzden düzgün doğramak sadece görüntü için değil, eşit pişme için de önemlidir."],
+tip:"'Hangisi aynı sürede pişmeyi sağlar?' sorusunun cevabı genellikle 'eşit boyutta doğramak'tır.",
+ex:{q:"Bir sote tarifinde havuç, kabak ve soğan birlikte pişecek. Havuçlar her seferinde çiğ kalırken kabaklar dağılıyor. En iyi çözüm hangisi?",o:["Ateşi en yükseğe almak","Havucu daha küçük, kabağı daha büyük doğramak veya havucu tavaya önce eklemek","Bütün sebzeleri haşlayıp ezmek","Tavaya daha çok yağ koymak"],a:1,steps:[
+"Teşhis: sebzelerin pişme süreleri farklı. Havuç sert ve yoğundur, kabak ise sulu ve yumuşaktır.",
+"Ateşi yükseltmek dışını yakar ama havucun içini pişirmez. Yağ eklemek de pişme süresini değiştirmez.",
+"Çözüm iki yoldan biri: sert sebzeyi daha küçük doğra veya tavaya önce ekle. Mise en place sırasında bu planlanır.",
+"Cevap B. Sert sebzeler önce veya küçük, yumuşak sebzeler sonra veya büyük."]}},
+
+{d:"L",lv:1,title:"Lezzetin Temelleri",tags:["tat"],points:[
+"Dilimiz beş temel tadı algılar: <b>tatlı, tuzlu, ekşi, acı (kekre) ve umami</b>. Umami 'et suyu lezzeti' gibi düşünülebilir. Domateste, peynirde, mantarda ve soya sosunda bolca bulunur.",
+"Biberin yakıcılığı aslında bir tat değil, bir acı (ağrı) hissidir. Bunu kapsaisin adlı madde yaratır.",
+"İyi yemeğin dört direği: <b>tuz</b> lezzeti açar, <b>yağ</b> aromayı taşır, <b>asit</b> (limon, sirke) yemeği canlandırır, <b>ısı</b> dokuyu ve lezzeti dönüştürür.",
+"Bir yemek 'bir şeyi eksik ama ne?' dedirtiyorsa çoğunlukla ya tuz ya da asit eksiktir. Önce bir tutam tuz, sonra birkaç damla limon dene.",
+"Çok tuzlu bir yemeği asitle tam düzeltemezsin, ama biraz dengeleyebilirsin. En iyi çözüm tuzsuz malzeme veya sıvı ekleyerek seyreltmektir.",
+"Pişirirken sık sık tat al. Tuz pişirmenin başında ve sonunda azar azar eklenir. Sonda bir kerede fazla tuz atmak kolayca hataya yol açar."],
+tip:"Yemek 'düz', 'yavan' veya 'ağır' geliyorsa ilk aday asittir. 'Tatsız' geliyorsa ilk aday tuzdur.",
+ex:{q:"Kremalı mantar çorban lezzetli ama ağır ve yavan geliyor. Tuzu yeterli. Ne eklemelisin?",o:["Biraz daha krema","Birkaç damla limon suyu veya bir kaşık beyaz şarap","Bir kaşık şeker","Daha fazla tuz"],a:1,steps:[
+"Teşhis: tuz yeterli, sorun 'ağırlık'. Kremanın yağı ağızda kaplayıcı bir his bırakıyor.",
+"Daha çok krema yağı artırır ve sorunu büyütür. Şeker çorbayı tatlandırır ama canlandırmaz. Tuz zaten yeterli.",
+"Asit yağın ağırlığını keser ve diğer lezzetleri öne çıkarır. Dört direkten eksik olan asit.",
+"Cevap B: birkaç damla limon veya biraz beyaz şarap."]}},
+
+{d:"T",lv:1,title:"Temel Pişirme Yöntemleri",tags:["yontem"],points:[
+"<b>Kuru ısı</b> yöntemleri suyu değil sıcak havayı, yağı veya metali kullanır: sote, tavada kızartma, derin yağda kızartma, ızgara, fırında kızartma. Dışta kızarma ve çıtırlık sağlar.",
+"<b>Nemli ısı</b> yöntemleri su veya buhar kullanır: haşlama (kaynama), poşe etme (yaklaşık 70–80°C, kaynamadan hafif fokurdama), buğulama. Kızarma olmaz, ama yumuşak ve nemli sonuç verir.",
+"<b>Kombine</b> yöntemler ikisini birleştirir. <b>Braise</b> (yahni usulü) etin önce kızartılıp sonra az sıvıda, kapalı kapta, düşük ısıda uzun süre pişirilmesidir.",
+"Sert ve bağ dokusu bol kesimler (incik, gerdan, kol) uzun ve nemli pişirmeyle yumuşar, çünkü kolajen jelatine dönüşür. Yumuşak kesimler (bonfile, antrikot) hızlı ve kuru ısıda pişirilir.",
+"Sotede tava önceden ısıtılır ve tava kalabalık yapılmaz. Kalabalık tavada malzeme buhar salar ve kızaracağına haşlanır.",
+"<b>Haşlayıp şoklamak</b> (blanşe): yeşil sebze kaynar tuzlu suda kısa süre pişirilir ve hemen buzlu suya alınır. Renk parlak yeşil kalır ve doku diri olur."],
+tip:"'Sert kesim' görürsen braise veya güveç, 'yumuşak kesim' görürsen ızgara veya tava düşün.",
+ex:{q:"Elinde 1,5 kg dana incik var ve akşama yumuşacık bir yemek istiyorsun. Hangi yöntemi seçersin?",o:["Yüksek ateşte 4 dakika ızgara","Önce kızartıp sonra az sıvıyla kapalı tencerede kısık ateşte 2,5–3 saat pişirmek","Kaynar suda 10 dakika haşlamak","Dilimleyip sote etmek"],a:1,steps:[
+"Kesimi tanı: incik çok çalışan bir kastır, bol kolajen ve bağ dokusu içerir.",
+"Hızlı yöntemler (ızgara, sote) kolajeni çözecek kadar zaman tanımaz. Et lastik gibi kalır. 10 dakika haşlamak da yetmez.",
+"Kolajen, nemli ortamda ve düşük ısıda saatler içinde jelatine dönüşür. Önce kızartmak Maillard lezzeti ekler.",
+"Cevap B: braise. Kızart, az sıvı ekle, kapağı kapat, kısık ateşte saatlerce pişir."]}},
+
+{d:"K",lv:1,title:"Bara Giriş: Aletler, Ölçü ve Buz",tags:["baralet"],points:[
+"<b>Jigger</b> ölçü kabıdır. Kokteyl tarifleri genellikle 'oz' ile yazılır. 1 oz yaklaşık 30 ml, ¾ oz yaklaşık 22,5 ml, ½ oz 15 ml'dir.",
+"<b>Shaker</b> iki tiptir. <b>Boston shaker</b> iki parçalı bir metal kap ile cam veya ikinci bir metal kaptan oluşur. <b>Cobbler shaker</b> üç parçalıdır ve kendi süzgecini taşır.",
+"Süzgeçler: <b>Hawthorne</b> yaylı süzgeçtir ve shaker için kullanılır. <b>Julep</b> delikli kaşık şeklindedir ve karıştırma bardağı için kullanılır. <b>İnce süzgeç</b> buz kırıntısını ve meyve posasını tutar.",
+"<b>Bar kaşığı</b> uzun saplı kaşıktır, karıştırmak ve katmanlı içecek yapmak için kullanılır. <b>Muddler</b> ise nane veya meyveyi bardakta ezmeye yarayan tokmaktır.",
+"Buz kokteylin gizli malzemesidir. İçkiyi soğutur ve <b>sulandırır</b>. Doğru miktarda erime kokteylin dengesinin bir parçasıdır. Büyük ve sert buz yavaş erir.",
+"Altın kural: her şeyi ölç. Göz kararı dökmek her seferinde farklı bir içecek demektir. Ekşi ve tatlı arasındaki denge birkaç ml ile bozulur."],
+tip:"Bir soru 'neden sulandırma' diye sorarsa unutma: erime bir hata değil, tarifin bilinçli bir parçasıdır.",
+ex:{q:"Bir tarif '2 oz cin, ¾ oz limon suyu, ¾ oz şeker şurubu' diyor. Elinde sadece mililitre ölçen bir kap var. Ne kadar koymalısın?",o:["20 ml cin, 7 ml limon, 7 ml şurup","Yaklaşık 60 ml cin, 22 ml limon, 22 ml şurup","200 ml cin, 75 ml limon, 75 ml şurup","Hepsinden 30'ar ml"],a:1,steps:[
+"Dönüşümü hatırla: 1 oz ≈ 30 ml.",
+"2 oz = 2 × 30 = 60 ml. ¾ oz = 0,75 × 30 ≈ 22 ml.",
+"Hepsinden eşit koymak oranı bozar. Kokteyl çok ekşi ve tatlı olur, alkol geri planda kalır.",
+"Cevap B: 60 ml cin, yaklaşık 22'şer ml limon ve şurup."]}},
+
+{d:"D",lv:1,title:"Türk Mutfağına Giriş",tags:["turk"],points:[
+"Türk mutfağı bölgeden bölgeye çok değişir. Ege'de <b>zeytinyağlılar</b> ve otlar, Karadeniz'de hamsi, mısır ve karalahana, Güneydoğu'da kebaplar, bulgur ve baharat öne çıkar.",
+"<b>Zeytinyağlılar</b> (yaprak sarma, barbunya, enginar) zeytinyağıyla pişirilir ve genellikle <b>soğuk</b> veya oda sıcaklığında servis edilir.",
+"Kebap çeşitleri bölgeyle anılır: <b>Adana</b> kebabı acılı, <b>Urfa</b> kebabı acısızdır. İkisi de zırhla çekilmiş kıymadan yapılır. <b>İskender</b> Bursa'ya aittir.",
+"<b>Meze</b> sofrası Türk yemek kültürünün merkezindedir: haydari, acılı ezme, humus, patlıcan salatası, fava. Mezeler paylaşılarak yenir.",
+"UNESCO kayıtları: <b>Türk kahvesi kültürü ve geleneği</b> (2013) ve <b>keşkek</b> geleneği (2011) somut olmayan kültürel miras listesindedir. Gaziantep (2015), Hatay (2017) ve Afyonkarahisar (2019) UNESCO Gastronomi Şehri seçilmiştir.",
+"Türk kahvesi çok ince çekilir, cezvede soğuk su ve şekerle (varsa) yavaşça pişirilir ve köpüğü korunur. Telvesiyle birlikte servis edilir."],
+tip:"'Soğuk servis edilen, zeytinyağıyla pişen sebze yemeği' görürsen cevap zeytinyağlıdır.",
+ex:{q:"Bir misafir acı sevmediğini söylüyor ve kebap istiyor. Adana mı, Urfa mı önerirsin?",o:["Adana, çünkü daha yağlıdır","Urfa, çünkü acısız olan odur","İkisi de aynıdır, farkı yoktur","İskender, çünkü o da Urfa'dandır"],a:1,steps:[
+"Bilgiyi hatırla: Adana ve Urfa kebabı aynı aileden gelir. İkisi de zırhla çekilmiş kuzu kıymasıdır.",
+"Temel fark acıdır: Adana pul biberle acılı, Urfa ise acısızdır.",
+"İskender Bursa'ya aittir ve döner etinin tereyağı, domates sosu ve yoğurtla servis edilmesidir.",
+"Cevap B: Urfa kebabı."]}},
+
+/* ---------- RÜTBE 2 · KALFA ---------- */
+{d:"K",lv:2,title:"Temel Alkoller ve Likörler",tags:["spirit"],points:[
+"<b>Votka</b> nötr bir içkidir, genellikle tahıl veya patatesten yapılır. <b>Cin</b> ise ardıç (juniper) ağırlıklı bitkilerle aromalandırılmış bir içkidir. 'London Dry' bir şehir değil, bir üretim stilidir.",
+"<b>Rom</b> şeker kamışı veya melastan yapılır. Beyaz rom hafiftir. Yıllanmış ve koyu romlar daha yoğun, karamelli tatlar verir.",
+"<b>Tekila</b> Meksika'da mavi agavdan yapılır. Blanco yıllanmamıştır, reposado birkaç ay, añejo bir yıldan uzun süre fıçıda bekler. <b>Mezcal</b> agav kalbinin toprak çukurda kavrulmasıyla is aromalı olur.",
+"Viski: <b>Bourbon</b> ABD'de en az %51 mısırla, yeni ve içi yakılmış meşe fıçıda yapılır ve tatlımsı, vanilyalıdır. <b>Rye</b> en az %51 çavdar içerir ve daha baharatlıdır. <b>Scotch</b> İskoçya'da en az 3 yıl yıllandırılır.",
+"<b>Likörler</b> şeker eklenmiş aromalı içkilerdir: portakal likörü (triple sec, Cointreau), kahve likörü, amaretto. Kokteyle hem tatlılık hem aroma katarlar.",
+"<b>Vermut</b> bitkilerle aromalandırılmış ve sertleştirilmiş bir şaraptır. Açıldıktan sonra şarap gibi bozulur, bu yüzden buzdolabında saklanmalıdır. <b>Bitter</b>ler (Angostura gibi) damla damla kullanılan yoğun aroma özleridir."],
+tip:"Vermutun şarap olduğunu unutma. 'Açık vermut neden buzdolabında saklanır?' sorusunun cevabı bu.",
+ex:{q:"Margarita yaparken elinde tekila ve limon var, ama portakal likörü yok. Tarifin hangi rolünü kaybettin ve yerine ne kullanabilirsin?",o:["Alkol rolünü kaybettin, daha çok tekila ekle","Tatlandırıcı ve aroma rolünü kaybettin, agav şurubu ile bir parça portakal kabuğu kullanabilirsin","Ekşi rolünü kaybettin, sirke ekle","Hiçbir şey kaybetmedin, likör sadece süstür"],a:1,steps:[
+"Margaritanın yapısı: tekila (baz), lime suyu (ekşi), portakal likörü (tatlı ve aroma).",
+"Likör hem şeker hem portakal aroması taşır. Çıkarırsan içki çok ekşi kalır.",
+"Yerine bir tatlandırıcı lazım. Agav şurubu tekilayla uyumludur (bu sürüme Tommy's Margarita denir). Portakal kabuğu yağı aromanın bir kısmını geri getirir.",
+"Cevap B."]}},
+
+{d:"L",lv:2,title:"Isının Kimyası: Maillard ve Karamelizasyon",tags:["kimya"],points:[
+"<b>Maillard reaksiyonu</b>, proteinler ve şekerlerin yaklaşık 140°C'nin üstünde tepkimeye girerek kahverengi renk ve yüzlerce yeni aroma oluşturmasıdır. Kızarmış et, ekmek kabuğu ve kavrulmuş kahve bu sayede lezzetlidir.",
+"<b>Karamelizasyon</b> sadece şekerin ısıyla parçalanmasıdır. Sofra şekeri yaklaşık 160°C'nin üstünde karamelleşir. Soğanın uzun süre kavrulmasında ikisi birlikte olur.",
+"Su 100°C'de kaynar. Yüzey ıslak oldukça sıcaklık 100°C'yi geçemez ve kızarma olmaz. Bu yüzden et pişirmeden önce kâğıt havluyla <b>kurulanır</b>.",
+"Kızartmak etin 'suyunu hapsetmez'. Bu yaygın bir efsanedir. Kızartmanın amacı lezzettir, nem değil. Etin sulu kalması doğru iç sıcaklıkta pişirmeye bağlıdır.",
+"Tavanın dibine yapışan kahverengi parçalara <b>fond</b> denir. Bunlar saf lezzettir. Şarap, et suyu veya su ile <b>deglaze</b> edilip (tava sıvıyla sıyrılıp) sosa dönüştürülür.",
+"Kahverengi ile siyah arasında ince bir çizgi vardır. Yanık acı ve kekre bir tat verir. Sarımsak çok çabuk yanar, bu yüzden tavaya genellikle sona doğru eklenir."],
+tip:"'Kızartmak suyu hapseder' şıkkı gördüğünde dikkat: bu bir efsanedir, doğru cevap olamaz.",
+ex:{q:"Mantarları sote ediyorsun ama kızarmıyorlar, tavada su salıp haşlanıyorlar. Ne yanlış gitti?",o:["Mantarlar taze değil","Tava kalabalık ve yeterince sıcak değil, bu yüzden çıkan su buharlaşamıyor","Yağ çok fazla","Mantarlar doğal olarak kızarmaz"],a:1,steps:[
+"Fiziği hatırla: yüzeyde su varken sıcaklık 100°C'de takılır ve Maillard için gereken 140°C'ye ulaşılamaz.",
+"Mantar çok su içerir. Tava kalabalıksa çıkan su buharlaşamaz ve mantarlar kendi sularında haşlanır.",
+"Çözüm: tavayı iyice ısıt, mantarları tek kat ve aralıklı diz, gerekirse partiler hâlinde pişir. Tuzu sona sakla, çünkü tuz suyu erken çeker.",
+"Cevap B."]}},
+
+{d:"T",lv:2,title:"Et, Tavuk ve Balık Pişirme",tags:["et"],points:[
+"Güvenli iç sıcaklıklar: <b>tavuk ve hindi 74°C</b>, kıyma 71°C. Dana veya kuzu bütün parça (biftek) tercihe göre daha düşük pişirilebilir, çünkü bakteriler çoğunlukla yüzeydedir.",
+"Biftek pişme dereceleri (iç sıcaklık, yaklaşık): az pişmiş (rare) 50–52°C, orta az (medium rare) 55–57°C, orta (medium) 60–63°C, iyi pişmiş (well done) 70°C ve üstü.",
+"Göz kararı yerine <b>et termometresi</b> kullan. Termometre en kalın noktaya, kemiğe değmeden batırılır.",
+"<b>Dinlendirme:</b> pişen et ateşten alındıktan sonra 5–10 dakika bekletilir. Bu sürede iç sıcaklık birkaç derece daha yükselir (artık ısı ile pişme). Bu yüzden et hedefin birkaç derece altında ateşten alınır.",
+"Et <b>liflerine dik</b> kesilir. Lifler kısalır ve et daha yumuşak çiğnenir.",
+"Balık çabuk pişer. Eti opaklaşıp çatalla kolayca ayrılmaya başladığında hazırdır. Fazla pişen balık kurur."],
+tip:"'Et kesildiğinde tabağa çok su aktı' diyorsa sebep çoğunlukla dinlendirilmemesidir.",
+ex:{q:"Medium rare bir biftek istiyorsun (hedef 56°C). Termometre ne gösterdiğinde tavadan alırsın?",o:["56°C'yi gösterdiğinde","Yaklaşık 52–53°C'de alıp dinlendirirken hedefe ulaşmasını beklemek","70°C'de, garanti olsun diye","Termometreye gerek yok, 5 dakika her zaman yeter"],a:1,steps:[
+"Dinlendirme sırasında artık ısı iç sıcaklığı birkaç derece daha yükseltir.",
+"56°C'de alırsan dinlendikten sonra 59–60°C'ye çıkar ve medium olur.",
+"Hedefin 3–4°C altında al: yaklaşık 52–53°C. Sonra 5–10 dakika dinlendir.",
+"Cevap B. Sabit süre güvenilmez, çünkü etin kalınlığı ve tavanın ısısı her seferinde farklıdır."]}},
+
+{d:"K",lv:2,title:"Kokteyl Teknikleri ve Sour Ailesi",tags:["teknik"],points:[
+"Temel kural: tarifte <b>narenciye suyu, meyve suyu, süt veya yumurta</b> varsa kokteyl <b>çalkalanır</b> (shake). Sadece alkollü malzemeler varsa <b>karıştırılır</b> (stir).",
+"Çalkalamak havalandırır, köpük yapar, hızla soğutur ve daha çok sulandırır. Karıştırmak ise içkiyi berrak ve ipeksi bırakır.",
+"<b>Dry shake</b>, yumurta akı içeren kokteylin önce buzsuz çalkalanmasıdır. Böylece yoğun bir köpük oluşur. Sonra buzla tekrar çalkalanır.",
+"<b>Build</b> kokteylin doğrudan servis bardağında yapılmasıdır (cin tonik gibi). <b>Muddle</b> nane veya meyvenin bardakta hafifçe ezilmesidir. Nane ezilmez, sadece bastırılır, yoksa acılaşır.",
+"<b>Sour ailesi</b> tüm kokteyllerin temelidir: baz içki + ekşi + tatlı. Klasik oran <b>2 : ¾ : ¾</b> (60 ml içki, 22 ml limon, 22 ml şurup). Daiquiri (rom, lime, şeker), Whiskey Sour ve Margarita bu ailedendir.",
+"<b>Highball</b> ailesi en basit olanıdır: içki + gazlı içecek, uzun bardakta bol buzla. Cin tonik, Cuba Libre ve Moscow Mule (votka, zencefilli gazoz, lime) örnektir."],
+tip:"Soru 'shake mi stir mı?' diye sorarsa tarifte limon, meyve suyu, krema veya yumurta var mı diye bak.",
+ex:{q:"Elinde rom, lime ve şeker şurubu var. Bir Daiquiri yapacaksın. Doğru yöntem hangisi?",o:["Bardakta karıştır ve buz ekle","60 ml rom, 22 ml lime, 22 ml şurubu buzla sertçe çalkala ve soğutulmuş kadehe süz","Bütün malzemeleri blendera koyup 2 dakika çek","Romu ısıt, sonra lime ve şurubu ekle"],a:1,steps:[
+"Ailesini bul: Daiquiri bir sour'dur. Baz (rom), ekşi (lime), tatlı (şurup).",
+"Yöntemi seç: içinde narenciye var, öyleyse çalkalanır.",
+"Oranı uygula: 2 : ¾ : ¾, yani 60 ml rom, 22 ml lime, 22 ml şurup. Buzla 10–15 saniye sertçe çalkala.",
+"Soğutulmuş bir coupe kadehine süz. Cevap B. Blenderli 'frozen daiquiri' ayrı ve sonradan çıkmış bir sürümdür."]}},
+
+{d:"L",lv:2,title:"Ana Soslar ve Roux",tags:["sos"],points:[
+"<b>Roux</b>, eşit ağırlıkta un ve yağın (genellikle tereyağı) birlikte pişirilmesidir. Sosları koyulaştırır. Beyaz roux kısa, sarı roux biraz daha uzun, kahverengi roux en uzun pişer ve fındıksı tat kazanır.",
+"Escoffier'nin beş ana sosu: <b>Beşamel</b> (süt + beyaz roux), <b>Velouté</b> (açık renkli et suyu + sarı roux), <b>Espagnole</b> (koyu et suyu + kahverengi roux), <b>Domates sosu</b> ve <b>Hollandez</b> (yumurta sarısı + tereyağı emülsiyonu).",
+"Topaklanmayı önleme kuralı: sıcak roux'ya soğuk veya ılık sıvı, ılık roux'ya sıcak sıvı eklenir ve sürekli çırpılır. Sıvı azar azar eklenir.",
+"Her ana sostan 'yavru soslar' türer. Beşamele peynir eklenirse <b>Mornay</b> sosu olur. Bu yüzden beş sosu bilen yüzlerce sosu yapabilir.",
+"Kahverengi roux'nun koyulaştırma gücü daha azdır. Un uzun pişince nişastası kısmen parçalanır, bu yüzden aynı koyuluk için daha çok roux gerekir.",
+"Sos <b>kaşığın arkasını kaplayınca</b> ve parmakla çizilen çizgi kapanmayınca kıvamındadır. Fransızca adı 'nappe' kıvamıdır."],
+tip:"'Süt + roux' beşameldir, 'yumurta sarısı + tereyağı' hollandezdir. Sınavın en sevdiği eşleştirme bu.",
+ex:{q:"Lazanya için beşamel yapıyorsun ama sos topaklandı. Nedeni ne olabilir ve şimdi ne yaparsın?",o:["Un fazla geldi, sosu dök ve baştan başla","Sütün hepsi birden eklendi ve yeterince çırpılmadı. Sosu çırpma teliyle çırp veya süzgeçten geçir","Tereyağı tuzluydu","Süt soğuktu, soğuk süt hiçbir zaman kullanılmaz"],a:1,steps:[
+"Teşhis: topak, unun sıvıyla eşit dağılmadan pişmesiyle oluşur. Sıvıyı birden eklemek ve az çırpmak en sık sebeptir.",
+"Soğuk süt sorun değildir. Sıcak roux'ya soğuk süt eklemek topaklanmayı azaltan bir yöntemdir.",
+"Kurtarma: sosu tel çırpıcıyla kuvvetle çırp. Topak kalırsa süzgeçten geçir veya el blenderiyle çek.",
+"Gelecek için: sütü azar azar ekle, her eklemede pürüzsüz olana kadar çırp. Cevap B."]}},
+
+{d:"D",lv:2,title:"Fransız ve İtalyan Mutfağı",tags:["fransit"],points:[
+"Fransız mutfağının aromatik temeli <b>mirepoix</b>'dir: soğan, havuç ve kereviz sapı, genellikle 2:1:1 oranında. İtalyanlar buna benzer karışıma <b>soffritto</b> der.",
+"Fransız mutfağında tereyağı, krema, şarap ve sos teknikleri öne çıkar. Klasik mutfak düzeni (brigade sistemi) şefleri görevlerine göre ayırır: şef, sous chef, bölüm şefleri (chef de partie).",
+"İtalyan mutfağı az ve kaliteli malzemeye dayanır. Makarna <b>al dente</b> (dişe gelir, hafif diri) pişirilir ve sosla son dakikada tavada birleştirilir.",
+"Makarna suyu bolca tuzlanır. Nişastalı makarna suyu sosu bağlar ve makarnaya yapıştırır. Bu yüzden bir bardak su ayrılır.",
+"Klasik <b>carbonara</b> guanciale (domuz yanağı), yumurta, pecorino peyniri ve karabiberle yapılır. İtalyan tarifinde krema yoktur. Kremamsı doku yumurta ve makarna suyunun emülsiyonundan gelir.",
+"<b>Risotto</b> nişastası bol kısa taneli pirinçle (arborio, carnaroli) yapılır. Pirinç önce kavrulur, sonra sıcak et suyu azar azar eklenip karıştırılır. Sonda tereyağı ve parmesan eklenir (mantecatura)."],
+tip:"'Carbonara'ya ne eklenmez?' sorusunun klasik cevabı kremadır.",
+ex:{q:"Carbonara yaptın, ama yumurta sos yerine tavada omlet gibi pıhtılaştı. Ne yanlış gitti?",o:["Yumurta bayattı","Yumurta karışımı çok sıcak tavaya, ocak açıkken eklendi","Peynir azdı","Makarna al dente değildi"],a:1,steps:[
+"Kimyayı hatırla: yumurta yaklaşık 70°C'de pıhtılaşmaya başlar. Hedef pıhtı değil, ipeksi bir emülsiyon.",
+"Yumurtayı çok sıcak tavaya, ocak yanarken eklersen anında pişer ve topaklanır.",
+"Doğrusu: ocağı kapat, tavayı biraz soğut, sonra yumurta ve peynir karışımını makarna suyuyla birlikte hızlıca karıştır. Su hem ısıyı tamponlar hem sosu bağlar.",
+"Cevap B."]}},
+
+/* ---------- RÜTBE 3 · USTA ---------- */
+{d:"L",lv:3,title:"Emülsiyonlar ve Tava Sosları",tags:["emulsiyon"],points:[
+"<b>Emülsiyon</b>, normalde karışmayan iki sıvının (yağ ve su) biri diğerinin içinde minik damlacıklar hâlinde dağılmasıdır. Mayonez, vinegret ve hollandez birer emülsiyondur.",
+"<b>Emülgatör</b> iki fazı bir arada tutar. Yumurta sarısındaki lesitin ve hardal en bilinenleridir.",
+"Klasik <b>vinegret</b> oranı 3 ölçü yağa 1 ölçü sirkedir. Biraz hardal emülsiyonu daha kalıcı yapar.",
+"Mayonez yağ çok hızlı eklendiğinde <b>kesilir</b> (ayrışır). Kurtarmak için yeni bir yumurta sarısı (veya bir kaşık su) alınır ve kesilmiş karışım ona damla damla çırpılarak eklenir.",
+"<b>Tava sosu</b>: et kızartılır, fazla yağ alınır, tava şarap veya et suyuyla deglaze edilir, sıvı yarıya indirilir (redüksiyon) ve ocaktan alınıp soğuk tereyağı çırpılarak eklenir. Bu son adıma <b>monter au beurre</b> denir.",
+"<b>Beurre blanc</b>, arpacık soğanı, şarap ve sirke redüksiyonuna soğuk tereyağı parçalarının yavaşça çırpılmasıdır. Fazla ısınırsa tereyağı erir ve sos ayrışır."],
+tip:"'Kesilen mayonez nasıl kurtarılır?' sorusunda cevap: yeni bir emülgatör (sarı) ve damla damla ekleme.",
+ex:{q:"Biftek pişirdin. Tavada kahverengi fond var. Beş dakikada bir sos yapmak istiyorsun. Doğru sıra hangisi?",o:["Tereyağını erit, sonra şarabı ekle ve hemen servis et","Fazla yağı al, şarapla deglaze et, yarıya indir, ocaktan alıp soğuk tereyağını çırparak ekle","Tavayı yıka, yeni tavada sos yap","Şarabı tavaya döküp 20 dakika kaynat"],a:1,steps:[
+"Fond lezzettir, tavayı yıkamak onu kaybettirir.",
+"Önce fazla yağı al ki sos yağlı olmasın. Sonra şarapla deglaze et ve tahta kaşıkla dipteki fondu kazı.",
+"Sıvıyı yarıya kadar azalt. Lezzet yoğunlaşır. 20 dakika kaynatmak ise sosu yakar veya fazla koyulaştırır.",
+"Ocaktan al ve soğuk tereyağını çırparak ekle. Sos parlar ve kıvam kazanır. Cevap B."]}},
+
+{d:"K",lv:3,title:"Sert Klasikler ve Kendi Tarifin",tags:["klasik"],points:[
+"<b>Old Fashioned</b>: viski, bir miktar şeker (veya şurup), Angostura bitter, büyük buz üzerinde karıştırılır ve portakal kabuğuyla süslenir. 'Kokteyl' kelimesinin ilk tanımına en yakın içkidir.",
+"<b>Martini</b>: cin ve kuru (dry) vermut, karıştırılır ve soğuk kadehe süzülür. Zeytin veya limon kabuğuyla süslenir. Vermut azaldıkça martini 'daha kuru' olur.",
+"<b>Manhattan</b>: rye veya bourbon, tatlı vermut ve bitter, karıştırılır. Genellikle kokteyl vişnesiyle süslenir.",
+"<b>Negroni</b>: cin, Campari ve tatlı vermut, <b>1:1:1</b>. Cin yerine bourbon koyarsan <b>Boulevardier</b>, cin yerine soda koyarsan <b>Americano</b> olur.",
+"Bu içkilerin hepsi sadece alkollü malzemeden oluşur, bu yüzden <b>karıştırılır</b>. Karıştırma bardağında buzla 20–30 saniye karıştırmak hem soğutur hem doğru sulandırmayı sağlar.",
+"Kendi tarifini yaratmanın en kolay yolu bir klasiği şablon olarak almaktır. Bir malzemeyi benzer rolde başka bir malzemeyle değiştir. Örneğin Negroni'deki Campari yerine başka bir bitter likör kullan."],
+tip:"Bir klasikte bir malzemeyi değiştirince oluşan 'kardeş kokteyl' soruları çok sorulur: Negroni → Boulevardier → Americano.",
+ex:{q:"Negroni'yi seven bir misafir 'daha yumuşak ve sıcak bir şey' istiyor ve viskiyi seviyor. Ne önerirsin ve nasıl yaparsın?",o:["Margarita, çalkalanarak","Boulevardier: bourbon, Campari ve tatlı vermut, buzla karıştırılarak","Mojito, nane ezilerek","Votka ve portakal suyu"],a:1,steps:[
+"Misafirin sevdiğinden başla: Negroni'nin acı-tatlı yapısını seviyor.",
+"İstediğini ekle: 'sıcak' ve 'viski'. Cin yerine bourbon koyarsan vanilyalı ve daha yumuşak bir kardeş elde edersin: Boulevardier.",
+"Yöntem: sadece alkollü malzemeler, öyleyse karıştırılır. Büyük buzlu bir bardağa veya soğuk kadehe süzülür.",
+"Cevap B. Klasik oranda bourbon biraz artırılır (örneğin 1,5 : 1 : 1)."]}},
+
+{d:"D",lv:3,title:"Asya ve Latin Amerika Mutfakları",tags:["asyalatin"],points:[
+"Japon mutfağının temel et suyu <b>dashi</b>'dir: kombu (deniz yosunu) ve katsuobushi (kurutulmuş, isli palamut talaşı). Kombudaki glutamat ile palamuttaki inozinat birleşince umami katlanarak artar.",
+"Suşi pirinci kısa tanelidir ve pirinç sirkesi, şeker ve tuzla tatlandırılır. Geleneksel Japon mutfağı <b>washoku</b> 2013'te UNESCO listesine girmiştir.",
+"Çin mutfağında <b>wok hei</b> ('wok'un nefesi') çok yüksek ısıda, hızlı karıştırarak pişirmenin verdiği isli aromadır. Malzemeler önceden doğranır, çünkü pişirme dakikalar sürer.",
+"Kore mutfağının simgesi <b>kimchi</b> laktik asit fermantasyonuyla yapılır. Fermantasyon ekşilik, derinlik ve uzun raf ömrü sağlar.",
+"Meksika mutfağında mısır <b>nikstamalizasyon</b> işleminden geçer: kireçli (alkali) suda pişirilir. Bu, mısırın besin değerini artırır ve tortilla hamuru yapılabilmesini sağlar. <b>Mole</b> kurutulmuş biberler, baharatlar ve bazen çikolatayla yapılan yoğun bir sostur.",
+"Peru'nun <b>ceviche</b>'sinde çiğ balık lime suyunda bekletilir. Asit proteinleri değiştirip balığı opaklaştırır, ama bu ısıyla pişirme gibi tüm mikropları öldürmez. Bu yüzden çok taze balık şarttır."],
+tip:"'Ceviche'de balık pişer mi?' sorusunda dikkat: görünüşü değişir, ama ısıyla pişirme kadar güvenli değildir.",
+ex:{q:"Çiğ sebze ve tavukla bir wok yemeği yapacaksın. Evdeki ocak profesyonel ocak kadar güçlü değil. Wok hei'ye en çok nasıl yaklaşırsın?",o:["Tüm malzemeyi aynı anda woka koyup kapağı kapatmak","Woku çok iyice ısıtıp malzemeyi küçük partiler hâlinde, hızlı ve sürekli çevirerek pişirmek","Orta ateşte uzun süre pişirmek","Önce haşlayıp sonra woka koymak"],a:1,steps:[
+"Wok hei çok yüksek yüzey ısısına bağlıdır. Ev ocağının zayıf noktası ısıyı korumaktır.",
+"Woku kalabalık yapmak sıcaklığı düşürür ve malzeme haşlanır. Kapak buharı hapseder.",
+"Çözüm: woku duman çıkana kadar ısıt, mise en place'i hazır tut, malzemeyi küçük partilerle pişir, sonra hepsini sosla birleştir.",
+"Cevap B."]}},
+
+{d:"T",lv:3,title:"Hamur İşi ve Pastacılık Bilimi",tags:["pasta"],points:[
+"Pastacılık kesin bir bilimdir. Malzemeler bardakla değil <b>terazi ile, gram olarak</b> ölçülür. Bir bardak un kişiden kişiye 20–30 gram fark edebilir.",
+"Unla su yoğrulunca glutenin ve gliadin proteinleri birleşip <b>gluten</b> ağını oluşturur. Ekmek için uzun yoğurma ve çok gluten istenir. Kek ve tart hamuru için az yoğurma istenir, yoksa hamur sertleşir.",
+"<b>Maya</b> canlıdır. Şekeri yiyip karbondioksit ve aroma üretir. Çok sıcak su (yaklaşık 50°C'nin üstü) mayayı öldürür.",
+"<b>Karbonat</b> (sodyum bikarbonat) kabarmak için bir aside ihtiyaç duyar (yoğurt, ayran, limon). <b>Kabartma tozu</b> ise içinde hem karbonat hem asit taşır.",
+"<b>Fırıncı yüzdesi</b>: un her zaman %100 kabul edilir, diğer malzemeler una oranla yazılır. Örneğin 1000 g un ve 650 g su %65 hidrasyondur.",
+"<b>Laminasyon</b> (katlama), tereyağı ile hamurun ince katlar hâlinde defalarca katlanmasıdır. Fırında tereyağındaki su buhara dönüşüp katları ayırır. Kruvasan ve milföy böyle kabarır."],
+tip:"'Tarifte ayran var, hangi kabartıcı?' sorusunda karbonat düşün, çünkü asidi ayran sağlar.",
+ex:{q:"Bir ekmek tarifi %70 hidrasyon ve %2 tuz istiyor. 500 g un kullanacaksın. Ne kadar su ve tuz koymalısın?",o:["70 g su, 2 g tuz","350 g su, 10 g tuz","500 g su, 20 g tuz","700 g su, 2 g tuz"],a:1,steps:[
+"Fırıncı yüzdesinde un %100'dür. Diğer her şey una göre hesaplanır.",
+"Su: 500 × 0,70 = 350 g.",
+"Tuz: 500 × 0,02 = 10 g.",
+"Cevap B: 350 g su ve 10 g tuz."]}},
+
+{d:"G",lv:3,title:"Yemek ve İçecek Eşleştirme",tags:["eslestirme"],points:[
+"Eşleştirmenin iki yolu vardır. <b>Benzerlik</b>: aynı yönde tatlar birbirini güçlendirir (tereyağlı balık ve tereyağımsı şarap). <b>Kontrast</b>: zıt tatlar dengeler (yağlı yemek ve ekşi içecek).",
+"<b>Asit yağı keser.</b> Kızartma veya kremalı yemekle ekşiliği yüksek bir içecek (limonlu kokteyl, asidik beyaz şarap) ağzı temizler.",
+"Kırmızı şaraptaki <b>tanen</b> ağızda kuruluk yapar. Tanen proteine ve yağa bağlanır, bu yüzden tanenli kırmızı şarap yağlı kırmızı etle iyi gider.",
+"<b>Acılı (baharatlı) yemek</b> ve yüksek alkol yanma hissini artırır. Acılı yemeğe hafif tatlı, düşük alkollü ve serin içecekler daha uygundur.",
+"Tatlı ile servis edilen içecek en az tatlı kadar tatlı olmalıdır. Yoksa içecek ekşi ve sert gelir.",
+"<b>Aperitif</b> yemek öncesi iştah açan, genellikle kuru veya acımsı içkidir (spritz, kuru vermut). <b>Digestif</b> yemek sonrası içilir (amaro, konyak)."],
+tip:"Yağlı bir yemek görürsen ilk refleksin 'asitle dengele' olsun.",
+ex:{q:"Menüde acılı Adana kebap var. Misafir bir kokteyl istiyor. Hangisi daha iyi eşleşir?",o:["Çok sert, sek bir viski","Hafif, ferahlatıcı ve düşük alkollü bir highball, örneğin limonlu ve zencefilli bir içki","Sıcak bir kahve likörü","Yüksek alkollü üç katmanlı bir shot"],a:1,steps:[
+"Kebabın özellikleri: yağlı ve acılı.",
+"Yüksek alkol acının yakıcılığını artırır. Sert viski ve shot bu yüzden kötü seçimdir.",
+"Ferah, buzlu, hafif ekşi ve hafif tatlı bir içki hem yağı keser hem yanma hissini yatıştırır. Zencefil de baharatla uyum sağlar.",
+"Cevap B."]}},
+
+{d:"K",lv:3,title:"Bar Ustalığı: Şurup, Bardak ve Sunum",tags:["barusta"],points:[
+"<b>Basit şurup</b> 1:1 şeker ve sudur. <b>Yoğun şurup</b> (rich) 2:1 şeker ve sudur, daha az sulandırır. Şuruba çay, zencefil veya baharat demleyerek kendi aromalı şurubunu yapabilirsin.",
+"<b>Oleo saccharum</b>, narenciye kabuklarının şekerle bekletilmesiyle çıkan aromalı yağlı şuruptur. Kabuk yağını şeker çeker.",
+"Bardaklar: <b>coupe</b> veya Nick & Nora buzsuz servis edilen kokteyller içindir. <b>Rocks</b> (old fashioned bardağı) buz üzerinde servis içindir. <b>Highball</b> ve <b>Collins</b> uzun ve gazlı içkiler içindir.",
+"Bardağı önceden soğut. Buzsuz servis edilen bir kokteyl sıcak kadehte saniyeler içinde ılır.",
+"<b>Kabuk püskürtme</b> (express): narenciye kabuğu bardağın üstünde sıkılır ve aromatik yağı içkinin yüzeyine püskürtülür. İlk koku ilk yudumu değiştirir.",
+"<b>Maliyet</b>: bir kokteylin malzeme maliyeti, satış fiyatına bölünerek hesaplanır. Ölçüsüz dökmek hem tadı hem bar ekonomisini bozar."],
+tip:"'Buzsuz servis' = coupe veya Nick & Nora. 'Buz üzerinde kısa' = rocks. 'Gazlı ve uzun' = highball veya Collins.",
+ex:{q:"Bir Manhattan hazırladın ve buzsuz servis edeceksin. Hangi bardak ve hazırlık doğrudur?",o:["Oda sıcaklığındaki uzun bir highball bardağı","Dondurucuda soğutulmuş bir coupe veya Nick & Nora kadehi","Kırık buzla dolu bir rocks bardağı","Bir kahve fincanı"],a:1,steps:[
+"Servis biçimini belirle: Manhattan genellikle 'straight up', yani buzsuz servis edilir.",
+"Buzsuz servis için saplı bir kadeh seçilir. Sap, elin sıcaklığının içkiyi ısıtmasını önler.",
+"Kadeh önceden soğutulur, çünkü buz olmadan içkiyi soğuk tutan tek şey kadehin kendisidir.",
+"Cevap B."]}}
+].map((l,i)=>Object.assign(l,{id:i}));
+
+// [alan, etiket, soru, seçenekler, doğru indeks, açıklama]
+const RAW=[
+/* hijyen */
+["T","hijyen","Gıda güvenliğinde 'tehlike bölgesi' hangi sıcaklık aralığıdır?",["0°C ile 5°C arası","Yaklaşık 5°C ile 60°C arası","60°C ile 100°C arası","−18°C'nin altı"],1,"Bakteriler en hızlı yaklaşık 5–60°C arasında çoğalır. Soğuk yiyecek bunun altında, sıcak yiyecek bunun üstünde tutulur."],
+["T","hijyen","Çiğ tavuğu doğradığın tahtada hemen ardından salata domatesi doğramak hangi riski yaratır?",["Tat karışması","Çapraz bulaşma","Oksidasyon","Fermantasyon"],1,"Çiğ tavuktaki bakteriler tahta üzerinden pişmeyecek olan salataya geçer. Ayrı tahta kullan veya tahtayı sıcak sabunlu suyla iyice yıka."],
+["T","hijyen","Donmuş kıymayı çözdürmenin güvenli yolu hangisi DEĞİLDİR?",["Bir gece buzdolabında bekletmek","Paketinde soğuk akan suyun altında tutmak","Mikrodalganın çözdürme ayarını kullanıp hemen pişirmek","Sabaha kadar tezgâhın üstünde bırakmak"],3,"Tezgâhta çözülen etin dış kısmı saatlerce tehlike bölgesinde kalır. Diğer üç yöntem güvenlidir."],
+["T","hijyen","Tavadaki kızgın yağ alev aldı. İlk ne yapmalısın?",["Üstüne bir bardak su dökmek","Ocağı kapatıp tavanın kapağını kapatarak alevi boğmak","Tavayı lavaboya taşımak","Üflemek"],1,"Su kızgın yağa değince anında buhara dönüşür ve yanan yağı etrafa saçar. Oksijeni kesmek, yani kapakla kapatmak, en güvenli yoldur."],
+["T","hijyen","Pişmiş bir yemek oda sıcaklığında en fazla ne kadar bekletilmelidir?",["30 dakika","2 saat","6 saat","Bütün gün, kapağı kapalıysa"],1,"Genel kural 2 saattir. Hava çok sıcaksa bu süre daha da kısalır."],
+/* bicak */
+["T","bicak","'Mise en place' ne demektir?",["Masayı süslemek","Pişirmeden önce tüm malzemeleri hazırlayıp yerine koymak","Yemeği tabağa yerleştirmek","Mutfağı kapanışta temizlemek"],1,"'Her şey yerli yerinde' demektir. Doğrama, ölçme ve hazırlık pişirme başlamadan biter."],
+["T","bicak","Yaklaşık 3 mm'lik minik küp kesime ne denir?",["Julienne","Brunoise","Chiffonade","Paysanne"],1,"Brunoise, önce julienne kesilen sebzenin çaprazlama doğranmasıyla elde edilen minik küptür."],
+["T","bicak","Fesleğen yapraklarını üst üste koyup rulo yapar ve ince şeritler kesersen bu hangi kesimdir?",["Chiffonade","Brunoise","Julienne","Mince"],0,"Chiffonade yapraklı otlar ve yeşillikler için kullanılan ince şerit kesimidir."],
+["T","bicak","Doğrama yaparken bıçağı tutmayan elin doğru duruşu hangisidir?",["Parmaklar düz ve açık","Parmak uçları içe kıvrık, pençe şeklinde","Sebzenin altında","Sebzenin hemen önünde, bıçağın yolunda"],1,"Pençe duruşunda parmak uçları içe kıvrılır ve bıçak boğumlara yaslanır. Parmak ucu bıçağın yoluna girmez."],
+["T","bicak","Masat (honing steel) ne işe yarar?",["Bıçağı paslanmaz yapar","Bıçak ağzını düzeltip hizalar, metal aşındırmaz","Bıçağı bileği taşı gibi bileyler","Sapı sağlamlaştırır"],1,"Masat kıvrılan ağzı yeniden hizalar. Gerçek bileme, yani metal alma işi, bileği taşıyla yapılır."],
+/* tat */
+["L","tat","Hangisi beş temel tattan biri DEĞİLDİR?",["Umami","Ekşi","Biberin yakıcılığı","Tuzlu"],2,"Biberin yakıcılığı kapsaisinin yarattığı bir acı (ağrı) hissidir, tat değildir. Beş temel tat tatlı, tuzlu, ekşi, kekre ve umamidir."],
+["L","tat","Hangi malzeme umami açısından en zengindir?",["Salatalık","Olgun domates ve parmesan","Şeker","Su"],1,"Olgun domates, eski peynirler, mantar ve soya sosu glutamat bakımından zengindir ve umami verir."],
+["L","tat","Yemeğin tuzu yerinde, ama 'yavan ve ağır' geliyor. İlk ne denersin?",["Daha çok tuz","Birkaç damla limon veya sirke","Bir kaşık tereyağı","Daha uzun pişirmek"],1,"Asit ağır ve yavan bir yemeği canlandırır. Tuz zaten yeterliyse sıradaki aday asittir."],
+["L","tat","Lezzetin 'dört direği' olarak bilinen dörtlü hangisidir?",["Tuz, yağ, asit, ısı","Şeker, un, tuz, su","Et, sebze, tahıl, süt","Biber, sarımsak, soğan, kimyon"],0,"Tuz lezzeti açar, yağ aromayı taşır, asit canlandırır, ısı dönüştürür."],
+["L","tat","Çorba çok tuzlu oldu. En etkili düzeltme hangisi?",["Bir kaşık şeker","Tuzsuz et suyu veya su ve biraz daha sebze ekleyerek seyreltmek","Yüksek ateşte kaynatmak","Karabiber eklemek"],1,"Tuz kaybolmaz. Kaynatmak suyu azaltıp tuzu yoğunlaştırır. Seyreltmek en etkili çözümdür. Asit ve tatlılık algıyı sadece biraz dengeler."],
+/* yontem */
+["T","yontem","Hangisi nemli ısı yöntemidir?",["Izgara","Buğulama","Sote","Fırında kızartma"],1,"Buğulama buhar kullanır. Diğerleri kuru ısı yöntemleridir."],
+["T","yontem","Sote ederken tavayı kalabalık yaparsan ne olur?",["Daha hızlı kızarır","Malzeme buhar salar ve kızaracağına haşlanır","Yağ daha az sıçrar","Hiçbir fark olmaz"],1,"Kalabalık tava sıcaklığı düşürür ve çıkan su buharlaşamaz. Malzeme kendi suyunda haşlanır."],
+["T","yontem","Yumurtayı kaynamadan, yaklaşık 70–80°C'lik suda yavaşça pişirmeye ne denir?",["Kızartma","Poşe etme","Blanşe","Braise"],1,"Poşe, suyun fokurdamadan hafifçe titrediği düşük ısıda pişirmedir. Poşe yumurta bu şekilde yapılır."],
+["T","yontem","Yeşil fasulyeyi kaynar suda kısa süre pişirip hemen buzlu suya almanın amacı nedir?",["Daha çok tuz çekmesi","Rengi parlak yeşil ve dokuyu diri tutmak","Vitaminleri artırmak","Acılığı artırmak"],1,"Buzlu su pişmeyi anında durdurur. Renk parlak kalır ve sebze sararmaz, lapalaşmaz."],
+["T","yontem","Kuzu gerdan gibi bağ dokusu bol bir kesim için en iyi yöntem hangisi?",["Yüksek ateşte 3 dakika ızgara","Uzun süre kısık ateşte, az sıvıda kapalı pişirmek (braise)","Çiğ servis","Derin yağda 2 dakika"],1,"Kolajen uzun, nemli ve düşük ısıda jelatine dönüşür. Hızlı yöntemler sert kesimi lastik gibi bırakır."],
+/* baralet */
+["K","baralet","1 oz yaklaşık kaç mililitredir?",["5 ml","30 ml","100 ml","1 ml"],1,"1 oz ≈ 30 ml (tam olarak 29,6). Bar tariflerinde 30 ml olarak yuvarlanır."],
+["K","baralet","Shaker'ın üstüne oturan, yaylı süzgecin adı nedir?",["Julep","Hawthorne","Muddler","Jigger"],1,"Hawthorne süzgecin kenarındaki yay shaker ağzına oturur ve buzu tutar."],
+["K","baralet","Kokteyli buzla hazırlamanın amacı hangisidir?",["Sadece soğutmak","Soğutmak ve kontrollü biçimde sulandırmak","Rengini açmak","Alkolü artırmak"],1,"Buzun erimesi kokteylin dengesinin bir parçasıdır. Sulandırma olmadan çoğu klasik sert ve dengesiz gelir."],
+["K","baralet","Nane veya meyveyi bardağın dibinde ezmeye yarayan alet hangisi?",["Bar kaşığı","Muddler","Jigger","İnce süzgeç"],1,"Muddler bir tür tokmaktır. Nane hafifçe bastırılır, sertçe ezilirse acı tat verir."],
+["K","baralet","Hangi buz kokteyli en az ve en yavaş sulandırır?",["Kırık buz","Büyük, sert ve berrak buz küpü","Erimiş buz","Kar gibi ince buz"],1,"Büyük küpün yüzey alanı azdır, bu yüzden yavaş erir. Old Fashioned gibi içkilerde bu yüzden tek büyük küp kullanılır."],
+/* turk */
+["D","turk","Zeytinyağlı yaprak sarma genellikle nasıl servis edilir?",["Çok sıcak","Soğuk veya oda sıcaklığında","Donmuş","Kızartılarak"],1,"Zeytinyağlılar zeytinyağıyla pişirilir ve soğuk servis edilir. Soğuyunca zeytinyağı lezzeti en iyi hâline gelir."],
+["D","turk","Adana ve Urfa kebabı arasındaki temel fark nedir?",["Biri tavuk, biri kuzu","Adana acılı, Urfa acısızdır","Urfa fırında pişer","Adana kebabı şişe geçirilmez"],1,"İkisi de zırhla çekilmiş kuzu kıymasından yapılır. Adana pul biberle acılı, Urfa ise acısızdır."],
+["D","turk","İskender kebap hangi şehirle özdeşleşmiştir?",["Gaziantep","Bursa","Erzurum","İzmir"],1,"İskender, döner etinin pide üzerinde domates sosu, tereyağı ve yoğurtla servis edilmesidir ve Bursa'ya aittir."],
+["D","turk","Hangisi UNESCO Somut Olmayan Kültürel Miras listesindeki Türk mutfağı unsurlarından biridir?",["Türk kahvesi kültürü ve geleneği","Hamburger","Pizza Napoletana","Suşi"],0,"Türk kahvesi kültürü 2013'te, keşkek geleneği 2011'de listeye girmiştir. Napoli pizzacılığı da listededir ama İtalya'ya aittir."],
+["D","turk","Türk kahvesi pişirmenin doğru yolu hangisidir?",["Kaynar suyu kahvenin üstüne dökmek","Cezvede soğuk su, ince çekilmiş kahve ve isteğe göre şekeri karıştırıp kısık ateşte köpürene kadar ısıtmak","Filtre makinesinde demlemek","Kahveyi 10 dakika kaynatmak"],1,"Soğuk suyla yavaş ısıtmak köpüğün oluşmasını sağlar. Kaynatmak köpüğü bozar ve acılaştırır."],
+["D","turk","2015 yılında UNESCO Gastronomi Şehri seçilen ilk Türk şehri hangisidir?",["İstanbul","Gaziantep","Konya","Trabzon"],1,"Gaziantep 2015'te seçildi. Ardından Hatay (2017) ve Afyonkarahisar (2019) geldi."],
+/* spirit */
+["K","spirit","Cinin baskın aromasını hangi bitki verir?",["Ardıç","Nane","Vanilya","Anason"],0,"Cin, ardıç ağırlıklı bitkilerle aromalandırılır. Ardıç yoksa cin sayılmaz."],
+["K","spirit","Tekila hangi bitkiden yapılır?",["Şeker kamışı","Mavi agav","Arpa","Patates"],1,"Tekila Meksika'da mavi Weber agavından yapılır. Mezcal ise farklı agav türlerinden de yapılabilir."],
+["K","spirit","Açılmış bir vermut şişesi neden buzdolabında saklanmalıdır?",["Çünkü vermut bir şaraptır ve oksitlenip bozulur","Çünkü soğuk alkol oranını artırır","Çünkü rengi değişmesin","Saklanmasına gerek yoktur"],0,"Vermut aromalandırılmış ve sertleştirilmiş bir şaraptır. Açıldıktan sonra buzdolabında birkaç hafta iyi kalır."],
+["K","spirit","Bourbon'un yasal tanımında hangisi zorunludur?",["İskoçya'da üretilmek","En az %51 mısır ve yeni, içi yakılmış meşe fıçı","Turba ile kurutulmuş arpa","En az 12 yıl yıllandırılmak"],1,"Bourbon ABD'de en az %51 mısırla yapılır ve yeni, içi yakılmış meşe fıçıda olgunlaşır. Bu fıçı vanilya ve karamel notalarını verir."],
+["K","spirit","Rom hangi hammaddeden yapılır?",["Üzüm","Şeker kamışı veya melas","Mısır","Pirinç"],1,"Rom şeker kamışından veya şeker üretiminin yan ürünü olan melastan yapılır."],
+["K","spirit","Mezcal'in is aromasının kaynağı nedir?",["Fıçıya duman verilmesi","Agav kalplerinin toprak çukurlarda kavrulması","İçine çay eklenmesi","Uzun yıllandırma"],1,"Geleneksel mezcalde agav kalpleri taş ve odunla ısıtılmış toprak çukurlarda pişirilir. İs aroması buradan gelir."],
+/* kimya */
+["L","kimya","Kızarmış etin kahverengi kabuğu ve yoğun lezzetini hangi tepkime yaratır?",["Fermantasyon","Maillard reaksiyonu","Oksidasyon","Emülsiyon"],1,"Maillard, proteinler ve şekerlerin yaklaşık 140°C'nin üstünde tepkimesiyle renk ve aroma üretir."],
+["L","kimya","Eti tavaya koymadan önce kâğıt havluyla kurulamak neden önemlidir?",["Tuzun yapışması için","Yüzeydeki su 100°C'de takılıp kızarmayı engellemesin diye","Etin daha hızlı çözülmesi için","Yağ sıçramasın diye, başka bir önemi yok"],1,"Islak yüzeyde enerji önce suyu buharlaştırmaya gider ve sıcaklık 100°C'de kalır. Kuru yüzey hemen kızarır."],
+["L","kimya","'Eti yüksek ateşte mühürlemek suyunu içinde hapseder.' Bu ifade için doğru olan hangisi?",["Tamamen doğru","Bir efsanedir. Mühürlemek lezzet katar, ama suyu hapsetmez","Sadece tavukta doğrudur","Sadece balıkta doğrudur"],1,"Deneyler mühürlenen etin de aynı oranda su kaybettiğini gösterir. Mühürlemenin değeri Maillard lezzetidir."],
+["L","kimya","Tavanın dibinde kalan kahverengi parçalara ne ad verilir?",["Roux","Fond","Glaze","Zest"],1,"Fond saf lezzettir. Sıvı ile deglaze edilerek sosa dönüştürülür."],
+["L","kimya","Soğanı 40 dakika kısık ateşte kavurunca tatlanır ve koyulaşır. Bunun ana sebebi nedir?",["Soğandaki şekerlerin karamelleşmesi ve Maillard tepkimesi","Soğanın suyunu tamamen koruması","Yağın tatlı olması","Soğanın fermente olması"],0,"Yavaş kavurmada soğanın doğal şekerleri karamelleşir ve Maillard tepkimesi derinlik katar."],
+/* et */
+["T","et","Tavuk eti için güvenli iç sıcaklık kaç derecedir?",["50°C","63°C","74°C","90°C"],2,"Tavuk ve hindi 74°C'ye ulaşmalıdır. Bu sıcaklıkta Salmonella gibi bakteriler hızla ölür."],
+["T","et","Medium rare bir biftek yaklaşık hangi iç sıcaklıktadır?",["40–45°C","55–57°C","65–68°C","75°C ve üstü"],1,"Medium rare yaklaşık 55–57°C'dir. İçi pembe ve sulu olur."],
+["T","et","Pişen eti kesmeden önce 5–10 dakika dinlendirmenin faydası nedir?",["Etin soğuyup kolay kesilmesi","Suların etin içinde yeniden dağılması ve artık ısıyla pişmenin tamamlanması","Tuzun buharlaşması","Rengin koyulaşması"],1,"Dinlenen ette sular yerleşir ve kesince tabağa daha az akar. İç sıcaklık da birkaç derece yükselir."],
+["T","et","Bifteği liflerine dik kesmek neden önerilir?",["Daha güzel görünür, başka nedeni yok","Lifler kısalır ve et daha yumuşak çiğnenir","Et daha hızlı soğur","Tuz daha iyi işler"],1,"Uzun lifler çiğnemeyi zorlaştırır. Dik kesmek lifleri kısa parçalara böler."],
+["T","et","Balığın piştiğini nasıl anlarsın?",["Kenarları kömürleşince","Eti opaklaşıp çatalla kolayca ayrılmaya başlayınca","Derisi kendiliğinden düşünce","20 dakika geçince, her balıkta"],1,"Pişen balık şeffaflığını kaybeder ve kat kat ayrılır. Fazla pişirmek balığı kurutur."],
+/* teknik */
+["K","teknik","Hangi kokteyl çalkalanmalıdır (shake)?",["Martini","Whiskey Sour","Manhattan","Negroni"],1,"Whiskey Sour limon suyu içerir. Narenciye, meyve suyu, süt veya yumurta varsa çalkalanır. Diğer üçü sadece alkollü malzemeden oluşur ve karıştırılır."],
+["K","teknik","'Dry shake' nedir?",["Buzsuz çalkalama, genellikle yumurta akı köpürtmek için","Sadece kuru vermutla çalkalama","Shaker'ı kurulamak","Alkolsüz kokteyl yapmak"],0,"Buzsuz çalkalama yumurta akındaki proteinleri açarak yoğun bir köpük oluşturur. Ardından buzla tekrar çalkalanır."],
+["K","teknik","Klasik sour oranı (baz : ekşi : tatlı) hangisidir?",["1 : 1 : 1","2 : ¾ : ¾","1 : 3 : 3","4 : 0 : 1"],1,"60 ml içki, yaklaşık 22 ml ekşi ve 22 ml şurup. Bazı barlar 2 : 1 : 1 kullanır, ama mantık aynıdır."],
+["K","teknik","Mojito yaparken nane neden sertçe ezilmez?",["Nane pahalıdır","Sert ezilen nane acı ve otsu bir tat bırakır, hafif bastırmak aromayı çıkarmaya yeter","Bardak kırılır","Nane rengi kaybolur"],1,"Nanenin aroması yaprak yüzeyindeki yağlardadır. Hafif bastırmak yeter. Yaprağı parçalamak klorofil acılığını çıkarır."],
+["K","teknik","Moscow Mule hangi aileden bir kokteyldir ve neyle yapılır?",["Sour, cin ve limonla","Highball, votka, zencefilli gazoz ve lime ile","Spirit-forward, viski ve vermutla","Flip, yumurta ve romla"],1,"Moscow Mule bir highballdur: baz içki ve gazlı içecek. Geleneksel olarak bakır kupada servis edilir."],
+["K","teknik","Cin tonik nasıl hazırlanır?",["Shaker'da sertçe çalkalanır","Buzla dolu bardakta doğrudan yapılır (build), tonik nazikçe eklenir","Blenderde çekilir","Isıtılır"],1,"Gazlı içecekler çalkalanmaz, yoksa gaz kaçar. Bardakta build edilir."],
+/* sos */
+["L","sos","Roux hangi iki malzemeden yapılır?",["Un ve yağ, eşit ağırlıkta","Nişasta ve su","Yumurta ve tereyağı","Süt ve şeker"],0,"Roux eşit ağırlıkta un ve yağın birlikte pişirilmesidir. Pişme süresi rengini ve tadını belirler."],
+["L","sos","Beşamel sosun temeli hangisidir?",["Koyu et suyu ve kahverengi roux","Süt ve beyaz roux","Yumurta sarısı ve tereyağı","Domates ve zeytinyağı"],1,"Beşamel süt ile koyulaştırılmış beyaz roux'dur. Lazanya ve mussakanın klasik sosudur."],
+["L","sos","Hollandez sosu bir ... sostur.",["Roux ile koyulaştırılmış","Emülsiyon (yumurta sarısı ve tereyağı)","Nişastalı","Şekerli"],1,"Hollandez yumurta sarısı ve eritilmiş tereyağından oluşan sıcak bir emülsiyondur. Roux içermez."],
+["L","sos","Beşamele rendelenmiş peynir eklersen hangi sos olur?",["Velouté","Mornay","Espagnole","Beurre blanc"],1,"Mornay beşamelin yavru sosudur. Graten yemeklerinde sık kullanılır."],
+["L","sos","Kahverengi roux'nun koyulaştırma gücü beyaz roux'ya göre nasıldır?",["Daha güçlüdür","Daha zayıftır","Aynıdır","Hiç koyulaştırmaz"],1,"Uzun pişen undaki nişasta kısmen parçalanır. Aynı kıvam için daha çok kahverengi roux gerekir."],
+/* fransit */
+["D","fransit","Mirepoix hangi üç sebzeden oluşur?",["Domates, biber, soğan","Soğan, havuç, kereviz sapı","Sarımsak, maydanoz, limon","Patates, pırasa, lahana"],1,"Klasik mirepoix 2 ölçü soğan, 1 ölçü havuç ve 1 ölçü kereviz sapıdır."],
+["D","fransit","Makarnanın 'al dente' pişmesi ne demektir?",["Lapa gibi yumuşak","Dişe gelen, ortası hafif diri","Kıtır kıtır","Soğuk servis edilen"],1,"Al dente 'dişe' demektir. Makarna sosla tavada birleşirken pişmeye biraz daha devam eder."],
+["D","fransit","Klasik İtalyan carbonara tarifinde hangisi yoktur?",["Yumurta","Pecorino peyniri","Krema","Karabiber"],2,"Gerçek carbonarada krema yoktur. Kremamsı doku yumurta, peynir ve makarna suyunun emülsiyonundan gelir."],
+["D","fransit","Risotto için hangi pirinç kullanılır?",["Basmati","Arborio veya carnaroli","Yasemin pirinci","Yabani pirinç"],1,"Kısa taneli ve nişastası bol bu çeşitler karıştırıldıkça nişasta salar ve risottoya kremamsı yapı verir."],
+["D","fransit","Makarna suyunun bir kısmını ayırmanın amacı nedir?",["Çorba yapmak","Nişastalı suyla sosu bağlayıp makarnaya yapıştırmak","Makarnayı soğutmak","Tuzu azaltmak"],1,"Nişastalı su doğal bir bağlayıcıdır. Sosun yağını ve suyunu birleştirir ve parlatır."],
+["D","fransit","Profesyonel mutfakta şeften sonra gelen, mutfağı yöneten ikinci kişiye ne denir?",["Garson","Sous chef","Sommelier","Commis"],1,"Sous chef şefin yardımcısıdır. Commis ise en alt basamaktaki çırak aşçıdır."],
+/* emulsiyon */
+["L","emulsiyon","Mayonezi bir arada tutan yumurta sarısındaki madde hangisidir?",["Gluten","Lesitin","Kolajen","Kafein"],1,"Lesitin bir emülgatördür. Bir ucu suyu, bir ucu yağı tutar ve damlacıkları sabitler."],
+["L","emulsiyon","Klasik vinegret oranı (yağ : sirke) hangisidir?",["1 : 1","3 : 1","1 : 3","10 : 1"],1,"3 ölçü yağa 1 ölçü sirke. Bir çay kaşığı hardal emülsiyonu daha kalıcı yapar."],
+["L","emulsiyon","Mayonez kesildi (yağ ayrıştı). En iyi kurtarma yöntemi hangisi?",["Daha hızlı yağ eklemek","Yeni bir yumurta sarısı alıp kesilmiş karışımı ona damla damla çırparak eklemek","Buzdolabına koymak","Kaynatmak"],1,"Yeni sarı yeni bir emülgatör sağlar. Karışım yavaş eklenirse emülsiyon yeniden kurulur."],
+["L","emulsiyon","Tava sosunun sonunda ocaktan alıp soğuk tereyağı çırparak eklemeye ne denir?",["Deglaze","Monter au beurre","Flambe","Blanşe"],1,"Monter au beurre sosa parlaklık ve kıvam verir. Sos kaynarsa tereyağı ayrışır."],
+["L","emulsiyon","Beurre blanc neden kaynatılmamalıdır?",["Şarap uçar","Tereyağı emülsiyonu bozulur ve yağ ayrışır","Rengi koyulaşır","Tuzu artar"],1,"Beurre blanc kararsız bir emülsiyondur. Ilık tutulur, kaynarsa ayrışır."],
+/* klasik */
+["K","klasik","Negroni'nin klasik oranı hangisidir?",["Cin, Campari, tatlı vermut 1:1:1","Cin 3, vermut 1","Votka, portakal suyu 1:2","Rom, lime, şeker 2:1:1"],0,"Eşit ölçülerde cin, Campari ve tatlı vermut. Buzla karıştırılır ve portakal kabuğuyla süslenir."],
+["K","klasik","Negroni'de cin yerine bourbon kullanırsan hangi kokteyl olur?",["Americano","Boulevardier","Manhattan","Sazerac"],1,"Boulevardier, Negroni'nin viskili kardeşidir. Cin yerine soda koyarsan Americano olur."],
+["K","klasik","Martini nasıl hazırlanır?",["Cin ve kuru vermut buzla karıştırılır, soğuk kadehe süzülür","Votka ve portakal suyu çalkalanır","Cin ve tonik bardakta yapılır","Rom ve limon çalkalanır"],0,"Martini sadece alkollü malzemeden oluşur, bu yüzden karıştırılır. Bu, içkiyi berrak ve ipeksi tutar."],
+["K","klasik","Old Fashioned'ın temel bileşenleri hangileridir?",["Viski, şeker, bitter ve portakal kabuğu","Votka, kızılcık ve lime","Cin, limon ve soda","Tekila, greyfurt ve tuz"],0,"Old Fashioned kokteylin en eski tarzına yakındır: içki, şeker, su (buz) ve bitter."],
+["K","klasik","Manhattan'ın klasik bileşimi hangisidir?",["Rye veya bourbon, tatlı vermut, bitter","Cin, kuru vermut","Rom, ananas, hindistan cevizi","Votka, kahve likörü, espresso"],0,"Manhattan karıştırılarak hazırlanır ve kokteyl vişnesiyle süslenir."],
+["K","klasik","Bir klasiği temel alıp kendi tarifini yaratmanın en güvenli yolu hangisidir?",["Bütün malzemeleri değiştirmek","Bir malzemeyi aynı rolü üstlenen başka bir malzemeyle değiştirip oranı korumak","Oranları rastgele seçmek","Ölçmeden dökmek"],1,"Şablon ve oran dengeyi korur. Tek bir değişkeni değiştirmek sonucu öngörülebilir yapar."],
+/* asyalatin */
+["D","asyalatin","Japon dashi'sinin iki temel malzemesi hangileridir?",["Soya sosu ve şeker","Kombu yosunu ve katsuobushi (kurutulmuş palamut)","Miso ve tofu","Pirinç sirkesi ve zencefil"],1,"Kombu glutamat, katsuobushi inozinat verir. İkisi birlikte umamiyi katlar."],
+["D","asyalatin","Kimchi'nin ekşi ve derin tadı hangi süreçten gelir?",["Kızartma","Laktik asit fermantasyonu","Tütsüleme","Kurutma"],1,"Laktik asit bakterileri sebzedeki şekerleri asite çevirir. Bu hem tat verir hem de saklamayı kolaylaştırır."],
+["D","asyalatin","Ceviche için doğru olan hangisidir?",["Balık ısıyla pişirilir","Lime suyu balığın görünüşünü ve dokusunu değiştirir, ama tüm mikropları öldürmez, bu yüzden çok taze balık şarttır","Donmuş ve bayat balık da olur","Balık sirkede bir hafta bekletilir"],1,"Asit proteinleri denatüre eder ve balık opaklaşır. Ancak bu ısıyla pişirme kadar güvenli değildir."],
+["D","asyalatin","Meksika mutfağında nikstamalizasyon nedir?",["Biberlerin kurutulması","Mısırın kireçli (alkali) suda pişirilmesi","Çikolatanın kavrulması","Etin marine edilmesi"],1,"Alkali işlem mısırın besin değerini artırır ve tortilla hamuru yapılabilmesini sağlar."],
+["D","asyalatin","'Wok hei' neyi ifade eder?",["Wokun temizlenmesini","Çok yüksek ısıda hızlı pişirmenin verdiği isli, kavrulmuş aromayı","Bir tür soya sosunu","Buğulama sepetini"],1,"'Wok'un nefesi' anlamına gelir ve çok yüksek ısı gerektirir."],
+["D","asyalatin","Suşi pirinci neyle tatlandırılır?",["Tereyağı ve tuz","Pirinç sirkesi, şeker ve tuz","Soya sosu ve bal","Limon ve zeytinyağı"],1,"Pirinç sirkesi pirince hafif ekşilik ve parlaklık verir."],
+/* pasta */
+["T","pasta","Pastacılıkta malzemeleri ölçmenin en doğru yolu hangisidir?",["Su bardağı","Terazi ile gram olarak","Göz kararı","Çay kaşığı"],1,"Bir bardak un kişiden kişiye 20–30 gram değişebilir. Terazi her seferinde aynı sonucu verir."],
+["T","pasta","Tarifte ayran veya yoğurt varsa kabartıcı olarak karbonat neden işe yarar?",["Karbonat aside ihtiyaç duyar, asidi ayran sağlar","Karbonat sütle tepkimeye girmez","Ayran mayayı besler","Karbonat şekerle kabarır"],0,"Karbonat (bazik) asitle tepkimeye girip karbondioksit üretir. Kabartma tozu ise kendi asidini taşır."],
+["T","pasta","Tart hamurunu çok uzun yoğurursan ne olur?",["Daha gevrek olur","Gluten gelişir ve hamur sert, lastiğimsi olur","Daha çok kabarır","Hiçbir fark olmaz"],1,"Gevrek hamurlar için gluten az gelişmelidir. Bu yüzden hamur az ve soğuk çalışılır."],
+["T","pasta","1000 g un ve 650 g su içeren bir hamurun hidrasyonu yüzde kaçtır?",["%35","%65","%100","%165"],1,"Fırıncı yüzdesinde un %100'dür. 650 / 1000 = %65."],
+["T","pasta","Kruvasanın kat kat kabarmasını sağlayan şey nedir?",["Bol maya","Laminasyon: tereyağı katlarındaki suyun buhara dönüşüp katları ayırması","Kabartma tozu","Yumurta akı"],1,"Hamur ve tereyağı defalarca katlanır. Fırında buhar katları birbirinden ayırır."],
+["T","pasta","Mayayı suyla aktifleştirirken su neden çok sıcak olmamalıdır?",["Su buharlaşır","Yaklaşık 50°C'nin üstünde maya ölür","Şeker erimez","Maya fazla kabarır"],1,"Maya canlı bir mantardır. Ilık su (yaklaşık 30–38°C) idealdir."],
+/* eslestirme */
+["G","eslestirme","Yağlı bir kızartmanın yanına hangi tür içecek ağzı en iyi temizler?",["Çok tatlı ve yoğun bir içecek","Asidi yüksek, ferah bir içecek","Sıcak süt","Oda sıcaklığında su"],1,"Asit yağı keser ve her lokmadan sonra ağzı tazeler."],
+["G","eslestirme","Tanenli bir kırmızı şarap neden yağlı kırmızı etle iyi gider?",["Tanen proteine ve yağa bağlanır, kuruluk hissi yumuşar","Et şarabı tatlandırır","Şarap eti pişirir","Hiçbir nedeni yok"],0,"Tanen ağızdaki proteinlere bağlanıp kuruluk yaratır. Etteki protein ve yağ bu etkiyi dengeler."],
+["G","eslestirme","Çok acılı (baharatlı) bir yemekle hangisi yanma hissini artırır?",["Hafif tatlı ve serin bir içecek","Yüksek alkollü sert içki","Ayran","Yoğurt sosu"],1,"Alkol kapsaisinin yakıcılığını artırır. Süt ürünleri ve hafif tatlılık ise yatıştırır."],
+["G","eslestirme","Yemek öncesi iştah açmak için içilen içkiye ne denir?",["Digestif","Aperitif","Shot","Nightcap"],1,"Aperitif genellikle kuru, acımsı ve hafiftir. Digestif yemekten sonra içilir."],
+["G","eslestirme","Bir tatlıyla eşleşecek içecek için temel kural nedir?",["İçecek tatlıdan daha az tatlı olmalı","İçecek en az tatlı kadar tatlı olmalı","Tatlıyla sadece su içilir","Tatlılık önemli değildir"],1,"İçecek tatlıdan daha kuruysa ekşi ve sert gelir."],
+/* barusta */
+["K","barusta","'Rich' (yoğun) şeker şurubunun oranı nedir?",["1 şeker : 1 su","2 şeker : 1 su","1 şeker : 4 su","Sadece şeker"],1,"Yoğun şurup daha az su içerdiği için kokteyli daha az sulandırır ve daha ipeksi doku verir."],
+["K","barusta","Buzsuz servis edilen bir kokteyl için en uygun bardak hangisidir?",["Highball","Soğutulmuş coupe","Bira bardağı","Kahve kupası"],1,"Saplı ve soğutulmuş kadeh içkiyi soğuk tutar. Highball uzun ve gazlı içkiler içindir."],
+["K","barusta","Portakal kabuğunu içkinin üstünde 'express' etmek ne işe yarar?",["Rengi değiştirir","Kabuktaki aromatik yağı yüzeye püskürterek kokuyu zenginleştirir","Alkolü artırır","Buzu eritir"],1,"İlk koku ilk yudumun algısını belirler. Yağ yüzeyde ince bir aroma tabakası bırakır."],
+["K","barusta","Oleo saccharum nedir?",["Bir tür bitter","Narenciye kabuklarının şekerle bekletilmesiyle elde edilen aromalı şurup","Zeytinyağlı kokteyl","Kahve likörü"],1,"Şeker kabuktaki yağları çeker ve yoğun aromalı bir şurup oluşur. Punch tariflerinin klasik temelidir."],
+["K","barusta","Bir kokteylin malzeme maliyeti 60 TL, satış fiyatı 300 TL. Maliyet oranı yüzde kaçtır?",["%5","%20","%50","%500"],1,"Maliyet oranı malzeme maliyetinin satış fiyatına bölümüdür: 60 / 300 = %20."],
+["K","barusta","Uzun, gazlı ve buzlu bir Tom Collins hangi bardakta servis edilir?",["Coupe","Collins bardağı","Shot bardağı","Şarap kadehi"],1,"Collins bardağı, adını bu kokteylden alır. Uzun ve dar yapısı gazı korur."]
+];
+const LV_OF_TAG={}; LESSONS.forEach(l=>l.tags.forEach(t=>LV_OF_TAG[t]=l.lv));
+const QB=RAW.map((r,i)=>({id:i,d:r[0],tag:r[1],q:r[2],o:r[3],a:r[4],e:r[5],lv:LV_OF_TAG[r[1]]||1}));
+
+// [alan, rütbe, başlık, metin]
+const CARDS=[
+["T",1,"Tehlike Bölgesi","Yaklaşık 5–60°C. Bakteriler en hızlı burada çoğalır. Soğuk soğuk, sıcak sıcak kalsın."],
+["T",1,"2 Saat Kuralı","Pişmiş yemek oda sıcaklığında 2 saatten fazla kalmaz. Sığ kaplara böl, buzdolabına koy."],
+["T",1,"Renkli Tahtalar","Kırmızı çiğ et, sarı tavuk, mavi balık, yeşil sebze. Ayrı tahta, çapraz bulaşmayı önler."],
+["T",1,"Pençe Eli","Parmak uçları içe kıvrık, bıçak boğumlara yaslı. Parmak ucu asla bıçağın yolunda olmaz."],
+["T",1,"Keskin Bıçak Güvenlidir","Kör bıçak kayar ve daha çok kuvvet ister. Kazalar çoğunlukla kör bıçakla olur."],
+["T",1,"Kalabalık Tava","Tavayı doldurma. Malzeme arasında boşluk kalmazsa kızarmaz, haşlanır."],
+["L",1,"Beş Tat","Tatlı, tuzlu, ekşi, kekre ve umami. Biberin yakması tat değil, ağrı hissidir."],
+["L",1,"Önce Tuz, Sonra Asit","Yemek eksik geliyorsa önce bir tutam tuz, sonra birkaç damla limon dene."],
+["L",1,"Sık Tat Al","İyi aşçı pişirirken defalarca tadar. Tuzu azar azar ver, sonda tek seferde değil."],
+["K",1,"1 oz = 30 ml","Bar tariflerinin dili oz'dur. ¾ oz ≈ 22 ml, ½ oz = 15 ml, ¼ oz ≈ 7 ml."],
+["K",1,"Buz Bir Malzemedir","Buz soğutur ve sulandırır. Erime hata değil, dengenin parçasıdır. Büyük küp yavaş erir."],
+["K",1,"Her Şeyi Ölç","Göz kararı her seferinde farklı içki demektir. Jigger kullanmak bir ustalık işaretidir."],
+["D",1,"Zeytinyağlılar","Zeytinyağıyla pişer, soğuk servis edilir. Ege mutfağının kalbidir."],
+["D",1,"Türk Kahvesi","UNESCO mirası (2013). Soğuk su, ince kahve, kısık ateş ve korunmuş bir köpük."],
+["D",1,"Gastronomi Şehirleri","UNESCO Gastronomi Şehirleri: Gaziantep (2015), Hatay (2017), Afyonkarahisar (2019)."],
+["K",2,"Shake mi, Stir mı?","Narenciye, meyve suyu, süt veya yumurta varsa çalkala. Sadece alkol varsa karıştır."],
+["K",2,"Sour Formülü","Baz + ekşi + tatlı = 2 : ¾ : ¾. Daiquiri, Margarita ve Whiskey Sour aynı aileden."],
+["K",2,"Dry Shake","Yumurta akını önce buzsuz çalkala, köpürsün. Sonra buzla tekrar çalkala."],
+["K",2,"Vermut Bir Şaraptır","Açılan vermut buzdolabına girer. Oda sıcaklığında haftalar içinde bayatlar."],
+["K",2,"Agav Ailesi","Tekila mavi agavdan yapılır. Mezcal başka agavlardan da yapılabilir ve kavrulmaktan gelen is aroması taşır."],
+["L",2,"Maillard","Yaklaşık 140°C'nin üstünde protein ve şeker birleşir ve kahverengi kabuk ile derin aroma oluşur. Kuru yüzey şarttır."],
+["L",2,"Mühürleme Efsanesi","Kızartmak suyu hapsetmez. Lezzet katar. Sululuk doğru iç sıcaklıktan gelir."],
+["L",2,"Roux","Eşit ağırlıkta un ve yağ. Beyaz, sarı veya kahverengi. Koyulaştıkça gücü azalır, aroması artar."],
+["L",2,"Beş Ana Sos","Beşamel, velouté, espagnole, domates ve hollandez. Yüzlerce sos bunlardan türer."],
+["T",2,"Güvenli İç Sıcaklık","Tavuk 74°C, kıyma 71°C. Termometre en kalın noktaya, kemiğe değmeden."],
+["T",2,"Dinlendir","Et ateşten sonra 5–10 dakika dinlenir ve birkaç derece daha ısınır. Hedefin biraz altında al."],
+["D",2,"Mirepoix","Soğan, havuç ve kereviz 2:1:1. Fransız çorba ve soslarının sessiz temeli."],
+["D",2,"Makarna Suyu","Altın sıvı. Nişastası sosu bağlar. Süzmeden önce bir bardak ayır."],
+["L",3,"Emülsiyon","Yağ ve su, bir emülgatör sayesinde birlikte durur. Lesitin ve hardal en bilinenleridir."],
+["L",3,"Monter au Beurre","Sosu ocaktan al, soğuk tereyağını çırparak ekle. Parlaklık ve kıvam gelir."],
+["K",3,"Negroni Ailesi","Negroni 1:1:1. Bourbon ile Boulevardier, soda ile Americano olur."],
+["K",3,"Saplı Kadeh","Buzsuz servis edilen kokteyller saplı ve soğutulmuş kadehe konur. Sap, elin sıcaklığını içkiden uzak tutar."],
+["K",3,"Express","Kabuğu bardağın üstünde sık. Yüzeydeki yağ ilk kokuyu, ilk koku da ilk yudumu belirler."],
+["D",3,"Dashi","Kombu ve katsuobushi. Glutamat ile inozinat birleşince umami katlanır."],
+["D",3,"Ceviche Uyarısı","Asit balığı opaklaştırır ama mikropları ısı kadar öldürmez. Sadece çok taze balık."],
+["T",3,"Fırıncı Yüzdesi","Un her zaman %100'dür. 1000 g un ve 650 g su %65 hidrasyondur."],
+["T",3,"Karbonat ve Kabartma Tozu","Karbonat bir asit ister (ayran, limon). Kabartma tozu kendi asidini taşır."],
+["G",3,"Asit Yağı Keser","Yağlı yemeğe ekşi içecek. Her yudum ağzı yeniden açar."],
+["G",3,"Acı ve Alkol","Yüksek alkol acının yakmasını artırır. Acılı yemeğe hafif, serin ve hafif tatlı içecek."]
+].map((c,i)=>({id:i,d:c[0],lv:c[1],t:c[2],b:c[3]}));
+
+const REG={
+T:{n:"Bulaşıkhane Mahzeni",desc:"Mahzende çapraz bulaşma balçıkları ve kör bıçak goblinleri dolaşıyor. Temizlik ve tekniğinle onları temizle.",mons:[["Çapraz Bulaşma Balçığı","🦠"],["Kör Bıçak Goblini","👺"],["Kalabalık Tava Trolü","🧌"],["Yanık Tencere Hayaleti","👻"]],boss:["Kızgın Yağ Ejderhası","🐉"]},
+L:{n:"Sos Kulesi",desc:"Kulede topaklanan roux golemleri ve kesik mayonez ruhları kol geziyor. Lezzetin dört direğiyle düzeni kur.",mons:[["Topak Roux Golemi","🗿"],["Kesik Mayonez Ruhu","🫥"],["Yavan Çorba Balçığı","🫠"],["Yanık Sarımsak Yarasası","🦇"]],boss:["Ayrışmış Hollandez Hidrası","🐍"]},
+D:{n:"Baharat Limanı",desc:"Limana dünyanın dört bir yanından gemiler yanaşıyor. Her geminin bir tarifi, her tarifin bir bekçisi var.",mons:[["Kremalı Carbonara Sapkını","🧟"],["Bayat Balık Sireni","🧜"],["Lapa Makarna Yılanı","🐍"],["Soğumuş Wok Golemi","⚙️"]],boss:["Kayıp Tarifler Leviathanı","🐋"]},
+K:{n:"Gece Barı",desc:"Gece yarısı barında sulanmış buz elementalleri ve ölçüsüz döküm cinleri dans ediyor. Jigger'ını kap.",mons:[["Sulanmış Buz Elementali","🧊"],["Ölçüsüz Döküm Cini","🧞"],["Ezik Nane Perisi","🧚"],["Gazı Kaçmış Tonik Kurbağası","🐸"]],boss:["Çalkalanmış Martini Titanı","🍸"]}
+};
+const CLASSES={
+war:{n:"Ateş Başı Aşçı",d:"+20 maksimum can. Mahzende daha uzun dayanırsın."},
+sage:{n:"Bilge Gurme",d:"Tüm XP kazançlarına +%15. Daha hızlı seviye atlarsın."},
+bard:{n:"Gece Barmeni",d:"Tüm altın kazançlarına +%30. Bahşişler cebini doldurur."}
+};
+const TITLES=[[1,"Bulaşıkçı Çırak"],[3,"Komi"],[5,"Hazırlık Aşçısı"],[8,"Kısım Şefi"],[11,"Sous Chef"],[15,"Baş Şef"],[20,"Lezzet Efsanesi"]];
+const TASKS=[
+{k:"quest",t:"Günün dersini tamamla",need:1,xp:0,g:0,note:"ders ödülü"},
+{k:"kill",t:"Mahzende 2 canavar yen",need:2,xp:25,g:15},
+{k:"duel",t:"Bir mutfak yarışı bitir",need:1,xp:20,g:10},
+{k:"cards",t:"3 tarif kartı oku",need:3,xp:15,g:10}
+];
+
+/* ============ DURUM ============ */
+const KEY="lezzet-diyari-v1";
+const REGS=["T","L","D","K"];
+const fmt=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const today=()=>fmt(new Date());
+const yesterday=()=>{const d=new Date();d.setDate(d.getDate()-1);return fmt(d)};
+const dayIdx=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const need=l=>60+l*40;
+const maxHp=()=>100+(S.lvl-1)*10+(S.cls==="war"?20:0);
+const titleOf=l=>TITLES.filter(t=>l>=t[0]).pop()[1];
+const tierCount=t=>LESSONS.filter(l=>l.lv===t).length;
+const tierDone=t=>LESSONS.filter(l=>l.lv===t&&S.lessonsDone.includes(l.id)).length;
+// Rütbe: temelden başlar. Bir rütbedeki tüm dersleri bitirince (veya yeterli seviyeye gelince) sonraki açılır.
+function rank(){
+  let t=1;
+  if(tierDone(1)>=tierCount(1)||S.lvl>=6) t=2;
+  if(t===2&&(tierDone(2)>=tierCount(2)||S.lvl>=12)) t=3;
+  return t;
+}
+function rankCheck(){
+  const r=rank();
+  if(r>(S.rank||1)){S.rank=r;toast("Yeni rütbe: "+TIERS[r].n+"! "+TIERS[r].d+" seviye sorular açıldı.");ui.camp="Usta önlüğüne yeni bir şerit dikti. Artık bir "+TIERS[r].n+"sın. Mahzende ve yarışta "+TIERS[r].d.toLowerCase()+" seviye sorular seni bekliyor."}
+}
+const lvTag=lv=>`<span class="dom lv">${TIERS[lv].n} · ${TIERS[lv].d}</span>`;
+
+function load(){try{const r=localStorage.getItem(KEY);return r?JSON.parse(r):null}catch(e){return null}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+let S=load();
+const ui={view:"kamp",battle:null,duel:null,ls:null,lib:{tab:"lessons",f:"all",open:null},cls:"sage",confirmReset:false,camp:null};
+
+function newDaily(){
+  let lid=LESSONS.findIndex(l=>!S.lessonsDone.includes(l.id));
+  if(lid<0) lid=dayIdx()%LESSONS.length;
+  return {day:today(),lesson:lid,prog:{quest:0,kill:0,duel:0,cards:0},paid:{}};
+}
+function dayCheck(){
+  if(!S) return;
+  if(S.daily.day!==today()){
+    S.hp=maxHp();
+    S.daily=newDaily();
+    if(S.lastQuest!==yesterday() && S.lastQuest!==today()) S.streak=0;
+    ui.camp="Yeni bir gün doğdu. Handa dinlendin ve canın tamamen doldu.";
+    save();
+  }
+}
+function createChar(name,cls){
+  S={name,cls,lvl:1,xp:0,gold:40,hp:0,potions:2,hints:2,streak:0,lastQuest:null,lessonsDone:[],cardsSeen:[],rank:1,
+     stats:{T:[0,0],L:[0,0],D:[0,0],K:[0,0]},kills:{T:0,L:0,D:0,K:0},bosses:{},wrong:[],bestDuel:0,daily:null};
+  S.hp=maxHp(); S.daily=newDaily(); save();
+}
+function gainXP(n){
+  n=Math.round(n*(S.cls==="sage"?1.15:1)); S.xp+=n;
+  while(S.xp>=need(S.lvl)){S.xp-=need(S.lvl);S.lvl++;S.hp=maxHp();addGold(20,true);toast("Seviye atladın! Seviye "+S.lvl+" · "+titleOf(S.lvl))}
+  return n;
+}
+function addGold(n,silent){n=Math.round(n*(S.cls==="bard"?1.3:1));S.gold+=n;return n}
+function rec(q,ok){
+  const d=q.d==="G"?"L":q.d; S.stats[d][1]++; if(ok) S.stats[d][0]++;
+  const w=S.wrong.indexOf(q.id);
+  if(!ok && w<0) S.wrong.push(q.id);
+}
+function prog(k,n){
+  const t=TASKS.find(x=>x.k===k); const p=S.daily.prog;
+  const before=p[k]; p[k]=Math.min(t.need,p[k]+(n||1));
+  if(before<t.need && p[k]>=t.need && !S.daily.paid[k]){
+    S.daily.paid[k]=1;
+    if(t.xp){const x=gainXP(t.xp),g=addGold(t.g);toast("Günlük görev tamam: "+t.t+" (+"+x+" XP, +"+g+" altın)")}
+  }
+}
+// Rütbeye uygun soru havuzu (temelden ileriye)
+function poolFor(filter,min){
+  const r=rank();
+  let p=QB.filter(q=>filter(q)&&q.lv<=r);
+  if(p.length<(min||4)) p=QB.filter(filter);
+  return p;
+}
+
+/* ============ ARAYÜZ ============ */
+const app=document.getElementById("app"),hdr=document.getElementById("hdr"),nav=document.getElementById("nav");
+function toast(m){const t=document.createElement("div");t.className="toast";t.textContent=m;document.getElementById("toasts").appendChild(t);setTimeout(()=>t.remove(),3200)}
+
+function headerHTML(){
+  const mh=maxHp();
+  return `<div class="hrow">
+    <div class="lvl" title="Seviye">${S.lvl}</div>
+    <div class="bars">
+      <div class="bar hp"><i style="width:${Math.max(0,S.hp)/mh*100}%"></i><span>CAN ${Math.max(0,S.hp)}/${mh}</span></div>
+      <div class="bar xp"><i style="width:${S.xp/need(S.lvl)*100}%"></i><span>XP ${S.xp}/${need(S.lvl)}</span></div>
+    </div>
+    <div class="purse"><div>${S.gold} altın</div><div>🍲${S.potions} 📜${S.hints}</div></div>
+  </div>`;
+}
+
+function qHTML(q,st){
+  let h=`<div class="row"><span class="dom dom-${q.d}">${DOM[q.d].n}</span>${q.lv?lvTag(q.lv):""}</div><p class="qtext">${q.q}</p><div class="opts">`;
+  st.order.forEach((oi,k)=>{
+    let c="opt"; const gone=st.hidden&&st.hidden.includes(oi);
+    if(st.picked!=null){ if(oi===q.a)c+=" right"; else if(oi===st.picked)c+=" wrong"; else c+=" dim"; }
+    else if(gone) c+=" gone";
+    h+=`<button class="${c}" data-act="ans" data-i="${oi}" ${st.picked!=null||gone?"disabled":""}><span class="key">${"ABCD"[k]}</span><span>${q.o[oi]}</span></button>`;
+  });
+  h+="</div>";
+  if(st.picked!=null){
+    const ok=st.picked===q.a;
+    h+=`<div class="explain ${ok?"ok":"no"}"><b>${ok?"Doğru!":st.picked===-1?"Süre doldu.":"Yanlış."}</b>${ok?"":"Doğru cevap: <em>"+q.o[q.a]+"</em>. "}${q.e}</div>`;
+  }
+  return h;
+}
+
+/* ----- Karakter oluşturma ----- */
+function createHTML(){
+  return `<section class="sec" style="padding-top:12px">
+    <p class="eyebrow">Lezzet Loncası · Önlüğünü bağla</p>
+    <h1 class="title-xl">Lezzet Diyarı</h1>
+    <p class="scene">Diyarın mutfaklarında ateşler sönmek üzere. Soslar topaklanıyor, kokteyller sulanıyor, eski tarifler unutuluyor. Lonca, bulaşıkhaneden başlayıp Baş Şef ve Usta Barmen olacak bir çırak arıyor. Hiçbir şey bilmene gerek yok. Her şey ilk günden, en temelden öğretilecek.</p>
+  </section>
+  <section class="sec">
+    <label class="eyebrow" for="nm">Kahramanının adı</label>
+    <input type="text" id="nm" maxlength="20" placeholder="Örneğin: Cal" autocomplete="off">
+  </section>
+  <section class="sec">
+    <p class="eyebrow">Sınıfını seç</p>
+    <div class="classes">${Object.entries(CLASSES).map(([k,c])=>`<button class="cls ${ui.cls===k?"on":""}" data-act="cls" data-k="${k}"><b>${c.n}</b><span class="muted">${c.d}</span></button>`).join("")}</div>
+  </section>
+  <section class="sec">
+    <p class="muted" style="font-size:14.5px">Üç rütbe var: <b>Çırak</b> (temel), <b>Kalfa</b> (orta), <b>Usta</b> (ileri). Her gün sıradaki dersi alırsın: konu anlatımı, ustanın çözdüğü örnek soru ve kısa sınav. Bir rütbenin derslerini bitirince sonraki rütbenin soruları açılır. Mahzende soru çözerek canavarlarla savaşır, Yarış'ta süreye karşı yarışır, Defter'de tarif kartları toplarsın.</p>
+    <button class="btn wide" data-act="create">Mutfağa gir</button>
+  </section>`;
+}
+
+/* ----- Han (ana ekran) ----- */
+function rankHTML(){
+  const r=rank();
+  const rows=[1,2,3].map(t=>{const d=tierDone(t),n=tierCount(t),open=t<=r;
+    return `<div class="mrow"><span style="color:${open?"var(--gold)":"var(--muted)"}">${open?"":"🔒 "}${TIERS[t].n}</span><span class="track"><i style="width:${d/n*100}%;background:var(--gold)"></i></span><span class="num muted" style="text-align:right">${d}/${n}</span></div>`}).join("");
+  const nextMsg=r<3?`Sonraki rütbe (${TIERS[r+1].n}) için ${TIERS[r].n} derslerinin hepsini bitir veya seviye ${r===1?6:12}'ya ulaş.`:"Bütün rütbeler açık. Artık tüm sorular seninle.";
+  return `<section class="panel"><div class="spread"><h2 style="font-size:20px">Rütbe: ${TIERS[r].n}</h2>${lvTag(r)}</div><div class="mast">${rows}</div><p class="muted" style="font-size:13.5px">${nextMsg}</p></section>`;
+}
+function campHTML(){
+  const L=LESSONS[S.daily.lesson]; const r=rank();
+  const pool=CARDS.filter(c=>c.lv<=r); const card=pool[dayIdx()%pool.length];
+  const seen=S.cardsSeen.includes(card.id);
+  const tasks=TASKS.map(t=>{const p=S.daily.prog[t.k],done=p>=t.need;return `<div class="task ${done?"done":""}"><span class="box">${done?"✓":""}</span><span class="t">${t.t} <span class="muted num">${p}/${t.need}</span></span><span class="r">${t.xp?"+"+t.xp+" XP":"+60 XP"}</span></div>`}).join("");
+  const mast=REGS.map(d=>{const [c,n]=S.stats[d];const pct=n?Math.round(c/n*100):0;return `<div class="mrow"><span style="color:${DOM[d].c}">${DOM[d].n}</span><span class="track"><i style="width:${pct}%;background:${DOM[d].c}"></i></span><span class="num muted" style="text-align:right">${n?pct+"%":"—"}</span></div>`}).join("");
+  const done=S.daily.prog.quest>=1;
+  return `
+  ${ui.camp?`<p class="scene">${ui.camp}</p>`:""}
+  <section class="sec">
+    <p class="eyebrow">${CLASSES[S.cls].n} · ${titleOf(S.lvl)}</p>
+    <div class="spread"><h1 style="font-size:30px">${esc(S.name)}</h1><span class="num" style="color:var(--gold)">🔥 ${S.streak} gün seri</span></div>
+  </section>
+  <section class="panel">
+    <div class="spread"><h2 style="font-size:20px">Günlük görev panosu</h2><span class="muted num" style="font-size:13px">${today()}</span></div>
+    <div class="tasks">${tasks}</div>
+    ${done?`<p class="muted" style="font-size:14.5px">Günün dersi tamam. Yarın sıradaki ders seni bekliyor. Daha fazlası için Defter'den bir sonraki dersi şimdiden çalışabilirsin.</p>`:`<button class="btn wide" data-act="nav" data-v="gorev">Bugünün dersi: ${L.title}</button>`}
+  </section>
+  ${rankHTML()}
+  <section class="sec">
+    <p class="eyebrow">Günün tarif kartı</p>
+    <button class="card ${seen||ui.lib.open===("c"+card.id)?"":"closed"}" data-act="card" data-id="${card.id}">
+      <div class="spread"><span class="dom dom-${card.d}">${DOM[card.d].n}</span><span class="seen">${seen?"okundu":"açmak için dokun · +3 XP"}</span></div>
+      <h3>${card.t}</h3><p class="b">${card.b}</p>
+    </button>
+  </section>
+  <section class="panel">
+    <h2 style="font-size:20px">Ustalık</h2>
+    <div class="mast">${mast}</div>
+    <p class="muted" style="font-size:13.5px">Doğru cevap oranı. Yanık Tencere Mezarlığı'nda ${S.wrong.length} hayalet seni bekliyor.</p>
+  </section>
+  <section class="panel">
+    <h2 style="font-size:20px">Hanın kileri</h2>
+    <div class="spread"><span>🍲 Şifalı çorba <span class="muted">(+40 can)</span></span><span class="row"><button class="btn small ghost" data-act="drink" ${S.potions<1||S.hp>=maxHp()?"disabled":""}>İç</button><button class="btn small" data-act="buy" data-k="potion" ${S.gold<25?"disabled":""}>25 altın</button></span></div>
+    <div class="spread"><span>📜 Şefin notu <span class="muted">(2 yanlış şıkkı siler)</span></span><button class="btn small" data-act="buy" data-k="hint" ${S.gold<15?"disabled":""}>15 altın</button></div>
+  </section>
+  <section class="sec">
+    <p class="muted" style="font-size:13.5px">İlerlemen bu cihazda saklanır.</p>
+    ${ui.confirmReset?`<div class="row"><span>Tüm ilerleme silinsin mi?</span><button class="btn small" style="background:var(--hp)" data-act="reset2">Evet, sil</button><button class="btn small ghost" data-act="reset0">Vazgeç</button></div>`:`<button class="btn small ghost" data-act="reset1" style="justify-self:start">İlerlemeyi sıfırla</button>`}
+  </section>`;
+}
+
+/* ----- Ders oturumu (görev ve defter) ----- */
+function startLesson(lid,mode){
+  const L=LESSONS[lid];
+  let pool=shuffle(QB.filter(q=>L.tags.includes(q.tag)));
+  if(pool.length<3) pool=pool.concat(shuffle(QB.filter(q=>q.d===L.d&&!pool.includes(q))));
+  const qs=pool.slice(0,3).map(q=>q.id);
+  ui.ls={lid,mode,step:0,exPick:null,qs,qi:0,st:null,correct:0,reward:null};
+  newLsQ();
+}
+function newLsQ(){ui.ls.st={order:shuffle([0,1,2,3]),picked:null}}
+function lessonHTML(){
+  const s=ui.ls,L=LESSONS[s.lid];
+  const stepper=`<div class="stepper">${[0,1,2,3].map(i=>`<i class="${i<=s.step?"on":""}"></i>`).join("")}</div>`;
+  const head=`<section class="sec">${stepper}<p class="eyebrow">${s.mode==="quest"?"Günün dersi":"Defter çalışması"} · <span style="color:${DOM[L.d].c}">${DOM[L.d].n}</span></p><h1 style="font-size:28px">${L.title}</h1><div class="row">${lvTag(L.lv)}<span class="muted num" style="font-size:13px">Ders ${L.id+1}/${LESSONS.length}</span></div></section>`;
+  if(s.step===0) return head+`
+    <p class="scene">Yaşlı Usta önlüğünü silip tezgâha yaslanıyor: "${L.lv===1?"Hiç bilmiyorsan dert etme. En baştan anlatacağım.":L.lv===2?"Temeli öğrendin. Şimdi işin nedenine bakalım.":"Artık ustalık zamanı. Ayrıntıda kaybolma, ilkeyi yakala."}"</p>
+    <section class="panel"><p class="eyebrow">1 · Konu anlatımı</p><ul class="points">${L.points.map(p=>`<li>${p}</li>`).join("")}</ul>
+    <div class="tip"><b>Ustanın ipucu:</b> ${L.tip}</div></section>
+    <button class="btn wide" data-act="ls-next">Ustanın sorusuna geç</button>`;
+  if(s.step===1){
+    const ex=L.ex, st={order:[0,1,2,3],picked:s.exPick};
+    let h=head+`<section class="panel"><p class="eyebrow">2 · Usta çözümü</p><p class="muted" style="font-size:14.5px">Önce sen dene, sonra usta adım adım çözsün.</p>`;
+    h+=qHTML({d:L.d,q:ex.q,o:ex.o,a:ex.a,e:""},st).replace(/<div class="explain[\s\S]*$/,"");
+    if(s.exPick!=null) h+=`<div class="steps"><p class="eyebrow" style="border:0;padding:0">Ustanın çözümü</p>${ex.steps.map((x,i)=>`<p><b class="num">${i+1}.</b> ${x}</p>`).join("")}</div>`;
+    h+=`</section>`;
+    if(s.exPick!=null) h+=`<button class="btn wide" data-act="ls-next">Sınava geç (3 soru)</button>`;
+    return h;
+  }
+  if(s.step===2){
+    const q=QB[s.qs[s.qi]];
+    let h=head+`<section class="panel"><div class="spread"><p class="eyebrow">3 · Sınav</p><span class="num muted">${s.qi+1}/${s.qs.length}</span></div>${qHTML(q,s.st)}</section>`;
+    if(s.st.picked!=null) h+=`<button class="btn wide" data-act="ls-q">${s.qi<s.qs.length-1?"Sonraki soru":"Dersi bitir"}</button>`;
+    return h;
+  }
+  const r=s.reward;
+  return head+`<section class="panel">
+    <p class="eyebrow">Ders tamamlandı</p>
+    <h2 style="font-size:24px;color:var(--gold)">${s.correct===3?"Kusursuz!":s.correct===2?"Güzel iş!":"Ders bitti, tekrar etmeye değer."}</h2>
+    <p>Sınavda <b class="num">${s.correct}/3</b> doğru yaptın.</p>
+    <div class="reward"><div><span>+${r.xp}</span> XP</div><div><span>+${r.g}</span> altın</div>${s.mode==="quest"?`<div>🔥 <span>${S.streak}</span> gün seri</div>`:""}</div>
+    ${s.mode==="study"?`<p class="muted" style="font-size:14.5px">${r.learned?"Bu ders öğrenildi olarak işaretlendi ve rütbe ilerlemene sayıldı.":s.correct<2?"Dersin öğrenildi sayılması için en az 2 doğru gerekiyor.":""}</p>`:""}
+    ${s.correct<3?`<p class="muted" style="font-size:14.5px">Yanlış yaptığın sorular Yanık Tencere Mezarlığı'na gitti. Mahzende onları tekrar yenebilirsin.</p>`:""}
+  </section>
+  <button class="btn wide" data-act="ls-close">${s.mode==="quest"?"Hana dön":"Deftere dön"}</button>`;
+}
+function finishLesson(){
+  const s=ui.ls;
+  if(s.mode==="quest"){
+    const x=gainXP(60+s.correct*10),g=addGold(30);
+    if(!S.lessonsDone.includes(s.lid)) S.lessonsDone.push(s.lid);
+    if(S.lastQuest!==today()){S.streak=(S.lastQuest===yesterday()?S.streak:0)+1;S.lastQuest=today()}
+    prog("quest");
+    s.reward={xp:x,g};
+  } else {
+    let learned=false;
+    if(s.correct>=2&&!S.lessonsDone.includes(s.lid)){S.lessonsDone.push(s.lid);learned=true}
+    const x=gainXP(s.correct*5+(learned?20:0)),g=0; s.reward={xp:x,g,learned};
+  }
+  rankCheck();
+  s.step=3;
+}
+
+function questHTML(){
+  if(ui.ls&&ui.ls.mode==="quest") return lessonHTML();
+  const L=LESSONS[S.daily.lesson];
+  if(S.daily.prog.quest>=1) return `<section class="sec"><p class="eyebrow">Günün dersi</p><h1 style="font-size:28px">Bugünün dersi tamamlandı</h1></section>
+    <p class="scene">Usta başını sallıyor: "Yarın yeni bir tarifle gel. Seri bozulmasın."</p>
+    <section class="panel"><div class="reward"><div>🔥 <span>${S.streak}</span> gün seri</div><div><span>${S.lessonsDone.length}</span>/${LESSONS.length} ders</div></div>
+    <p class="muted" style="font-size:14.5px">Hızlı ilerlemek istersen Defter'deki sıradaki dersi şimdi çalışabilirsin. 3 sorudan en az 2'sini bilirsen ders öğrenildi sayılır. Mahzen ve Yarış da açık.</p></section>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><button class="btn ghost" data-act="nav" data-v="kutuphane">Deftere git</button><button class="btn" data-act="nav" data-v="zindan">Mahzene in</button></div>`;
+  return `<section class="sec"><p class="eyebrow">Günün dersi · ${today()}</p><h1 style="font-size:28px">${L.title}</h1><div class="row"><span class="dom dom-${L.d}">${DOM[L.d].n}</span>${lvTag(L.lv)}</div></section>
+    <p class="scene">Handa sabahın ilk ışıkları. Yaşlı Usta tezgâhı silip seni çağırıyor: "Bugünün dersi: ${L.title}. Önlüğünü bağla."</p>
+    <section class="panel"><p class="eyebrow">Ders adımları</p>
+      <div class="tasks">
+        <div class="task"><span class="box">1</span><span>Konu anlatımını oku</span><span></span></div>
+        <div class="task"><span class="box">2</span><span>Ustanın çözümünü incele</span><span></span></div>
+        <div class="task"><span class="box">3</span><span>3 soruluk sınavı geç</span><span></span></div>
+      </div>
+      <div class="reward"><div><span>+60</span> XP</div><div><span>+10</span> XP her doğru</div><div><span>+30</span> altın</div></div>
+    </section>
+    <button class="btn wide" data-act="quest-start">Derse başla</button>`;
+}
+
+/* ----- Mahzen ----- */
+function dungeonHTML(){
+  const b=ui.battle;
+  if(!b){
+    const r=rank();
+    const regs=Object.entries(REG).map(([k,rg])=>{
+      const bossOpen=S.kills[k]>=4;
+      return `<div class="region"><div class="spread"><h3 style="color:${DOM[k].c}">${rg.n}</h3><span class="num muted" style="font-size:13px">${S.kills[k]} zafer${S.bosses[k]?" · boss ✓":""}</span></div>
+      <p class="desc">${rg.desc}</p>
+      <div class="row"><button class="btn small" data-act="fight" data-r="${k}">Canavarla savaş</button>
+      <button class="btn small ghost" data-act="fight" data-r="${k}" data-boss="1" ${bossOpen?"":"disabled"}>${rg.boss[1]} ${bossOpen?rg.boss[0]:"Boss · "+(4-S.kills[k])+" zafer daha"}</button></div></div>`}).join("");
+    const g=S.wrong.length;
+    return `<section class="sec"><p class="eyebrow">Mahzen</p><h1 style="font-size:28px">Bir bölge seç</h1></section>
+      <p class="scene">Her doğru cevap bir kepçe darbesidir. Her yanlış cevapta canavar sana saldırır.</p>
+      <p class="muted" style="font-size:14px">Rütben: <b style="color:var(--gold)">${TIERS[r].n}</b>. Canavarlar sana ${r===1?"sadece temel":r===2?"temel ve orta seviye":"her seviyeden"} sorular soracak.</p>
+      ${S.hp<=0?`<p class="tip">Canın tükenmiş. Handan şifalı çorba içebilir veya yarını bekleyebilirsin.</p>`:""}
+      ${regs}
+      <div class="region"><div class="spread"><h3>Yanık Tencere Mezarlığı</h3><span class="num muted" style="font-size:13px">${g} hayalet</span></div>
+      <p class="desc">Yanlış cevapladığın sorular burada hayalete dönüşür. Doğru cevaplarsan huzura kavuşur ve listeden silinir.</p>
+      <div class="row"><button class="btn small" data-act="fight" data-r="G" ${g?"":"disabled"}>Hayaletlerle yüzleş</button></div></div>`;
+  }
+  const m=b.mon, q=QB[b.q];
+  let h=`<section class="panel">
+    <div class="mon ${b.hit?"hit":""}"><div class="face" aria-hidden="true">${m.e}</div>
+    <div><p class="eyebrow">${b.r==="G"?"Yanık Tencere Mezarlığı":REG[b.r].n}${m.boss?" · BOSS":""}</p><h2 style="font-size:21px">${m.n}</h2>
+    <div class="pips">${Array.from({length:m.max},(_,i)=>`<i class="${i<m.hp?"":"off"}"></i>`).join("")}</div></div></div>
+    <div class="log">${b.log.slice(-3).map(l=>`<div>› ${l}</div>`).join("")}</div>
+  </section>`;
+  if(b.over){
+    h+= b.over==="win"
+      ? `<section class="panel"><h2 style="font-size:24px;color:var(--gold)">Zafer!</h2><p>${m.n} yenildi.</p><div class="reward"><div><span>+${b.rw.xp}</span> XP</div><div><span>+${b.rw.g}</span> altın</div>${b.rw.p?`<div>🍲 <span>+1</span> çorba</div>`:""}</div></section>`
+      : `<section class="panel"><h2 style="font-size:24px;color:var(--hp)">Yenildin…</h2><p>Hana taşındın. ${b.rw.g} altın düşürdün ama canının bir kısmı geri geldi. Açıklamaları oku, tekrar dene.</p></section>`;
+    h+=`<div class="row" style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><button class="btn ghost" data-act="leave">Bölgelere dön</button><button class="btn" data-act="fight" data-r="${b.r}" ${b.r==="G"&&!S.wrong.length?"disabled":""}>Yeni savaş</button></div>`;
+    return h;
+  }
+  h+=`<section class="panel">${qHTML(q,b.st)}</section>`;
+  if(b.st.picked==null){
+    h+=`<div class="row"><button class="btn small ghost" data-act="hint" ${S.hints<1||b.st.hidden?"disabled":""}>📜 Şefin notu (${S.hints})</button>
+    <button class="btn small ghost" data-act="drink" ${S.potions<1||S.hp>=maxHp()?"disabled":""}>🍲 Çorba iç (${S.potions})</button>
+    <button class="btn small ghost" data-act="leave" style="margin-left:auto">Kaç</button></div>`;
+  } else h+=`<button class="btn wide" data-act="turn">Saldırıya devam</button>`;
+  return h;
+}
+function startBattle(r,boss){
+  if(S.hp<=0){toast("Canın yok. Önce şifalı çorba iç.");return}
+  let mon;
+  if(r==="G"){mon={n:"Geçmiş Hatalar Ruhu",e:"👻",max:Math.min(3,S.wrong.length),boss:false}}
+  else if(boss){const x=REG[r].boss;mon={n:x[0],e:x[1],max:5,boss:true}}
+  else{const x=REG[r].mons[Math.floor(Math.random()*4)];mon={n:x[0],e:x[1],max:3,boss:false}}
+  mon.hp=mon.max;
+  ui.battle={r,mon,used:[],log:[`${mon.n} yolunu kesti!`],over:null,hit:false};
+  nextBattleQ();
+}
+function nextBattleQ(){
+  const b=ui.battle;
+  let pool=b.r==="G"?S.wrong.slice():poolFor(q=>q.d===b.r).map(q=>q.id);
+  let fresh=pool.filter(id=>!b.used.includes(id)&&!(ui.recent||[]).includes(id));
+  if(!fresh.length) fresh=pool.filter(id=>!b.used.includes(id));
+  if(!fresh.length) fresh=pool;
+  const id=fresh[Math.floor(Math.random()*fresh.length)];
+  b.used.push(id); ui.recent=(ui.recent||[]).concat(id).slice(-20);
+  b.q=id; b.st={order:shuffle([0,1,2,3]),picked:null,hidden:null}; b.hit=false;
+}
+function battleAnswer(i){
+  const b=ui.battle,q=QB[b.q],ok=i===q.a; b.st.picked=i;
+  rec(q,ok);
+  if(ok){
+    b.mon.hp--; b.hit=true; const x=gainXP(5);
+    if(b.r==="G"){S.wrong=S.wrong.filter(id=>id!==q.id)}
+    b.log.push(`Doğru! ${b.mon.n} darbeyi yedi. (+${x} XP)`);
+    if(b.mon.hp<=0) winBattle();
+  } else {
+    const dmg=b.mon.boss?25:15; S.hp=Math.max(0,S.hp-dmg);
+    b.log.push(`Yanlış! ${b.mon.n} saldırdı: −${dmg} can.`);
+    if(S.hp<=0) loseBattle();
+  }
+  rankCheck(); save();
+}
+function winBattle(){
+  const b=ui.battle,m=b.mon;
+  const xp=gainXP(m.boss?100:b.r==="G"?20:30), g=addGold(m.boss?60:12);
+  let p=false; if(m.boss||Math.random()<.25){S.potions++;p=true}
+  if(b.r!=="G"){S.kills[b.r]++; if(m.boss) S.bosses[b.r]=1}
+  prog("kill");
+  b.rw={xp,g,p}; b.over="win"; b.log.push(`${m.n} yere serildi!`);
+}
+function loseBattle(){
+  const b=ui.battle; const g=Math.min(S.gold,10); S.gold-=g; S.hp=Math.ceil(maxHp()*.3);
+  b.rw={g}; b.over="lose";
+}
+
+/* ----- Mutfak Yarışı ----- */
+let tick=null;
+const DT=()=>rank()===1?25:20;
+function duelHTML(){
+  const d=ui.duel;
+  if(!d) return `<section class="sec"><p class="eyebrow">Mutfak Yarışı</p><h1 style="font-size:28px">Süreye karşı 5 soru</h1></section>
+    <p class="scene">Servis başladı, siparişler yağıyor. Her soru için ${DT()} saniyen var. Art arda doğru cevaplar kombo yapar.</p>
+    <section class="panel"><div class="reward"><div>Rekor <span>${S.bestDuel}</span> puan</div><div>Doğru başına <span>10</span> + kombo bonusu</div></div>
+    <p class="muted" style="font-size:14.5px">Yarışta can kaybetmezsin. Rütbene uygun, tüm alanlardan karışık sorular gelir.</p></section>
+    <button class="btn wide" data-act="duel-start">Servise başla</button>`;
+  if(d.done){
+    return `<section class="sec"><p class="eyebrow">Mutfak Yarışı</p><h1 style="font-size:28px">${d.newBest?"Yeni rekor!":"Servis bitti"}</h1></section>
+    <section class="panel"><div class="big">${d.score}</div><p>${d.correct}/5 doğru · en uzun kombo ${d.maxCombo}</p>
+    <div class="reward"><div><span>+${d.rw.xp}</span> XP</div><div><span>+${d.rw.g}</span> altın</div></div></section>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><button class="btn ghost" data-act="duel-exit">Mutfaktan çık</button><button class="btn" data-act="duel-start">Tekrar yarış</button></div>`;
+  }
+  const q=QB[d.qs[d.i]];
+  let h=`<section class="panel"><div class="spread"><span class="num">Soru ${d.i+1}/5</span><span class="num" style="color:var(--gold)">${d.score} puan${d.combo>1?" · x"+d.combo+" kombo":""}</span></div>
+    <div class="timer ${d.t<=5?"low":""}" id="tbar"><i style="width:${d.t/d.T*100}%"></i></div>
+    <div class="spread"><span class="muted" style="font-size:13px">Kalan süre</span><span class="num" id="tnum">${d.t} sn</span></div></section>
+    <section class="panel">${qHTML(q,d.st)}</section>`;
+  if(d.st.picked!=null) h+=`<button class="btn wide" data-act="duel-next">${d.i<4?"Sonraki sipariş":"Sonucu gör"}</button>`;
+  return h;
+}
+function startDuel(){
+  const T=DT();
+  const qs=shuffle(poolFor(()=>true,10)).slice(0,5).map(q=>q.id);
+  ui.duel={qs,i:0,score:0,combo:0,maxCombo:0,correct:0,T,t:T,st:{order:shuffle([0,1,2,3]),picked:null},done:false};
+  runTimer();
+}
+function runTimer(){
+  clearInterval(tick);
+  tick=setInterval(()=>{
+    const d=ui.duel; if(!d||d.done||d.st.picked!=null){clearInterval(tick);return}
+    d.t--;
+    const bar=document.getElementById("tbar"),num=document.getElementById("tnum");
+    if(bar){bar.firstElementChild.style.width=(d.t/d.T*100)+"%";bar.classList.toggle("low",d.t<=5)}
+    if(num) num.textContent=d.t+" sn";
+    if(d.t<=0){clearInterval(tick);duelAnswer(-1);render()}
+  },1000);
+}
+function duelAnswer(i){
+  const d=ui.duel,q=QB[d.qs[d.i]],ok=i===q.a; d.st.picked=i; clearInterval(tick);
+  rec(q,ok);
+  if(ok){d.combo++;d.maxCombo=Math.max(d.maxCombo,d.combo);d.correct++;d.score+=10+(d.combo-1)*5+Math.floor(d.t/4)}
+  else d.combo=0;
+  save();
+}
+function duelNext(){
+  const d=ui.duel;
+  if(d.i<4){d.i++;d.t=d.T;d.st={order:shuffle([0,1,2,3]),picked:null};runTimer();return}
+  d.done=true; d.newBest=d.score>S.bestDuel; if(d.newBest) S.bestDuel=d.score;
+  d.rw={xp:gainXP(Math.round(d.score/2)),g:addGold(d.correct*3)};
+  prog("duel"); rankCheck(); save();
+}
+
+/* ----- Defter ----- */
+function libHTML(){
+  if(ui.ls&&ui.ls.mode==="study") return lessonHTML();
+  const t=ui.lib.tab, r=rank();
+  let h=`<section class="sec"><p class="eyebrow">Defter</p><h1 style="font-size:28px">Ustanın tarif defteri</h1></section>
+  <div class="tabs"><button class="${t==="lessons"?"on":""}" data-act="lib-tab" data-t="lessons">Dersler <span class="num">${S.lessonsDone.length}/${LESSONS.length}</span></button><button class="${t==="cards"?"on":""}" data-act="lib-tab" data-t="cards">Tarif kartları <span class="num">${S.cardsSeen.length}/${CARDS.length}</span></button></div>`;
+  if(t==="cards"){
+    const f=ui.lib.f;
+    h+=`<div class="chips">${["all","T","L","D","K","G"].map(k=>`<button class="chip ${f===k?"on":""}" data-act="lib-f" data-f="${k}">${k==="all"?"Tümü":DOM[k].n}</button>`).join("")}</div>`;
+    h+=[1,2,3].map(lv=>{const cs=CARDS.filter(c=>c.lv===lv&&(f==="all"||c.d===f)); if(!cs.length) return "";
+      return `<p class="eyebrow" style="margin-top:4px">${TIERS[lv].n} · ${TIERS[lv].d}${lv>r?" · rütben henüz burada değil":""}</p><div class="sec">${cs.map(c=>{const seen=S.cardsSeen.includes(c.id),open=ui.lib.open==="c"+c.id;
+      return `<button class="card ${open?"":"closed"}" data-act="card" data-id="${c.id}"><div class="spread"><span class="dom dom-${c.d}">${DOM[c.d].n}</span><span class="seen">${seen?"okundu":"yeni · +3 XP"}</span></div><h3>${c.t}</h3><p class="b">${c.b}</p></button>`}).join("")}</div>`}).join("");
+  } else {
+    const next=LESSONS.find(l=>!S.lessonsDone.includes(l.id));
+    h+=`<p class="muted" style="font-size:14.5px">Dersler en temelden ileriye sıralı. Sırayla gitmen önerilir, ama istediğini istediğin zaman çalışabilirsin. Defter'de 3 sorudan en az 2'sini bilirsen ders öğrenildi sayılır ve rütbe ilerlemene eklenir.</p>`;
+    h+=[1,2,3].map(lv=>`<p class="eyebrow" style="margin-top:4px">${lv>r?"🔒 ":""}${TIERS[lv].n} · ${TIERS[lv].d} <span class="num">${tierDone(lv)}/${tierCount(lv)}</span></p><div class="sec">${LESSONS.filter(L=>L.lv===lv).map(L=>{const dn=S.lessonsDone.includes(L.id),nx=next&&next.id===L.id;
+      return `<div class="region ${nx?"next":""}"><div class="spread"><span class="dom dom-${L.d}">${DOM[L.d].n}</span><span class="muted" style="font-size:13px">${dn?"öğrenildi ✓":nx?"sıradaki ders":"henüz değil"}</span></div><h3 style="font-size:19px"><span class="num muted" style="font-size:14px">${L.id+1}.</span> ${L.title}</h3><div class="row"><button class="btn small ${nx?"":"ghost"}" data-act="study" data-id="${L.id}">${dn?"Tekrar et":"Çalış"}</button></div></div>`}).join("")}</div>`).join("");
+  }
+  return h;
+}
+
+/* ============ OLAYLAR ============ */
+function render(){
+  if(!S){hdr.hidden=true;nav.hidden=true;app.innerHTML=createHTML();return}
+  hdr.hidden=false;nav.hidden=false;hdr.innerHTML=headerHTML();
+  nav.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.v===ui.view));
+  app.innerHTML=({kamp:campHTML,gorev:questHTML,zindan:dungeonHTML,duello:duelHTML,kutuphane:libHTML})[ui.view]();
+}
+function go(v){
+  if(v===ui.view) {window.scrollTo(0,0);return}
+  ui.view=v; ui.confirmReset=false;
+  if(location.hash!=="#"+v) try{history.replaceState(null,"","#"+v)}catch(e){location.hash=v}
+  render(); window.scrollTo(0,0);
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-act]"); if(!b||b.disabled) return;
+  const a=b.dataset.act; let top=false;
+  switch(a){
+    case "nav": go(b.dataset.v); return;
+    case "cls": ui.cls=b.dataset.k; {const n=document.getElementById("nm").value; render(); document.getElementById("nm").value=n;} return;
+    case "create": {const n=document.getElementById("nm").value.trim()||"İsimsiz Çırak"; createChar(n,ui.cls); ui.camp="Handa ocak yanıyor. Yaşlı Usta sana bir önlük uzatıyor: \"İlk dersin hazır. En baştan başlıyoruz.\""; ui.view="kamp"; top=true; break}
+    case "ans": {const i=+b.dataset.i;
+      if(ui.view==="zindan"&&ui.battle) battleAnswer(i);
+      else if(ui.view==="duello"&&ui.duel) duelAnswer(i);
+      else if(ui.ls){ if(ui.ls.step===1) ui.ls.exPick=i; else {const q=QB[ui.ls.qs[ui.ls.qi]];ui.ls.st.picked=i;const ok=i===q.a;if(ok)ui.ls.correct++;rec(q,ok);save()} }
+      break}
+    case "quest-start": startLesson(S.daily.lesson,"quest"); top=true; break;
+    case "study": startLesson(+b.dataset.id,"study"); top=true; break;
+    case "ls-next": ui.ls.step++; top=true; break;
+    case "ls-q": if(ui.ls.qi<ui.ls.qs.length-1){ui.ls.qi++;newLsQ()} else {finishLesson();save()} top=true; break;
+    case "ls-close": {const m=ui.ls.mode; ui.ls=null; if(m==="quest"){go("kamp");return} top=true; break}
+    case "fight": startBattle(b.dataset.r,!!b.dataset.boss); top=true; break;
+    case "turn": if(!ui.battle.over) nextBattleQ(); top=true; break;
+    case "leave": ui.battle=null; top=true; break;
+    case "hint": {const bt=ui.battle; if(S.hints<1) return; S.hints--; const q=QB[bt.q]; bt.st.hidden=shuffle([0,1,2,3].filter(x=>x!==q.a)).slice(0,2); save(); break}
+    case "drink": if(S.potions>0){S.potions--;S.hp=Math.min(maxHp(),S.hp+40);toast("Şifalı çorbayı içtin: +40 can");save()} break;
+    case "buy": {const k=b.dataset.k,c=k==="potion"?25:15; if(S.gold<c) return; S.gold-=c; if(k==="potion")S.potions++; else S.hints++; toast(k==="potion"?"Şifalı çorba alındı":"Şefin notu alındı"); save(); break}
+    case "duel-start": startDuel(); top=true; break;
+    case "duel-next": duelNext(); top=true; break;
+    case "duel-exit": ui.duel=null; top=true; break;
+    case "lib-tab": ui.lib.tab=b.dataset.t; break;
+    case "lib-f": ui.lib.f=b.dataset.f; break;
+    case "card": {const id=+b.dataset.id; ui.lib.open=ui.lib.open==="c"+id?null:"c"+id;
+      if(!S.cardsSeen.includes(id)){S.cardsSeen.push(id);const x=gainXP(3);prog("cards");rankCheck();toast("Tarif kartı okundu: +"+x+" XP");save()} break}
+    case "reset1": ui.confirmReset=true; break;
+    case "reset0": ui.confirmReset=false; break;
+    case "reset2": try{localStorage.removeItem(KEY)}catch(e){} S=null; ui.battle=ui.duel=ui.ls=null; ui.confirmReset=false; clearInterval(tick); top=true; break;
+  }
+  render(); if(top) window.scrollTo(0,0);
+});
+window.addEventListener("hashchange",()=>{const v=location.hash.slice(1);if(S&&["kamp","gorev","zindan","duello","kutuphane"].includes(v)&&v!==ui.view){ui.view=v;render()}});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&S){const d=S.daily.day;dayCheck();if(d!==S.daily.day)render()}});
+
+(function boot(){
+  const v=location.hash.slice(1);
+  if(["kamp","gorev","zindan","duello","kutuphane"].includes(v)) ui.view=v;
+  if(S){ if(!S.daily) S.daily=newDaily(); if(!S.rank) S.rank=rank(); dayCheck(); }
+  render();
+})();
+
+</script>
+</body></html>

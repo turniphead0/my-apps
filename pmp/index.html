@@ -1,0 +1,1212 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>
+<title>PMP Diyarı</title>
+
+<style>
+@font-face {
+  font-family: 'Alegreya SC';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya SC';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya SC';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f2.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya SC';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f3.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/f4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/f5.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f6.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f8.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f9.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f10.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/f11.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f12.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/f13.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+/* Layout: tek sütunlu telefon uygulaması: yapışkan karakter çubuğu, kayan sahne, sabit alt menü. Tek tema: gece kamp ateşi. */
+:root{
+  color-scheme: dark;
+  --bg:#121319; --panel:#1b1c25; --panel2:#232532; --line:#323549;
+  --ink:#ede6d4; --muted:#a39f93; --gold:#e3b04b; --hp:#e0604a; --xp:#5fb8a8;
+  --good:#86c77e; --bad:#e6705a;
+  --dP:#e09a6c; --dS:#82addf; --dB:#c6a9e3; --dA:#8fcf87; --dG:#d4c88e;
+  --f-display:"Alegreya SC", Georgia, "Times New Roman", serif;
+  --f-body:"Alegreya Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5;-webkit-tap-highlight-color:transparent}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--panel)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+h1,h2,h3{font-family:var(--f-display);font-weight:700;text-wrap:balance;margin:0;letter-spacing:.01em}
+p{margin:0}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+
+#hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--panel);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hrow{max-width:560px;margin:0 auto;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}
+.lvl{width:44px;height:44px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:var(--f-mono);font-weight:700;color:var(--gold);font-size:17px;line-height:1}
+.lvl small{display:block;font-size:9px;letter-spacing:.08em;color:var(--muted);margin-top:-12px}
+.bars{display:grid;gap:5px;min-width:0}
+.bar{position:relative;height:14px;background:var(--panel2);border-radius:3px;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:3px;transition:width .4s ease}
+.bar.hp i{background:var(--hp)} .bar.xp i{background:var(--xp)}
+.bar span{position:relative;display:block;font-family:var(--f-mono);font-size:10px;line-height:14px;padding-left:6px;color:var(--ink);text-shadow:0 1px 2px #000}
+.purse{text-align:right;font-family:var(--f-mono);font-size:13px;line-height:1.35;color:var(--gold)}
+.purse div:nth-child(2){color:var(--muted)}
+
+main{max-width:560px;margin:0 auto;padding-block:18px 110px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:18px}
+main > *{min-width:0}
+
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--panel);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
+nav .in{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
+nav button{background:none;border:0;padding:9px 2px 10px;display:grid;justify-items:center;gap:2px;color:var(--muted);font-size:11.5px;letter-spacing:.02em}
+nav button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+nav button.on{color:var(--gold)}
+nav button .dot{width:6px;height:6px;border-radius:50%;background:var(--hp);position:absolute;margin-left:18px}
+
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.sec{display:grid;gap:10px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;display:grid;gap:12px}
+.scene{border-left:3px solid var(--gold);padding:2px 0 2px 14px;color:var(--ink);font-size:16.5px;font-style:italic}
+.muted{color:var(--muted)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.spread{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+
+.btn{background:var(--gold);color:#1a1408;border:0;border-radius:8px;padding:12px 18px;font-weight:700;font-size:16px;min-height:48px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.small{min-height:36px;padding:6px 12px;font-size:14px}
+.btn.wide{width:100%}
+.btn:disabled{opacity:.4;cursor:default}
+
+.dom{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:4px;border:1px solid currentColor}
+.dom-P{color:var(--dP)} .dom-S{color:var(--dS)} .dom-B{color:var(--dB)} .dom-A{color:var(--dA)} .dom-G{color:var(--dG)}
+
+.qtext{font-size:17.5px;font-weight:500;line-height:1.45}
+.opts{display:grid;gap:8px}
+.opt{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;text-align:left;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:12px;min-height:48px;font-size:15.5px;line-height:1.4}
+.opt .key{font-family:var(--f-mono);font-weight:700;color:var(--gold);font-size:14px;line-height:22px}
+.opt:not(:disabled):active{border-color:var(--gold)}
+.opt.right{border-color:var(--good);background:color-mix(in srgb,var(--good) 16%,var(--panel2))}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 16%,var(--panel2))}
+.opt.dim{opacity:.5}
+.opt.gone{opacity:.25;text-decoration:line-through}
+.opt:disabled{cursor:default}
+.explain{border-radius:8px;padding:12px 14px;font-size:15px;background:var(--panel2);border-left:3px solid var(--good)}
+.explain.no{border-left-color:var(--bad)}
+.explain b{display:block;font-family:var(--f-display);font-size:17px;margin-bottom:2px}
+
+.mon{display:grid;grid-template-columns:72px 1fr;gap:14px;align-items:center}
+.mon .face{font-size:52px;line-height:72px;text-align:center;background:var(--panel2);border-radius:10px;border:1px solid var(--line)}
+.mon.hit .face{animation:shake .35s}
+.pips{display:flex;gap:5px;margin-top:6px}
+.pips i{width:18px;height:10px;border-radius:2px;background:var(--hp)}
+.pips i.off{background:var(--panel2);border:1px solid var(--line)}
+@keyframes shake{0%,100%{transform:none}25%{transform:translateX(-6px) rotate(-4deg)}75%{transform:translateX(6px) rotate(4deg)}}
+.log{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);display:grid;gap:2px}
+.log div:last-child{color:var(--ink)}
+
+.region{display:grid;gap:8px;padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--panel)}
+.region .spread h3{font-size:19px}
+.region .desc{font-size:14.5px;color:var(--muted)}
+
+.tasks{display:grid;gap:8px}
+.task{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;font-size:15px}
+.task .box{width:20px;height:20px;border:2px solid var(--line);border-radius:4px;display:grid;place-items:center;color:var(--good);font-weight:700;font-size:14px}
+.task.done .box{border-color:var(--good)}
+.task.done .t{color:var(--muted);text-decoration:line-through}
+.task .r{font-family:var(--f-mono);font-size:12px;color:var(--gold)}
+
+.mast{display:grid;gap:8px}
+.mrow{display:grid;grid-template-columns:96px 1fr 44px;gap:10px;align-items:center;font-size:14px}
+.mrow .track{height:8px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.mrow .track i{display:block;height:100%;border-radius:4px}
+
+.card{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:14px;display:grid;gap:6px;text-align:left;width:100%}
+.card h3{font-size:18px}
+.card .b{font-size:15.5px}
+.card.closed .b{display:none}
+.card .seen{font-size:12px;color:var(--muted)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{background:transparent;border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:14px;color:var(--muted)}
+.chip.on{border-color:var(--gold);color:var(--gold)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.tabs button{background:none;border:0;padding:10px;color:var(--muted);font-weight:500}
+.tabs button.on{background:var(--panel2);color:var(--gold)}
+
+.points{margin:0;padding-left:20px;display:grid;gap:8px;font-size:16px}
+.tip{background:color-mix(in srgb,var(--gold) 12%,var(--panel));border:1px solid color-mix(in srgb,var(--gold) 40%,var(--line));border-radius:8px;padding:12px 14px;font-size:15px}
+.tip b{color:var(--gold)}
+.steps{display:grid;gap:8px;font-size:15.5px}
+.steps p{padding-left:12px;border-left:2px solid var(--xp)}
+.stepper{display:flex;gap:6px}
+.stepper i{flex:1;height:4px;border-radius:2px;background:var(--panel2)}
+.stepper i.on{background:var(--gold)}
+
+.timer{height:8px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.timer i{display:block;height:100%;background:var(--gold);transition:width 1s linear}
+.timer.low i{background:var(--hp)}
+.big{font-family:var(--f-mono);font-size:34px;font-weight:700;color:var(--gold);line-height:1}
+
+.classes{display:grid;gap:10px}
+.cls{text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;display:grid;gap:4px}
+.cls.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.cls b{font-family:var(--f-display);font-size:18px}
+input[type=text]{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:12px;color:var(--ink);font:inherit;font-size:17px}
+.title-xl{font-size:40px;line-height:1.05;color:var(--gold)}
+.reward{display:flex;gap:16px;flex-wrap:wrap;font-family:var(--f-mono);font-size:15px}
+.reward span{color:var(--gold)}
+
+#toasts{position:fixed;left:0;right:0;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:20;display:grid;justify-items:center;gap:6px;pointer-events:none;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.toast{background:var(--ink);color:var(--bg);border-radius:8px;padding:9px 14px;font-weight:700;font-size:14.5px;max-width:520px;animation:pop .25s ease-out}
+@keyframes pop{from{transform:translateY(8px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<header id="hdr" hidden></header>
+<main id="app"></main>
+<nav id="nav" hidden><div class="in">
+  <button data-act="nav" data-v="kamp" aria-label="Kamp"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 20l6-14 6 14M9.5 20l2.5-5 2.5 5"/></svg>Kamp</button>
+  <button data-act="nav" data-v="gorev" aria-label="Görev"><svg viewBox="0 0 24 24"><path d="M7 3h10v18l-5-3-5 3z"/><path d="M10 8h4M10 11h4"/></svg>Görev</button>
+  <button data-act="nav" data-v="zindan" aria-label="Zindan"><svg viewBox="0 0 24 24"><path d="M5 19L16 8M14 6l4 4M4 20l3-1-2-2zM19 5l-2 0 2 2z"/><path d="M19 19L8 8M10 6L6 10"/></svg>Zindan</button>
+  <button data-act="nav" data-v="duello" aria-label="Düello"><svg viewBox="0 0 24 24"><path d="M13 2L5 14h6l-1 8 8-12h-6z"/></svg>Düello</button>
+  <button data-act="nav" data-v="kutuphane" aria-label="Kütüphane"><svg viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 012 2v13a2 2 0 00-2-2H4zM20 5h-6a2 2 0 00-2 2v13a2 2 0 012-2h6z"/></svg>Kütüphane</button>
+</div></nav>
+<div id="toasts" aria-live="polite"></div>
+
+<script>
+/* ============ İÇERİK ============ */
+const DOM={P:{n:"İnsanlar",c:"var(--dP)"},S:{n:"Süreç",c:"var(--dS)"},B:{n:"İş Ortamı",c:"var(--dB)"},A:{n:"Çevik/Hibrit",c:"var(--dA)"},G:{n:"Temeller",c:"var(--dG)"}};
+
+// [alan, etiket, soru, seçenekler, doğru indeks, açıklama]
+const RAW=[
+["P","takim","Takımınız yeni kuruldu. Üyeler rollerini tartışıyor ve birbirinin fikirlerine sık sık itiraz ediyor. Takım Tuckman modelinin hangi aşamasında?",["Forming (Oluşma)","Storming (Çatışma)","Norming (Normlaşma)","Performing (Performans)"],1,"Storming aşamasında üyeler rol, yetki ve yaklaşım konusunda çatışır. PM bu aşamada çatışmayı yapıcı biçimde kolaylaştırır."],
+["P","takim","Takım üyeleri ortak çalışma kurallarına uyum sağlamaya başladı ve güven artıyor. Takım hangi aşamada?",["Forming","Storming","Norming","Adjourning"],2,"Norming aşamasında kurallar oturur, üyeler birbirine güvenmeye ve birlikte çalışmaya başlar."],
+["P","catisma","İki kıdemli geliştirici teknik yaklaşım konusunda anlaşamıyor ve iş aksıyor. PM ilk olarak ne yapmalı?",["Konuyu hemen fonksiyonel yöneticiye iletmek","İkisiyle birlikte görüşüp kök nedeni anlamak ve ortak çözüm aramak","Daha kıdemli olanın önerisini uygulamak","Birini başka bir göreve atamak"],1,"PMI önce doğrudan, iş birliğine dayalı problem çözmeyi bekler. Tırmandırma ancak takım kendi başına çözemezse gelir."],
+["P","catisma","Uzun vadede kalıcı, kazan-kazan sonuç veren çatışma çözüm tekniği hangisidir?",["Uzlaşma (Compromise)","Yumuşatma (Smoothing)","İş birliği / Problem çözme","Zorlama (Forcing)"],2,"İş birliği tüm tarafların ihtiyaçlarını birleştirir ve kalıcı uzlaşı yaratır. Uzlaşmada ise iki taraf da bir şeyden vazgeçer."],
+["P","catisma","Acil bir güvenlik açığı var, karar hemen verilmeli ve takım bölünmüş durumda. En uygun teknik hangisi?",["Zorlama / Yönlendirme","Geri çekilme","Yumuşatma","Uzun bir uzlaşma çalıştayı"],0,"Zaman kritik ve güvenlik söz konusuysa zorlama kabul edilebilir. Normal koşullarda iş birliği tercih edilir."],
+["P","liderlik","Hizmetkâr liderin (servant leader) birincil odağı nedir?",["Görevleri dağıtıp takımı yakından denetlemek","Engelleri kaldırıp takımın gelişimini ve özerkliğini desteklemek","Tüm teknik kararları kendisi vermek","Raporlamayı sponsor adına yürütmek"],1,"Hizmetkâr lider önce takıma hizmet eder: engelleri kaldırır, takımı korur, koçluk yapar ve özerkliği teşvik eder."],
+["P","liderlik","Herzberg'e göre aşağıdakilerden hangisi bir hijyen faktörüdür?",["Takdir edilmek","Sorumluluk almak","Maaş ve çalışma koşulları","Kişisel gelişim"],2,"Hijyen faktörleri eksik olduğunda memnuniyetsizlik yaratır ama tek başına motive etmez. Motive ediciler takdir, başarı, sorumluluk ve gelişimdir."],
+["P","takim","Yeni katılan bir takım üyesinin performansı beklentinin altında. PM ilk olarak ne yapmalı?",["Durumu İK'ya bildirmek","Üyeyle birebir görüşüp nedenleri ve eğitim ihtiyacını anlamak","Görevlerini başka birine vermek","Takım toplantısında konuyu açmak"],1,"Önce özel ve destekleyici bir görüşmeyle kök nedeni anla. Eğitim, mentorluk ya da rol netleştirme gerekebilir. Herkesin önünde eleştirmek güveni zedeler."],
+["P","takim","Farklı saat dilimlerindeki sanal takım iletişim sorunlarından şikâyet ediyor. En iyi adım hangisi?",["Herkesi aynı saatte toplantıya zorlamak","Takımla birlikte iletişim kurallarını belirleyip toplantı saatlerini dönüşümlü yapmak","İletişimi yalnızca e-postaya indirmek","Sorunu sponsora bildirmek"],1,"Takım sözleşmesi ortak kuralları takımla birlikte belirler. Dönüşümlü toplantı saatleri yükü adil paylaştırır."],
+["P","liderlik","Duygusal zekânın hangi bileşeni, kişinin dürtülerini ve tepkilerini kontrol edebilmesidir?",["Öz farkındalık","Öz düzenleme","Empati","Sosyal beceri"],1,"Öz düzenleme duyguları yönetip dürtüsel tepkileri kontrol etmektir. Öz farkındalık ise kendi duygularını tanımaktır."],
+["P","takim","Takım 'beşin yumruğu' (fist of five) ile oy veriyor ve bir üye 2 parmak gösteriyor. Ne yapılmalı?",["Çoğunluk kabul ettiği için devam etmek","Üyenin endişelerini dinleyip tartışmak, sonra yeniden oylamak","Üyeyi karardan çıkarmak","Kararı PM'in vermesi"],1,"Fist of five'ta 3'ün altı ciddi endişe demektir. Endişe dinlenir ve takım uzlaşıya varmaya çalışır."],
+["P","liderlik","Bir takım üyesi hata bildirmekten çekindiğini söylüyor. PM ne yapmalı?",["Hata bildirimini zorunlu kılıp yaptırım koymak","Suçlamasız bir ortam kurup psikolojik güveni artırmak","Hataları sadece PM'e gizlice bildirmesini istemek","Konuyu görmezden gelmek"],1,"Psikolojik güven sorunların erken görünmesini sağlar. Hatalar öğrenme fırsatı olarak ele alınır."],
+["P","paydas","Kilit bir paydaş toplantılara katılmıyor ve projeye ilgisiz görünüyor. PM ilk olarak ne yapmalı?",["Sponsora şikâyet etmek","Paydaşla görüşüp ilgi ve beklentilerini anlamak, katılım planını güncellemek","Paydaşı iletişim listesinden çıkarmak","Kararları onun yerine almak"],1,"Katılım değerlendirme matrisinde mevcut ve istenen düzeyi karşılaştır, sonra birebir görüşerek katılım stratejini uyarla."],
+["P","paydas","Güç/İlgi tablosunda yüksek güce ama düşük ilgiye sahip bir paydaş için önerilen strateji nedir?",["Yakından yönet","Memnun tut","Bilgilendir","İzle"],1,"Yüksek güç ve düşük ilgi için 'memnun tut' uygulanır. Yüksek güç ve yüksek ilgi ise 'yakından yönet' gerektirir."],
+["P","paydas","Katılım değerlendirme matrisinde bir paydaşın mevcut durumu 'Dirençli', hedef durumu 'Destekleyici'. Bu bilgi ne için kullanılır?",["Paydaşı projeden çıkarmak","Mevcut ve istenen katılım arasındaki boşluğu kapatacak aksiyonları planlamak","Bütçe hesaplamak","Risk kaydını kapatmak"],1,"Mevcut (C) ve istenen (D) arasındaki fark, katılım stratejilerini ve iletişimi yönlendirir."],
+["P","takim","Takım sözleşmesinde (team charter) genellikle ne bulunur?",["Proje bütçesi","Takım değerleri, temel kurallar, karar alma ve çatışma yönetimi yöntemleri","Sözleşme türü","Risk kaydı"],1,"Team charter takımın nasıl birlikte çalışacağını tanımlar ve takımla birlikte yazılır."],
+["P","liderlik","Bir takım üyesi kariyer gelişimi için rehberlik istiyor. PM'in en uygun rolü nedir?",["Proje dışı bir konu olduğu için ilgilenmemek","Mentorluk yapmak veya uygun bir mentorla eşleştirmek","İK'ya yönlendirip konuyu kapatmak","Ek görevler yüklemek"],1,"ECO'nun İnsanlar alanında takım üyelerine mentorluk ve koçluk açıkça yer alır."],
+
+["S","evm","EV = 400, PV = 500, AC = 450. Projenin durumu nedir?",["Takvimin önünde, bütçenin altında","Takvimin gerisinde, bütçeyi aşmış","Takvimin önünde, bütçeyi aşmış","Takvimin gerisinde, bütçenin altında"],1,"SPI = EV/PV = 0,80 olduğu için takvim geride. CPI = EV/AC ≈ 0,89 olduğu için bütçe aşılmış."],
+["S","evm","BAC = 100.000 TL, CPI = 0,8. Mevcut performans sürerse EAC nedir?",["80.000 TL","100.000 TL","120.000 TL","125.000 TL"],3,"EAC = BAC / CPI = 100.000 / 0,8 = 125.000 TL."],
+["S","evm","CV = −5.000 TL ise bu ne anlama gelir?",["Bütçenin altındayız","Bütçeyi aştık","Takvimin gerisindeyiz","Takvimin önündeyiz"],1,"CV = EV − AC. Negatif değer, kazanılan değerden fazla harcandığını, yani bütçenin aşıldığını gösterir."],
+["S","evm","TCPI 1,2 çıktı. Bu ne anlama gelir?",["Kalan işi rahatça bitireceğiz","Bütçeye uymak için kalan işte %20 daha verimli çalışmalıyız","Proje %20 önde","Takvim %20 geride"],1,"TCPI = (BAC − EV) / (BAC − AC). 1'in üzerindeki değer, kalan işte daha yüksek maliyet verimliliği gerektiğini gösterir."],
+["S","takvim","Kritik yoldaki faaliyetlerin toplam bolluğu (float) genellikle ne kadardır?",["Sıfır","Pozitif","Her zaman 5 gün","Hesaplanamaz"],0,"Kritik yol en uzun yoldur ve faaliyetlerinin bolluğu sıfırdır. Bu faaliyetlerdeki gecikme projenin bitişini geciktirir."],
+["S","takvim","Proje gecikmede. Ek maliyet olmadan süreyi kısaltmak istiyorsunuz ve biraz risk kabul edilebilir. Hangi teknik?",["Crashing (kaynak ekleme)","Fast tracking (paralel yürütme)","Kapsamı azaltmak","Kaynak dengeleme"],1,"Fast tracking ardışık faaliyetleri paralel yürütür. Riski artırır ama doğrudan maliyet eklemez. Crashing ise maliyet ekler."],
+["S","takvim","PERT ile: iyimser 4, en olası 6, kötümser 14 gün. Beklenen süre kaç gün?",["6","7","8","8,5"],1,"(O + 4M + P) / 6 = (4 + 24 + 14) / 6 = 7 gün."],
+["S","risk","Bir fırsatın (pozitif risk) kesin gerçekleşmesini sağlamak istiyorsunuz. Hangi strateji?",["Kabul et","Paylaş","Sömür (Exploit)","Geliştir (Enhance)"],2,"Sömür, fırsatın kesin gerçekleşmesini sağlamaya çalışır. Geliştir ise olasılığı veya etkiyi artırır."],
+["S","risk","Daha önce tanımlanmış bir risk gerçekleşti. PM ne yapmalı?",["Değişiklik talebi açıp beklemek","Risk kaydındaki yanıt planını uygulamak","Sponsora tırmandırmak","Yeni bir risk analizi başlatmak"],1,"Planlanmış yanıt uygulanır. Gerekirse sonra kayıtlar ve planlar güncellenir."],
+["S","risk","Bilinen-bilinmeyenler (known-unknowns) için ayrılan bütçe hangisidir?",["Yönetim rezervi","Olasılık (contingency) rezervi","Kâr marjı","Proje dışı fon"],1,"Contingency rezervi tanımlanmış riskler içindir ve maliyet tabanına dahildir. Yönetim rezervi bilinmeyen-bilinmeyenler içindir."],
+["S","risk","Risk sahibinin (risk owner) temel görevi nedir?",["Risk kaydını yönetmek ve silmek","Atandığı riski izlemek ve yanıt planını uygulamak","Projenin tüm risklerini tek başına tanımlamak","Bütçeyi onaylamak"],1,"Her riskin, onu izleyip yanıtı uygulamaktan sorumlu bir sahibi olmalıdır."],
+["S","risk","Riski sigorta yoluyla üçüncü bir tarafa devretmek hangi stratejidir?",["Kaçınma","Aktarma (Transfer)","Azaltma","Kabul"],1,"Aktarma, riskin etkisini ve sahipliğini üçüncü tarafa devreder. Risk ortadan kalkmaz."],
+["S","degisiklik","Müşteri demo sırasında yeni bir özellik istedi (öngörücü proje). PM ilk olarak ne yapmalı?",["Hemen takımla uygulamak","İsteği reddetmek","Kapsam, takvim, maliyet ve risk etkisini analiz edip değişiklik sürecini başlatmak","Sponsordan sözlü onay almak"],2,"Öngörücü yaklaşımda değişiklikler Entegre Değişiklik Kontrolü'nden geçer. Önce etki analizi yapılır, kararı CCB verir."],
+["S","degisiklik","Bir takım üyesi müşteriyi memnun etmek için onaylanmamış bir özellik ekledi. Buna ne denir?",["Gold plating","Kapsam doğrulama","Rolling wave","Ayrıştırma"],0,"Gold plating istenmeyen ekstra kapsam eklemektir. Risk, maliyet ve kalite sorunu getirir, PMI bunu önermez."],
+["S","degisiklik","Değişiklik Kontrol Kurulu bir değişikliği onayladı. Sonraki adım nedir?",["Değişiklik günlüğünü kapatmak","İlgili planları ve tabanları güncelleyip paydaşlara bildirmek ve uygulamak","Yeni bir proje başlatmak","Sözleşmeyi feshetmek"],1,"Onaylanan değişiklik uygulanır. Planlar ve tabanlar güncellenir, paydaşlara iletilir."],
+["S","kalite","Kapsamı Doğrula ile Kaliteyi Kontrol Et arasındaki fark nedir?",["İkisi aynıdır","Kapsamı Doğrula müşteri kabulüne, Kaliteyi Kontrol Et ise gereksinimlere uygunluğa odaklanır","Kaliteyi Kontrol Et müşteri tarafından yapılır","Kapsamı Doğrula sadece kapanışta yapılır"],1,"Kalite kontrolü genelde içeride ve önce yapılır (doğru mu?). Kapsam doğrulama müşteri veya sponsorla resmî kabuldür (kabul ediliyor mu?)."],
+["S","kalite","Hataların %80'inin %20 nedenden geldiğini görmek için hangi araç kullanılır?",["Kontrol çizelgesi","Pareto diyagramı","Saçılım diyagramı","Gantt şeması"],1,"Pareto diyagramı nedenleri sıklığa göre sıralar ve odaklanılacak az sayıdaki kritik nedeni gösterir."],
+["S","kalite","Aşağıdakilerden hangisi uygunluk maliyetidir (cost of conformance)?",["Yeniden işleme","Garanti talepleri","Eğitim ve test","Müşteri kaybı"],2,"Önleme (eğitim) ve değerlendirme (test) uygunluk maliyetidir. Yeniden işleme ve garanti uygunsuzluk maliyetidir."],
+["S","kalite","Kontrol çizelgesinde 7 ardışık nokta ortalamanın aynı tarafında. Bu ne gösterir?",["Süreç kontrol altında","Süreç kontrol dışı olabilir, incelenmeli","Veri hatalı","Hiçbir şey"],1,"Yedili kural: limitler içinde olsa bile rastgele olmayan bir örüntü vardır ve incelenmelidir."],
+["S","kalite","WBS'nin en alt seviyesindeki öğeye ne denir?",["Faaliyet","İş paketi","Kilometre taşı","Kontrol hesabı"],1,"İş paketi WBS'nin en alt seviyesidir. Maliyet ve süre bu seviyede tahmin edilip yönetilir."],
+["S","kalite","Kapsam tabanı (scope baseline) neleri içerir?",["Kapsam beyanı, WBS ve WBS sözlüğü","Sadece WBS","Gereksinim dokümanı ve bütçe","Proje sözleşmesi"],0,"Kapsam tabanı = onaylı kapsam beyanı + WBS + WBS sözlüğü."],
+["S","tedarik","Hangi sözleşme türünde maliyet riski en çok satıcıdadır?",["Maliyet artı sabit ücret (CPFF)","Zaman ve malzeme (T&M)","Sabit fiyat (FFP)","Maliyet artı teşvik ücreti (CPIF)"],2,"Sabit fiyatta fiyat değişmez, maliyet aşımını satıcı üstlenir. Maliyet artı sözleşmelerde risk alıcıdadır."],
+["S","tedarik","Kapsamı net olmayan ve hemen başlaması gereken kısa bir iş için en uygun sözleşme hangisi?",["Sabit fiyat","Zaman ve malzeme (T&M)","Maliyet artı yüzde","Hiçbiri"],1,"T&M, kapsam belirsizken ve küçük işlerde hızlı başlangıç için uygundur. Bir üst limitle kontrol edilebilir."],
+["S","tedarik","Satıcı ile anlaşmazlık çıktı. Tercih edilen ilk çözüm yolu nedir?",["Dava açmak","Müzakere","Sözleşmeyi feshetmek","Ödemeyi durdurmak"],1,"Önce müzakere edilir. Sonra arabuluculuk veya tahkim (ADR) gelir, dava son çaredir."],
+["S","iletisim","Takımda 10 kişi var. Kaç iletişim kanalı vardır?",["10","20","45","90"],2,"n(n−1)/2 = 10×9/2 = 45 kanal."],
+["S","iletisim","Takım 5 kişiden 8 kişiye çıktı. Kaç yeni iletişim kanalı eklendi?",["3","10","18","28"],2,"5 kişide 10 kanal, 8 kişide 28 kanal vardır. Fark 18'dir."],
+["S","iletisim","Paydaşların hangi bilgiyi, ne sıklıkla ve hangi formatta alacağı nerede tanımlanır?",["Risk kaydı","İletişim yönetim planı","Proje sözleşmesi","WBS sözlüğü"],1,"İletişim yönetim planı kime, ne, ne zaman, nasıl ve kim tarafından iletileceğini tanımlar."],
+["S","iletisim","Öğrenilen dersler ne zaman toplanmalıdır?",["Sadece kapanışta","Proje boyunca sürekli","Sadece faz sonlarında","Sadece sorun çıktığında"],1,"Öğrenilen dersler kaydı projenin başından itibaren güncellenir ve kapanışta kurumun varlıklarına aktarılır."],
+
+["B","uyum","Proje ortasında yeni bir yasal düzenleme yayımlandı ve teslimatları etkiliyor. PM ne yapmalı?",["Düzenlemeyi görmezden gelip plana devam etmek","Etkisini değerlendirip gerekli değişiklik için değişiklik talebi oluşturmak","Projeyi hemen durdurmak","Hukuk ekibinin çözmesini beklemek"],1,"Uyum gereksinimleri zorunludur. Etki analizi yapılır, değişiklik süreçten geçirilir ve uyum sağlanır."],
+["B","deger","Projenin neden yapılması gerektiğini finansal ve stratejik olarak gerekçelendiren doküman hangisidir?",["Proje sözleşmesi (charter)","İş vakası (business case)","Kapsam beyanı","Risk kaydı"],1,"İş vakası yatırımı gerekçelendirir. Faydalar yönetim planı ise faydaların ne zaman ve nasıl gerçekleşeceğini tanımlar."],
+["B","deger","Proje sözleşmesini (charter) kim yayımlar?",["Proje yöneticisi","Sponsor veya proje dışındaki yetkili kişi","Takım","Her zaman müşteri"],1,"Charter sponsor tarafından yayımlanır. Projeyi resmî olarak yetkilendirir ve PM'e yetki verir."],
+["B","degisim","Yeni bir ERP sistemi devreye alınıyor ve kullanıcılar dirençli. PM ne yapmalı?",["Kullanımı zorunlu kılmak","Değişim yönetimi uygulamak: faydaları anlatmak, eğitim vermek, kullanıcıları dahil etmek","Projeyi ertelemek","Eski sistemi süresiz açık bırakmak"],1,"İş Ortamı alanı organizasyonel değişimi desteklemeyi kapsar. İletişim, eğitim ve katılım direnci azaltır."],
+["B","yonetisim","Şablonlar, geçmiş proje dosyaları ve öğrenilen dersler hangi kategoridedir?",["Kurumsal Çevre Faktörleri (EEF)","Organizasyonel Süreç Varlıkları (OPA)","Proje dokümanları","Tabanlar"],1,"Şablon, politika, prosedür ve tarihsel bilgiler OPA'dır. Piyasa koşulları, kültür ve yasalar ise EEF'dir."],
+["B","yonetisim","Projeler üzerinde en yüksek kontrolü uygulayan ve projeleri doğrudan yöneten PMO türü hangisidir?",["Destekleyici","Kontrol edici","Yönlendirici (Directive)","Danışman"],2,"Yönlendirici PMO projeleri doğrudan yönetir. Kontrol edici PMO uyum ister, destekleyici PMO şablon ve destek sağlar."],
+["B","uyum","İhale süreci devam ederken bir tedarikçi size değerli bir hediye teklif ediyor. Ne yapmalısınız?",["Kabul edip kimseye söylememek","Kibarca reddetmek ve kurum politikasına göre bildirmek","Kabul edip takımla paylaşmak","İhaleden sonra kabul etmek"],1,"PMI Etik Kuralları gereği çıkar çatışmasından kaçınılır. Hediye reddedilir ve politika uygulanır."],
+["B","deger","Pazar koşulları değişti ve projenin sağlayacağı fayda azalmış görünüyor. PM ne yapmalı?",["Plana sadık kalıp devam etmek","Etkiyi değerlendirip sponsorla iş vakasını gözden geçirmek","Projeyi kendi kararıyla iptal etmek","Bilgiyi takımdan saklamak"],1,"PM dış ortamı izler ve iş değerine etkisini sponsorla paylaşır. Devam veya iptal kararı yönetişime aittir."],
+["B","degisim","Proje kapanışında faydaların sürdürülmesi için kritik adım nedir?",["Takımı hemen dağıtmak","Teslimatı operasyona devretmek ve fayda sahibini netleştirmek","Sadece faturayı kapatmak","Öğrenilen dersleri atlamak"],1,"Faydalar çoğunlukla proje bittikten sonra operasyonda gerçekleşir. Sahiplik ve devir planı şarttır."],
+["B","yonetisim","Vermeniz gereken bir karar PM yetkinizi aşıyor. Ne yapmalısınız?",["Yine de kararı vermek","Yönetişim yapısına göre sponsora veya ilgili kurula tırmandırmak","Takıma oylatmak","Kararı süresiz ertelemek"],1,"Yetki sınırları charter ve yönetişim çerçevesinde tanımlıdır. Bu sınırları aşan kararlar uygun seviyeye taşınır."],
+["B","deger","Proje A'nın NPV'si 50.000 TL, Proje B'nin NPV'si 80.000 TL. A için şimdiye kadar 30.000 TL harcandı. Hangisi seçilmeli?",["A, çünkü para harcandı","B, çünkü NPV daha yüksek ve batık maliyet dikkate alınmaz","İkisi eşit","Hiçbiri"],1,"Batık maliyet (sunk cost) geri gelmez ve kararı etkilemez. Daha yüksek NPV tercih edilir."],
+
+["A","scrum","Ürün iş listesini (product backlog) önceliklendirmekten kim sorumludur?",["Scrum Master","Ürün Sahibi (Product Owner)","Geliştiriciler","Sponsor"],1,"Product Owner değeri maksimize eder ve backlog'un sıralanmasından sorumludur."],
+["A","scrum","Sprint ortasında bir paydaş takıma doğrudan yeni bir istek getirdi. Ne olmalı?",["Takım hemen işe başlamalı","İstek Product Owner'a yönlendirilip backlog'a eklenmeli","Sprint iptal edilmeli","Scrum Master isteği reddedip kapatmalı"],1,"Sprint hedefi korunur. Yeni iş PO'ya gider, PO önceliklendirir ve uygun bir sprinte alınır."],
+["A","scrum","Sprint Review'un amacı nedir?",["Süreç iyileştirmesi","Artışı paydaşlara gösterip geri bildirim almak","Görev tahmini yapmak","Bireysel performans değerlendirmesi"],1,"Review ürüne odaklanır (ne yaptık?). Retrospektif ise sürece odaklanır (nasıl çalıştık?)."],
+["A","scrum","Takım her sprintte aynı sorunları yaşıyor. Bu sorunları ele almak için en uygun etkinlik hangisidir?",["Daily Scrum","Sprint Planning","Retrospektif","Backlog refinement"],2,"Retrospektif, takımın kendi sürecini inceleyip iyileştirme aksiyonları belirlediği etkinliktir."],
+["A","scrum","Takımın son 3 sprintteki hızı 30, 34 ve 32 puan. Backlog'da 160 puan kaldı. Yaklaşık kaç sprint gerekir?",["4","5","6","8"],1,"Ortalama hız 32'dir. 160 / 32 = 5 sprint."],
+["A","scrum","Burndown grafiğindeki çizgi birkaç gündür düz. Bu en olası olarak neyi gösterir?",["Takım çok hızlı","İşler tamamlanmıyor veya bir engel var","Kapsam azaldı","Sprint bitti"],1,"Düz çizgi kalan işin azalmadığını gösterir. Scrum Master engelleri araştırmalıdır."],
+["A","kanban","Kanban'da WIP limitinin temel amacı nedir?",["Aynı anda daha çok iş başlatmak","Akışı iyileştirmek ve darboğazları görünür kılmak","Takımı denetlemek","Tahmin yapmak"],1,"WIP limitleri çoklu görevi azaltır, darboğazı görünür kılar ve döngü süresini kısaltır."],
+["A","scrum","Done tanımı (Definition of Done) neyi sağlar?",["Her hikâyenin farklı kalite kriteri olmasını","Tüm artışların ortak ve şeffaf bir kalite standardını karşılamasını","PO kabulüne gerek kalmamasını","Sprintin uzayabilmesini"],1,"Done tanımı tüm işler için geçerli ortak kalite kriteridir. Kabul kriterleri ise hikâyeye özeldir."],
+["A","hibrit","Donanım kısmı sabit, yazılım gereksinimleri belirsiz bir projede en uygun yaklaşım hangisidir?",["Tamamen öngörücü","Tamamen çevik","Hibrit: donanım için öngörücü, yazılım için çevik","Yaklaşım seçmeye gerek yok"],2,"Hibrit yaklaşım belirsiz kısımlarda çevik, stabil kısımlarda öngörücü yöntemleri birleştirir."],
+["A","hibrit","MVP (Minimum Uygulanabilir Ürün) en iyi nasıl tanımlanır?",["Tüm özellikleri içeren ilk sürüm","Değer varsayımını test edip öğrenmeye yetecek en küçük ürün","Sadece prototip çizimleri","Hatalı ilk sürüm"],1,"MVP en az çabayla geri bildirim ve öğrenme sağlar."],
+["A","kanban","Takım teknik belirsizliği azaltmak için zaman kutulu bir araştırma yapmak istiyor. Buna ne denir?",["Epic","Spike","Tema","Hotfix"],1,"Spike, bir soruyu yanıtlamak veya riski azaltmak için yapılan zaman kutulu araştırmadır."],
+["A","hibrit","MoSCoW önceliklendirmesinde 'W' neyi ifade eder?",["Must have","Want to have","Won't have (bu sefer değil)","Will have"],2,"Must, Should, Could, Won't have this time."],
+["A","scrum","Bir takım üyesi Daily Scrum'ları sık sık kaçırıyor. Scrum Master ne yapmalı?",["Herkesin önünde uyarmak","Birebir görüşüp nedeni anlamak ve takım anlaşmalarını hatırlatmak","Toplantıyı iptal etmek","Fonksiyonel yöneticiye bildirmek"],1,"Hizmetkâr lider önce anlamaya çalışır. Takım anlaşmaları takımın ortak sorumluluğudur."],
+["A","kanban","İyi bir kullanıcı hikâyesinin özelliklerini özetleyen kısaltma hangisidir?",["SMART","INVEST","RACI","SWOT"],1,"INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable."],
+
+// ---- TEMEL SEVİYE (kademe 1) ----
+["B","temel1","Aşağıdakilerden hangisi bir projedir?",["Her ay maaş bordrosunu hazırlamak","Şirket için yeni bir mobil uygulama geliştirmek","Günlük müşteri çağrılarını yanıtlamak","Fabrikada her gün aynı ürünü üretmek"],1,"Proje geçicidir (başı ve sonu vardır) ve benzersiz bir çıktı üretir. Diğer seçenekler sürekli tekrar eden operasyonlardır."],
+["B","temel1","Projeyi operasyondan ayıran iki temel özellik hangisidir?",["Pahalı ve uzun olması","Geçici olması ve benzersiz bir çıktı üretmesi","Çok kişiyle yapılması","Sponsorunun olması"],1,"PMI tanımı: proje, benzersiz bir ürün, hizmet veya sonuç yaratmak için yürütülen geçici bir çabadır."],
+["B","temel1","Birbiriyle ilişkili projelerin, faydayı artırmak için birlikte yönetildiği yapıya ne denir?",["Portföy","Program","Operasyon","Faz"],1,"Program, ilişkili projelerin koordineli yönetimidir. Portföy ise stratejik hedeflere göre seçilen proje ve programların bütünüdür."],
+["B","temel1","Kapsam büyürse genellikle hangisi de etkilenir?",["Hiçbir şey","Süre ve maliyet","Sadece takım morali","Sadece sözleşme türü"],1,"Kapsam, süre ve maliyet birbirine bağlıdır (üçlü kısıt). Biri değişince diğerleri ve kalite de etkilenir."],
+["P","temel2","Proje sözleşmesini yayımlayan, projeyi finanse eden ve destekleyen kişi kimdir?",["Proje yöneticisi","Sponsor","Takım üyesi","Satıcı"],1,"Sponsor projeyi başlatır, kaynak sağlar ve PM'in yetkisini resmîleştirir."],
+["P","temel2","Proje yöneticisinin temel sorumluluğu nedir?",["Tüm teknik işleri kendisi yapmak","Takımı yönlendirip projenin hedeflerine ulaşmasını sağlamak","Sadece rapor yazmak","Bütçeyi onaylamak"],1,"PM, takımla birlikte projenin hedeflerine ulaşmasından sorumludur. Teknik işi takım yapar."],
+["P","temel2","Paydaş (stakeholder) kimdir?",["Sadece müşteri","Projeyi etkileyen veya projeden etkilenen herkes","Sadece takım üyeleri","Sadece hissedarlar"],1,"Paydaş; müşteri, sponsor, takım, kullanıcı, tedarikçi ve düzenleyici kurum gibi projeyi etkileyen ya da projeden etkilenen herkesi kapsar."],
+["P","temel2","PMI Yetenek Üçgeni'nin üç kenarı nedir?",["Zaman, maliyet, kapsam","Çalışma yöntemleri, güç becerileri, iş zekâsı","Planlama, yürütme, kapanış","İnsanlar, süreç, teknoloji"],1,"Yetenek Üçgeni: Ways of Working (çalışma yöntemleri), Power Skills (liderlik ve iletişim gibi güç becerileri) ve Business Acumen (iş zekâsı)."],
+["A","temel3","Gereksinimleri baştan net olan ve değişmesi beklenmeyen bir proje için en uygun yaşam döngüsü hangisidir?",["Öngörücü (şelale)","Çevik","Sadece Kanban","Hiçbiri"],0,"Gereksinimler net ve stabilse öngörücü yaklaşımla önce planlanır, sonra sırayla yürütülür."],
+["A","temel3","Çevik (agile) yaklaşımın temel özelliği nedir?",["Tüm planı en başta yapıp hiç değiştirmemek","Kısa döngülerle sık teslim edip geri bildirimle uyum sağlamak","Belge üretmeyi en önemli iş saymak","Müşteriyi sadece sonda görmek"],1,"Çevik yaklaşım değeri küçük parçalar halinde sık teslim eder ve geri bildirimle yön değiştirebilir."],
+["A","temel3","Bir projenin bir kısmında öngörücü, diğer kısmında çevik yöntem kullanılmasına ne denir?",["Hibrit yaklaşım","Fast tracking","Crashing","Waterfall"],0,"Hibrit yaklaşım, işin doğasına göre iki yaklaşımı birleştirir."],
+["A","temel3","Scrum'da bir sprint en fazla ne kadar sürer?",["1 hafta","1 ay","3 ay","Süre sınırı yoktur"],1,"Sprint en fazla bir aylık sabit bir zaman kutusudur. Çoğu takım 1 veya 2 haftalık sprint kullanır."],
+["S","temel4","Aşağıdakilerden hangisi beş süreç grubundan biri değildir?",["Başlatma","Planlama","Test etme","Kapanış"],2,"Süreç grupları: Başlatma, Planlama, Yürütme, İzleme ve Kontrol, Kapanış."],
+["S","temel4","Proje sözleşmesi (charter) hangi süreç grubunda oluşturulur?",["Başlatma","Planlama","Yürütme","Kapanış"],0,"Charter ve paydaş kaydı Başlatma grubunda oluşturulur."],
+["S","temel4","Performans ölçüm tabanı (PMB) hangi üç tabanın birleşimidir?",["Kapsam, takvim, maliyet","Risk, kalite, iletişim","Kapsam, risk, kaynak","Takvim, kalite, tedarik"],0,"Kapsam, takvim ve maliyet tabanları birlikte performans ölçüm tabanını oluşturur. Gerçek performans bunlarla karşılaştırılır."],
+["S","temel4","Planlanan ile gerçekleşenin karşılaştırılıp gerekirse düzeltici aksiyon alındığı süreç grubu hangisidir?",["Başlatma","Yürütme","İzleme ve Kontrol","Kapanış"],2,"İzleme ve Kontrol, proje boyunca performansı ölçer ve sapmalara karşı aksiyon alır."],
+["S","temel5","Projede gerçekleşmiş sorunlar hangi belgede takip edilir?",["Risk kaydı","Sorun günlüğü (issue log)","Paydaş kaydı","WBS"],1,"Sorun günlüğü gerçekleşmiş sorunları, sahiplerini ve çözüm tarihlerini takip eder. Risk kaydı ise henüz gerçekleşmemiş belirsizlikler içindir."],
+["S","temel5","İşin tamamını yönetilebilir küçük parçalara bölen hiyerarşik yapıya ne denir?",["Gantt şeması","İş Kırılım Yapısı (WBS)","Risk matrisi","RACI"],1,"WBS, proje kapsamını teslimatlara ve iş paketlerine ayırır."],
+["S","temel5","Kimin hangi işten Sorumlu, Hesap veren, Danışılan ve Bilgilendirilen olduğunu gösteren tablo hangisidir?",["RACI matrisi","Pareto","WBS sözlüğü","Burndown"],0,"RACI: Responsible, Accountable, Consulted, Informed. Her iş için tek bir Accountable olmalıdır."],
+["S","temel5","Projenin nasıl planlanacağını, yürütüleceğini ve kontrol edileceğini anlatan ana belge hangisidir?",["Proje yönetim planı","İş vakası","Sorun günlüğü","Satın alma siparişi"],0,"Proje yönetim planı alt planları (kapsam, takvim, risk vb.) ve tabanları içerir."],
+["G","temel6","PMP sınavının üç alanı (domain) hangileridir?",["İnsanlar, Süreç, İş Ortamı","Planlama, Yürütme, Kapanış","Kapsam, Zaman, Maliyet","Scrum, Kanban, Şelale"],0,"Sınav içerik çerçevesi (ECO) İnsanlar, Süreç ve İş Ortamı alanlarından oluşur. Çevik ve hibrit konular bu alanların içine yayılmıştır."],
+["G","temel6","PMP sorularının çoğu ne tür sorulardır?",["Ezber tanım soruları","Durum (senaryo) soruları: 'Bu durumda PM ne yapmalı?'","Sadece matematik soruları","Açık uçlu yazılı sorular"],1,"Soruların çoğu senaryo tabanlıdır. Doğru cevap PMI'ın önerdiği yaklaşımı yansıtır."],
+["G","temel6","Bir senaryo sorusunda genellikle ilk doğru adım nedir?",["Hemen sponsora tırmandırmak","Durumu analiz edip bilgi toplamak","Sözleşmeyi feshetmek","Hiçbir şey yapmamak"],1,"PMI zihniyeti: önce anla ve değerlendir, sonra uygun aksiyonu al. Gereksiz tırmandırma genellikle yanlıştır."],
+["P","temelek","Yeni kurulmuş bir takımda üyeler birbirini tanımaya çalışıyor ve kibar davranıyor. Bu hangi aşamadır?",["Forming (Oluşma)","Storming","Norming","Performing"],0,"Forming aşamasında üyeler tanışır, roller henüz net değildir ve herkes temkinlidir."],
+["S","temelek","Proje süresini belirleyen, faaliyetlerin oluşturduğu en uzun yola ne denir?",["Kritik yol","Kısa yol","Bolluk","Kilometre taşı"],0,"Kritik yoldaki bir gecikme doğrudan projenin bitişini geciktirir."],
+["S","temelek","Henüz gerçekleşmemiş, gerçekleşirse projeyi etkileyecek belirsiz olaya ne denir?",["Sorun","Risk","Değişiklik","Varsayım"],1,"Risk gelecekteki bir belirsizliktir. Gerçekleştiğinde sorun (issue) olur."],
+["B","temelek","Şirketin stratejik hedeflerine göre proje ve programların seçildiği bütüne ne denir?",["Portföy","Faz","Sprint","İş paketi"],0,"Portföy yönetimi doğru projelerin seçilmesini, program ve proje yönetimi ise bunların doğru yapılmasını sağlar."],
+["B","temelek","Projenin finansal ve stratejik gerekçesini anlatan belgeye ne denir?",["İş vakası (business case)","WBS","Sorun günlüğü","Sprint backlog"],0,"İş vakası 'bu projeyi neden yapıyoruz?' sorusunu yanıtlar."],
+["A","temelek","Scrum'da ürün backlog'unu sıralayan ve değerden sorumlu rol hangisidir?",["Product Owner","Scrum Master","Proje sponsoru","Test uzmanı"],0,"Product Owner neyin önce yapılacağına karar verir. Scrum Master süreç koçudur."]
+];
+const SCEN=/ne yapmalı|ne yaparsınız|ilk olarak|Ne olmalı|en iyi adım|en uygun|Hangisi seçilmeli/i;
+const QB=RAW.map((r,i)=>({id:i,d:r[0],tag:r[1],q:r[2],o:r[3],a:r[4],e:r[5],t:r[1].startsWith("temel")?1:(SCEN.test(r[2])?3:2)}));
+const TIERN={1:"Temel",2:"Orta",3:"Sınav"};
+
+const LESSONS=[
+{d:"P",title:"Takım Gelişimi",tags:["takim"],points:[
+"Tuckman'ın 5 aşaması: Forming (tanışma, kibarlık), Storming (rol ve fikir çatışmaları), Norming (kurallar oturur, güven artar), Performing (yüksek verim, özerklik), Adjourning (dağılma).",
+"Takımlar geri dönebilir. Yeni bir üye katıldığında takım yeniden Forming veya Storming yaşayabilir.",
+"PM'in rolü aşamaya göre değişir: başta yönlendirir, Storming'de çatışmayı kolaylaştırır, Performing'de delege eder.",
+"Takım sözleşmesi (team charter) değerleri, iletişim kurallarını, karar alma ve çatışma yöntemlerini takımla birlikte belirler.",
+"Sanal takımlarda iletişim araçları, dönüşümlü toplantı saatleri ve net kurallar kritiktir."],
+tip:"Sınavda 'yeni üye katıldı, gerginlik başladı' görürsen takımın Storming'e döndüğünü düşün.",
+ex:{q:"Performing aşamasındaki takıma iki yeni uzman katıldı. Toplantılarda tartışmalar arttı ve hız düştü. PM ne yapmalı?",o:["Yeni üyeleri başka projeye almak","Takımın yeniden Storming yaşadığını kabul edip takım sözleşmesini yeni üyelerle birlikte gözden geçirmek","Toplantılarda tartışmayı yasaklamak","Sponsora hız düşüşünü raporlamak"],a:1,steps:[
+"Durumu teşhis et: yeni üye katılımı takımı önceki aşamalara döndürür. Bu normaldir.",
+"Seçenekleri ele: üyeleri çıkarmak ve tartışmayı yasaklamak sorunu çözmez. Sponsora raporlamak da ilk adım değildir.",
+"PMI yaklaşımı: kuralları takımla birlikte yeniden kur ve yeni üyeleri bu sürece dahil et.",
+"Cevap B: takım sözleşmesini birlikte gözden geçirmek."]}},
+{d:"P",title:"Çatışma Yönetimi",tags:["catisma"],points:[
+"Çatışma kaçınılmazdır ve doğru yönetilirse faydalıdır. Çoğunlukla kaynak, öncelik ve takvimden çıkar. Kişilik çatışması daha nadirdir.",
+"Beş teknik: İş birliği/Problem çözme (kazan-kazan), Uzlaşma (iki taraf da bir şey kaybeder), Yumuşatma (ortak noktaları vurgula), Zorlama (kazan-kaybet), Geri çekilme (kaçınma).",
+"Önce taraflar kendi aralarında çözmeye teşvik edilir. Sonra PM devreye girer, en son tırmandırılır.",
+"Kişisel konular birebir ve özel olarak konuşulur, herkesin önünde konuşulmaz.",
+"Geri çekilme, ortalık sakinleşsin diye kısa süreliğine uygun olabilir."],
+tip:"Doğru cevap çoğu zaman 'görüş, dinle, kök nedeni anla, birlikte çöz' cümlesine benzer.",
+ex:{q:"İki takım lideri aynı test ortamını aynı hafta kullanmak istiyor ve e-postalarda birbirlerine sert davranıyorlar. En iyi ilk adım hangisi?",o:["Ortamı ilk isteyene vermek","İkisiyle birlikte görüşüp öncelikleri ve ihtiyaçları anlamak, ortak bir kullanım takvimi oluşturmak","Konuyu sponsora tırmandırmak","E-posta kullanımını yasaklamak"],a:1,steps:[
+"Çatışmanın kaynağı ne? Kaynak (test ortamı) ve takvim. Yani kişisel bir sorun değil.",
+"'İlk isteyen alır' bir zorlamadır ve ilişkiyi bozar.",
+"Tırmandırma ilk adım değildir.",
+"İş birliğiyle oluşturulan ortak takvim kazan-kazan sonuç verir. Cevap B."]}},
+{d:"P",title:"Liderlik ve Motivasyon",tags:["liderlik"],points:[
+"Hizmetkâr liderlik: önce takıma hizmet et, engelleri kaldır, takımı dikkat dağıtıcılardan koru, koçluk yap, özerkliği teşvik et.",
+"Durumsal liderlik: takımın olgunluğuna göre yönlendirme, koçluk, destekleme ve delege etme arasında geçiş yapılır.",
+"Herzberg: hijyen faktörleri (maaş, koşullar) memnuniyetsizliği önler. Motive ediciler (takdir, gelişim, sorumluluk) gerçek motivasyonu sağlar.",
+"Diğer kuramlar: Maslow ihtiyaçlar hiyerarşisi, McClelland (başarı, güç, bağlılık), Teori X/Y (gözetim veya güven).",
+"Duygusal zekâ: öz farkındalık, öz düzenleme, motivasyon, empati, sosyal beceri.",
+"Takdir zamanında ve kişiye uygun yapılmalı. Herkes topluluk önünde övülmekten hoşlanmaz."],
+tip:"PMP'deki PM ne mikro yöneticidir ne de pasiftir. Kolaylaştırıcı, koç ve engel kaldırıcıdır.",
+ex:{q:"Yüksek performanslı bir takım üyesi motivasyonunu kaybetmiş görünüyor. Maaşı piyasa ortalamasında. PM ne yapmalı?",o:["Maaş artışı için İK'ya başvurmak","Birebir görüşüp ilgi alanlarını öğrenmek, yeni sorumluluk ve gelişim fırsatları sunmak","Performans uyarısı vermek","Kendiliğinden geçmesini beklemek"],a:1,steps:[
+"Hijyen faktörü (maaş) zaten yeterli. Artış kalıcı motivasyon getirmez.",
+"Herzberg'e göre motive ediciler sorumluluk, gelişim ve takdirdir.",
+"Önce birebir görüşüp anlamak (empati), sonra uygun fırsatlar sunmak gerekir.",
+"Cevap B."]}},
+{d:"P",title:"Paydaş Katılımı",tags:["paydas"],points:[
+"Paydaşları erken tanımla. Paydaş kaydı başlatma aşamasında oluşturulur ve sürekli güncellenir.",
+"Güç/İlgi tablosu: yüksek güç ve yüksek ilgi için yakından yönet, yüksek güç ve düşük ilgi için memnun tut, düşük güç ve yüksek ilgi için bilgilendir, ikisi de düşükse izle.",
+"Katılım değerlendirme matrisi: Habersiz, Dirençli, Tarafsız, Destekleyici, Öncü. Mevcut (C) ile istenen (D) arasındaki boşluğu kapat.",
+"Beklentiler iletişimle yönetilir: düzenli, şeffaf ve paydaşın ihtiyacına göre uyarlanmış.",
+"Çevik projelerde paydaşlar demo ve review toplantılarıyla sık sık dahil edilir."],
+tip:"Dirençli paydaş sorusunda doğru adım neredeyse her zaman 'onunla görüş, endişelerini anla' olur.",
+ex:{q:"Satış direktörü yeni CRM projesine açıkça karşı çıkıyor ve ekibini de etkiliyor. PM ne yapmalı?",o:["Direktörü projeden dışlamak","Sponsordan direktöre talimat vermesini istemek","Direktörle görüşüp endişelerini anlamak, faydaları onun bakış açısıyla anlatmak ve katılım planını güncellemek","Projeyi ertelemek"],a:2,steps:[
+"Paydaş yüksek güçlü ve dirençli. Mevcut durum Dirençli, hedef Destekleyici.",
+"Dışlamak veya üstten talimat ilk adım değildir ve direnci artırır.",
+"Önce anla: endişeleri neler, kaybedeceğini düşündüğü bir şey var mı?",
+"Cevap C: görüş, anla, katılım stratejini uyarla."]}},
+{d:"S",title:"Kazanılmış Değer (EVM)",tags:["evm"],points:[
+"PV (Planlanan Değer): bugüne kadar yapılması planlanan işin bütçesi. EV (Kazanılan Değer): gerçekte tamamlanan işin bütçesi. AC: gerçek maliyet.",
+"CV = EV − AC ve SV = EV − PV. Negatif değer kötüdür.",
+"CPI = EV / AC ve SPI = EV / PV. 1'in altındaki değer kötüdür.",
+"EAC = BAC / CPI (sapma devam ederse). ETC = EAC − AC. VAC = BAC − EAC.",
+"TCPI = (BAC − EV) / (BAC − AC): bütçeye uymak için kalan işte gereken verimlilik.",
+"Formüllerde EV hep önde gelir: farklarda EV'den çıkarılır, oranlarda EV paydır."],
+tip:"Hafıza ipucu: 'EV başta'. Değer negatif veya 1'in altındaysa kötü haberdir.",
+ex:{q:"BAC = 200.000 TL. Proje %40 tamamlandı, plana göre %50 tamamlanmış olmalıydı. Şu ana kadar 100.000 TL harcandı. CPI ve SPI nedir?",o:["CPI 0,8 ve SPI 0,8","CPI 1,25 ve SPI 0,8","CPI 0,8 ve SPI 1,25","CPI 1,0 ve SPI 0,8"],a:0,steps:[
+"EV = %40 × 200.000 = 80.000 TL.",
+"PV = %50 × 200.000 = 100.000 TL. AC = 100.000 TL.",
+"CPI = 80.000 / 100.000 = 0,8. SPI = 80.000 / 100.000 = 0,8.",
+"Hem bütçe aşımı hem gecikme var. Cevap A. Bonus: EAC = 200.000 / 0,8 = 250.000 TL."]}},
+{d:"S",title:"Takvim ve Kritik Yol",tags:["takvim"],points:[
+"Kritik yol ağdaki en uzun yoldur ve en kısa proje süresini belirler. Bolluğu sıfırdır.",
+"Toplam bolluk = LS − ES veya LF − EF.",
+"Crashing kritik yola kaynak ekler ve maliyeti artırır. Fast tracking faaliyetleri paralel yürütür ve riski artırır.",
+"PERT beklenen süre = (O + 4M + P) / 6. Standart sapma = (P − O) / 6.",
+"Kaynak dengeleme kritik yolu uzatabilir. Kaynak düzleştirme ise bolluk içinde kalır.",
+"Çevik projelerde takvim zaman kutulu iterasyonlar ve sürüm planlarıyla yönetilir."],
+tip:"Soruda 'maliyet eklemeden' görürsen fast tracking, 'risk eklemeden' görürsen crashing düşün.",
+ex:{q:"Yol A: 3+5+4 gün. Yol B: 2+6+5 gün. Yol C: 4+4+3 gün. Kritik yol ve proje süresi nedir?",o:["A, 12 gün","B, 13 gün","C, 11 gün","B, 12 gün"],a:1,steps:[
+"Her yolu topla: A = 12, B = 13, C = 11.",
+"En uzun yol kritik yoldur: B, 13 gün.",
+"A'nın bolluğu 13 − 12 = 1 gün, C'nin bolluğu 13 − 11 = 2 gün.",
+"Cevap B: 13 gün."]}},
+{d:"S",title:"Risk Yönetimi",tags:["risk"],points:[
+"Risk belirsiz bir olay veya koşuldur ve olumlu (fırsat) ya da olumsuz (tehdit) olabilir. Gerçekleşmiş risk artık bir sorundur (issue).",
+"Tehdit stratejileri: kaçın, aktar, azalt, kabul et, tırmandır.",
+"Fırsat stratejileri: sömür, paylaş, geliştir, kabul et, tırmandır.",
+"Nitel analiz olasılık-etki matrisiyle önceliklendirir. Nicel analiz sayısal modeller kullanır (EMV, Monte Carlo).",
+"EMV = olasılık × etki. Contingency rezervi bilinen riskler, yönetim rezervi bilinmeyenler içindir.",
+"Tetikleyici, riskin gerçekleşmek üzere olduğunun işaretidir. İkincil risk, bir yanıtın uygulanmasından doğan yeni risktir."],
+tip:"Bilinen bir risk gerçekleştiyse yanıt planını uygula. Bilinmeyen bir risk gerçekleştiyse geçici çözüm (workaround) uygula.",
+ex:{q:"Bir tehdidin olasılığı %30, etkisi −50.000 TL. Bir fırsatın olasılığı %20, etkisi +40.000 TL. Toplam EMV nedir?",o:["−7.000 TL","−15.000 TL","+8.000 TL","−23.000 TL"],a:0,steps:[
+"Tehdit EMV = 0,30 × (−50.000) = −15.000 TL.",
+"Fırsat EMV = 0,20 × 40.000 = +8.000 TL.",
+"Toplam = −15.000 + 8.000 = −7.000 TL.",
+"Cevap A. Bu değer contingency rezervini hesaplarken kullanılabilir."]}},
+{d:"S",title:"Değişiklik Kontrolü",tags:["degisiklik"],points:[
+"Öngörücü projede her değişiklik Entegre Değişiklik Kontrolü sürecinden geçer.",
+"Adımlar: etki analizi (kapsam, takvim, maliyet, kalite, risk), değişiklik talebi, CCB kararı, planların güncellenmesi, bildirim ve uygulama.",
+"PM bir değişikliği tek başına onaylamaz. Yetki değişiklik yönetim planına göre CCB'de veya sponsordadır.",
+"Gold plating (istenmeyen ekstra) ve scope creep (kontrolsüz kapsam büyümesi) kaçınılması gereken durumlardır.",
+"Çevik projelerde değişiklik doğaldır. Yeni istek backlog'a girer ve PO önceliklendirir."],
+tip:"Soruda 'müşteri X'i istedi' gördüğünde ilk adım hemen yapmak veya reddetmek değildir. İlk adım ETKİ ANALİZİdir.",
+ex:{q:"Sponsor koridorda size yeni bir rapor modülünü 'hızlıca' eklemenizi söyledi. Öngörücü bir projedesiniz. Ne yaparsınız?",o:["Sponsor istediği için hemen eklemek","Etki analizi yapıp resmî değişiklik talebini değişiklik sürecine sokmak","Reddetmek","Takıma fazla mesai yaptırmak"],a:1,steps:[
+"İsteyen sponsor bile olsa değişiklik süreci geçerlidir.",
+"Önce etkiyi analiz et: süre, maliyet, risk.",
+"Değişiklik talebini oluştur, CCB'ye sun ve kararı paydaşlara bildir.",
+"Cevap B."]}},
+{d:"S",title:"Kalite ve Kapsam",tags:["kalite"],points:[
+"Kalite, gereksinimlere ve kullanıma uygunluktur. Derece (grade) ise özellik seviyesidir. Düşük derece sorun olmayabilir ama düşük kalite her zaman sorundur.",
+"Kaliteyi Kontrol Et (doğru mu yaptık?) ile Kapsamı Doğrula (müşteri kabul ediyor mu?) farklı süreçlerdir.",
+"Uygunluk maliyeti önleme ve değerlendirmedir. Uygunsuzluk maliyeti iç ve dış hatalardır.",
+"Araçlar: Pareto (80/20), balık kılçığı (kök neden), kontrol çizelgesi (yedili kural), histogram, saçılım diyagramı.",
+"Kapsam tabanı = kapsam beyanı + WBS + WBS sözlüğü. İş paketi WBS'nin en alt seviyesidir."],
+tip:"Kalite denetlenerek değil planlanarak sağlanır. Önleme, denetlemeden daha ucuzdur.",
+ex:{q:"Müşteri teslimatı kabul etmedi, çünkü bir rapor beklentisini karşılamıyor. Oysa rapor iç testlerden geçmişti. Sorun hangi süreçte ortaya çıktı ve ne yapılmalı?",o:["Kaliteyi Kontrol Et; testler tekrarlanmalı","Kapsamı Doğrula; gereksinimler ve kabul kriterleri incelenmeli, gerekirse değişiklik talebi açılmalı","Kaliteyi Planla; plan baştan yazılmalı","Hiçbiri; müşteri yanılıyor"],a:1,steps:[
+"Testten geçmek 'doğru yaptık' demektir. Kabul edilmemek ise 'doğru şeyi mi yaptık' sorusudur.",
+"Müşteri kabulü Kapsamı Doğrula sürecidir.",
+"Gereksinimler ve kabul kriterleri izlenebilirlik matrisiyle karşılaştırılır.",
+"Gerçek bir eksik varsa düzeltilir, yeni bir istekse değişiklik talebi açılır. Cevap B."]}},
+{d:"S",title:"Tedarik ve Sözleşmeler",tags:["tedarik"],points:[
+"Sabit fiyat (FFP, FPIF, FP-EPA): risk satıcıdadır. Kapsam net olduğunda tercih edilir.",
+"Maliyet artı (CPFF, CPIF, CPAF): risk alıcıdadır. Kapsam belirsiz olduğunda kullanılır.",
+"Zaman ve malzeme (T&M) karma bir türdür. Küçük ve belirsiz işler için uygundur, üst limitle kontrol edilir.",
+"Yap ya da satın al analizi: işi kendin mi yapacaksın, dışarıdan mı alacaksın?",
+"Anlaşmazlıklarda sıra: müzakere, alternatif çözüm (arabuluculuk, tahkim), en son dava.",
+"Satıcı performansı sözleşmeye göre izlenir. Değişiklikler sözleşme değişiklik kontrolüyle yapılır."],
+tip:"Sözleşme yasal bir belgedir. Sözleşmede yazmayan bir şeyi satıcıdan istemek değişiklik gerektirir.",
+ex:{q:"Satıcı, sözleşmede açıkça yazmayan bir işi yapmayı reddediyor. Siz bu işin 'zaten beklendiğini' düşünüyorsunuz. Ne yapmalısınız?",o:["Ödemeyi durdurmak","Sözleşmeyi incelemek ve gerekirse işi sözleşme değişikliğiyle eklemek için müzakere etmek","Dava açmak","Gizlice başka bir satıcıyla çalışmak"],a:1,steps:[
+"Sözleşme bağlayıcıdır. Yazmayan iş kapsam dışıdır.",
+"Ödemeyi durdurmak sözleşme ihlali sayılabilir.",
+"Dava son çaredir.",
+"Sözleşmeyi kontrol edip müzakere ve değişiklik süreciyle ilerlemek doğru yoldur. Cevap B."]}},
+{d:"S",title:"İletişim Yönetimi",tags:["iletisim"],points:[
+"İletişim kanalı sayısı = n(n − 1) / 2.",
+"Yöntemler: etkileşimli (toplantı, görüşme), itme (e-posta, rapor), çekme (wiki, portal). Karmaşık ve hassas konularda etkileşimli yöntem seçilir.",
+"İletişim yönetim planı: kime, ne, ne zaman, hangi formatta, kim tarafından iletilecek?",
+"Bilgi radyatörleri (görev panosu, burndown grafiği) çevik takımlarda şeffaflık sağlar.",
+"Öğrenilen dersler sadece kapanışta değil, proje boyunca toplanır."],
+tip:"PM zamanının büyük kısmını iletişime harcar. İletişim sorunu görürsen önce iletişim planına bak.",
+ex:{q:"Takımda PM dahil 6 kişi var. 4 kişi daha eklenecek. İletişim kanalı sayısı nasıl değişir?",o:["15'ten 45'e çıkar, 30 artar","6'dan 10'a çıkar, 4 artar","15'ten 28'e çıkar, 13 artar","21'den 45'e çıkar, 24 artar"],a:0,steps:[
+"Mevcut durum: 6 × 5 / 2 = 15 kanal.",
+"Yeni durum: 10 kişi, 10 × 9 / 2 = 45 kanal.",
+"Artış: 45 − 15 = 30.",
+"Cevap A. PM'i saymayı unutma!"]}},
+{d:"B",title:"İş Değeri ve Uyum",tags:["deger","uyum"],points:[
+"Projeler iş değeri yaratmak için vardır. İş vakası gerekçeyi, faydalar yönetim planı faydaların ne zaman ve nasıl ölçüleceğini tanımlar.",
+"Charter'ı sponsor yayımlar. Charter projeyi yetkilendirir ve PM'i atar.",
+"Uyum: yasal ve düzenleyici gereksinimler isteğe bağlı değildir. Etkisi analiz edilir, gerekli değişiklik yapılır ve izlenir.",
+"Dış ortam (pazar, teknoloji, yasa) sürekli izlenir. Değeri etkileyen değişiklikler sponsorla paylaşılır.",
+"PMI Etik Kuralları: sorumluluk, saygı, adalet, dürüstlük. Çıkar çatışmasını açıkla ve kaçın.",
+"Finansal seçim: yüksek NPV, yüksek IRR ve kısa geri ödeme süresi tercih edilir. Batık maliyet karara dahil edilmez."],
+tip:"'Yeni yasa çıktı' sorusunda cevap uyum sağlamaktır. Görmezden gelme, panikle projeyi de durdurma.",
+ex:{q:"İki proje seçeneği var. A: NPV 120.000 TL, süre 5 yıl. B: NPV 90.000 TL, süre 3 yıl. Hangisi seçilmeli?",o:["A, çünkü NPV daha yüksek","B, çünkü süre daha kısa","İkisi eşit","Bilgi yetersiz, IRR gerekli"],a:0,steps:[
+"NPV, paranın zaman değerini ve süreyi zaten hesaba katar.",
+"Bu yüzden süre farkı ayrıca değerlendirilmez.",
+"Daha yüksek NPV seçilir.",
+"Cevap A."]}},
+{d:"B",title:"Yönetişim ve Değişim",tags:["yonetisim","degisim"],points:[
+"OPA: kurumun şablonları, politikaları, tarihsel verileri. EEF: iç ve dış koşullar (kültür, pazar, yasa, altyapı).",
+"PMO türleri: destekleyici (düşük kontrol), kontrol edici (orta), yönlendirici (yüksek kontrol).",
+"Organizasyon yapıları: fonksiyonel (PM yetkisi az), matris (zayıf, dengeli, güçlü), projelendirilmiş (PM yetkisi yüksek).",
+"PM yetkisini aşan konuları yönetişim yapısına göre tırmandırır.",
+"Organizasyonel değişim yönetimi: faydaları anlat, kullanıcıları erken dahil et, eğitim ver, geri bildirim al, değişim elçileri belirle.",
+"Kapanışta teslimatlar operasyona devredilir ve faydaların sürmesi için sahiplik netleştirilir."],
+tip:"PMI'ın PM'i proaktiftir ve ilk adımı analizdir. Önce anla, sonra doğru kanalla harekete geç.",
+ex:{q:"Zayıf matris bir organizasyonda takım üyeleriniz sürekli fonksiyonel işlere çekiliyor ve proje görevleri gecikiyor. Ne yapmalısınız?",o:["Üyelere proje görevlerini öncelikli yapmalarını emretmek","Fonksiyonel yöneticilerle görüşüp kaynak kullanımını müzakere etmek ve kaynak takvimini netleştirmek","Projeyi iptal etmek","Durumu sadece raporda belirtmek"],a:1,steps:[
+"Zayıf matriste PM'in kaynak yetkisi düşüktür. Kaynaklar fonksiyonel yöneticiye bağlıdır.",
+"Emir vermek yetki dışıdır ve çatışma yaratır.",
+"Fonksiyonel yöneticilerle müzakere edilir ve kaynak takvimi netleştirilir. Çözülmezse sponsora tırmandırılır.",
+"Cevap B."]}},
+{d:"A",title:"Scrum Temelleri",tags:["scrum"],points:[
+"Roller: Product Owner (değer ve backlog), Scrum Master (hizmetkâr lider, süreç koçu), Geliştiriciler (artışı üretir).",
+"Etkinlikler: Sprint (en fazla 1 ay), Sprint Planning, Daily Scrum (15 dk), Sprint Review (ürün), Retrospektif (süreç).",
+"Artefaktlar: Product Backlog, Sprint Backlog ve Artış. Bunlara bağlı taahhütler: Ürün Hedefi, Sprint Hedefi, Done tanımı.",
+"Hız (velocity) takımın kendi tahmin aracıdır. Takımları karşılaştırmak için kullanılmaz.",
+"Sprint boyunca sprint hedefi korunur. Yeni istekler PO'ya gider.",
+"Kendi kendini yöneten takım işi nasıl yapacağına kendisi karar verir."],
+tip:"Çevik sorularda 'PM veya SM karar verir' seçeneği genellikle yanlıştır. Doğru kişi takım veya PO'dur.",
+ex:{q:"Daily Scrum'da iki geliştirici teknik bir konuyu 20 dakikadır tartışıyor. Scrum Master ne yapmalı?",o:["Tartışmanın bitmesini beklemek","Konuyu toplantı sonrasına (parking lot) taşımayı önermek","Teknik kararı kendisi vermek","Daily Scrum'ı iptal etmek"],a:1,steps:[
+"Daily Scrum 15 dakikalık bir zaman kutusudur, problem çözme toplantısı değildir.",
+"Teknik kararlar geliştiricilere aittir, SM bu kararı vermez.",
+"Konu toplantı sonrasına alınır ve ilgili kişiler ayrıca görüşür.",
+"Cevap B."]}},
+{d:"A",title:"Kanban, Tahmin ve Hibrit",tags:["kanban","hibrit"],points:[
+"Kanban: işi görselleştir, WIP'i sınırla, akışı yönet, kuralları açık yap, sürekli iyileştir. Döngü süresi ve teslim süresi ölçülür.",
+"Kullanıcı hikâyesi formatı: 'Bir [rol] olarak [amaç] istiyorum, böylece [fayda]'. INVEST kriterlerine uymalıdır.",
+"Tahmin: göreli tahmin (story point), planning poker, tişört bedenleri. Spike: zaman kutulu araştırma.",
+"Önceliklendirme: MoSCoW, Kano, değer/efor. MVP en küçük öğrenme ürünüdür.",
+"Hibrit: belirsizliğin yüksek olduğu yerde çevik, stabil ve sıkı düzenlenen kısımlarda öngörücü yaklaşım kullanılır.",
+"Yaklaşım seçerken (tailoring) gereksinim belirsizliği, teslimat sıklığı, düzenlemeler ve kurum kültürü değerlendirilir."],
+tip:"Hibrit sorularında 'iki yaklaşımı bağlama göre birleştir' seçeneği genellikle doğrudur.",
+ex:{q:"Kanban panosunda 'Test' kolonunda iş birikiyor, geliştirme ise hızlı ilerliyor. Takım ne yapmalı?",o:["Geliştirmeye yeni işler almaya devam etmek","Geliştiricilerin yeni iş almayı bırakıp testteki darboğaza yardım etmesi","Test kolonunu kaldırmak","WIP limitini kaldırmak"],a:1,steps:[
+"Birikme bir darboğazı gösterir. WIP limiti bunu görünür kılar.",
+"Yeni iş almak darboğazı büyütür.",
+"Kanban ilkesi: başlamayı bırak, bitirmeye başla. Takım darboğaza birlikte yardım eder (swarming).",
+"Cevap B."]}}
+];
+const BASICS=[
+{d:"G",key:"temel1",title:"Proje Nedir?",tags:["temel1"],intro:"Bir düğün organize etmeyi düşün: başlangıcı ve bitişi belli, sonunda benzersiz bir gün ortaya çıkıyor. İşte bu bir projedir. Her sabah kahve yapmak ise bir operasyondur, çünkü sürekli tekrar eder.",points:[
+"Proje, benzersiz bir ürün, hizmet veya sonuç yaratmak için yürütülen geçici bir çabadır. Geçici demek, başı ve sonu belli demektir.",
+"Operasyon ise süreklidir ve tekrar eder: bordro hazırlamak, çağrı merkezi, üretim hattı gibi.",
+"Program, birbiriyle ilişkili projelerin birlikte yönetilmesidir. Portföy, şirketin stratejisine göre seçilmiş proje ve programların bütünüdür.",
+"Kapsam (ne yapılacak), süre ve maliyet birbirine bağlıdır. Buna üçlü kısıt denir. Biri değişirse diğerleri ve kalite de etkilenir.",
+"Projeler iş değeri yaratmak için yapılır: gelir artışı, maliyet tasarrufu, yasal uyum, müşteri memnuniyeti gibi."],
+tip:"Sınavda 'geçici ve benzersiz' kelimelerini gördüğünde proje, 'sürekli ve tekrarlı' gördüğünde operasyon düşün.",
+ex:{q:"Bir banka her ay müşterilerine hesap özeti gönderiyor. Bu yıl ise hesap özetlerini mobil uygulamaya taşıyacak yeni bir sistem kuracak. Hangisi projedir?",o:["Her ay hesap özeti göndermek","Hesap özetlerini mobil uygulamaya taşıyan yeni sistemi kurmak","İkisi de projedir","İkisi de operasyondur"],a:1,steps:[
+"Her ay hesap özeti göndermek sürekli tekrar eden bir iştir. Bu bir operasyondur.",
+"Yeni sistemi kurmak ise başı ve sonu olan, benzersiz bir sonuç üreten bir iştir.",
+"Sistem kurulduktan sonra çalıştırılması yine operasyona devredilir.",
+"Cevap B."]}},
+{d:"G",key:"temel2",title:"Kim Kimdir? Roller",tags:["temel2"],intro:"Bir filmi düşün: yapımcı parayı bulur (sponsor), yönetmen ekibi yönlendirir (proje yöneticisi), oyuncular ve teknik ekip işi yapar (takım), seyirci ise sonucu değerlendirir (müşteri ve kullanıcılar).",points:[
+"Sponsor: projeyi başlatır, finanse eder, proje sözleşmesini (charter) yayımlar ve PM'in yetkisini resmîleştirir.",
+"Proje yöneticisi (PM): takımı yönlendirir, paydaşlarla iletişim kurar ve projenin hedeflerine ulaşmasını sağlar. Teknik işi kendisi yapmak zorunda değildir.",
+"Takım: işi yapan uzmanlardır. Çevik takımlarda takım işi nasıl yapacağına kendisi karar verir.",
+"Paydaş: projeyi etkileyen veya projeden etkilenen herkes. Müşteri, kullanıcı, tedarikçi, düzenleyici kurum, hatta rakip bile olabilir.",
+"Fonksiyonel yönetici: takım üyelerinin bağlı olduğu departman yöneticisi. PMO: kurumdaki projelere standart ve destek sağlayan birim.",
+"PMI Yetenek Üçgeni: çalışma yöntemleri, güç becerileri (liderlik, iletişim) ve iş zekâsı."],
+tip:"Çoğu sınav sorusunda 'sen' proje yöneticisisin. Cevabı PM'in yetkisi ve sorumluluğu içinde ara.",
+ex:{q:"Bir takım üyesi, departman müdürünün kendisine başka bir iş verdiğini ve proje görevini yetiştiremeyeceğini söylüyor. Bu durumda PM kiminle konuşmalı?",o:["Sponsorla","Müşteriyle","Takım üyesinin fonksiyonel yöneticisiyle","Satıcıyla"],a:2,steps:[
+"Takım üyesine başka işi veren kişi onun departman müdürü, yani fonksiyonel yöneticisidir.",
+"Kaynak çatışması önce kaynağın sahibiyle konuşularak çözülür.",
+"Sponsor ancak bu görüşme sonuç vermezse devreye girer.",
+"Cevap C."]}},
+{d:"G",key:"temel3",title:"Öngörücü, Çevik, Hibrit",tags:["temel3"],intro:"Köprü inşa ederken önce her şeyi çizer, sonra inşa edersin. Yeni bir mobil oyun yaparken ise önce küçük bir sürüm yapar, oyunculardan geri bildirim alır ve geliştirmeye devam edersin.",points:[
+"Öngörücü (şelale) yaşam döngüsü: kapsam, süre ve maliyet baştan planlanır, işler sırayla yapılır. Gereksinimler net ve stabilse uygundur.",
+"Çevik (adaptif) yaşam döngüsü: iş kısa döngülerde (iterasyon veya sprint) yapılır, her döngüde çalışan bir parça teslim edilir ve geri bildirimle yön ayarlanır.",
+"Yinelemeli (iterative) yaklaşım ürünü tekrar tekrar iyileştirir. Artımlı (incremental) yaklaşım ise ürünü parça parça ekleyerek büyütür. Çevik ikisini birleştirir.",
+"Hibrit: bazı kısımlarda öngörücü, bazı kısımlarda çevik yaklaşım kullanılır.",
+"Scrum en yaygın çevik çerçevedir: sprint, Product Owner, Scrum Master ve geliştiriciler. Kanban ise akışa ve iş sınırlarına odaklanır."],
+tip:"Soruda 'gereksinimler belirsiz' veya 'sık değişiyor' gördüğünde çevik, 'sıkı düzenleme' veya 'net kapsam' gördüğünde öngörücü düşün.",
+ex:{q:"Bir hastane hem yeni bir bina inşa edecek hem de hastalar için randevu uygulaması geliştirecek. Uygulamanın özellikleri henüz net değil. En uygun yaklaşım hangisi?",o:["Her şey için öngörücü","Her şey için çevik","Bina için öngörücü, uygulama için çevik (hibrit)","Bina için çevik, uygulama için öngörücü"],a:2,steps:[
+"Bina inşaatında gereksinimler projeler ve yönetmeliklerle baştan belirlenir. Bu yüzden öngörücü yaklaşım uygundur.",
+"Uygulamanın özellikleri belirsizdir ve kullanıcı geri bildirimi gerekir. Bu yüzden çevik yaklaşım uygundur.",
+"İki yaklaşımı birleştirmek hibrit yaklaşımdır.",
+"Cevap C."]}},
+{d:"G",key:"temel4",title:"Süreç Grupları ve Tabanlar",tags:["temel4"],intro:"Bir tatili düşün: karar verirsin (başlatma), rota ve bütçe çıkarırsın (planlama), yola çıkarsın (yürütme), yolda bütçeyi ve saati kontrol edersin (izleme ve kontrol), dönünce fotoğrafları düzenleyip ders çıkarırsın (kapanış).",points:[
+"Beş süreç grubu: Başlatma, Planlama, Yürütme, İzleme ve Kontrol, Kapanış. Bunlar proje fazları değildir, her fazda tekrar edebilirler.",
+"Başlatma: charter yazılır, paydaşlar belirlenir. Planlama: kapsam, takvim, maliyet, risk ve diğer planlar hazırlanır.",
+"Yürütme: iş yapılır, takım yönetilir. İzleme ve Kontrol: plan ile gerçekleşen karşılaştırılır, değişiklikler kontrol edilir. Kapanış: kabul alınır, dersler kaydedilir, kaynaklar serbest bırakılır.",
+"Taban (baseline): onaylanmış plan sürümüdür. Kapsam, takvim ve maliyet tabanları birlikte performans ölçüm tabanını (PMB) oluşturur. Taban sadece resmî değişiklikle değişir.",
+"Bilgi alanları: entegrasyon, kapsam, takvim, maliyet, kalite, kaynak, iletişim, risk, tedarik, paydaş. Yeni PMBOK bunları 12 ilke ve 8 performans alanıyla da anlatır."],
+tip:"'Taban' kelimesini gördüğünde 'onaylı plan, ancak değişiklik süreciyle değişir' diye düşün.",
+ex:{q:"Proje ortasında takvim tabanına göre 2 hafta geride olduğunuzu fark ettiniz. Bunu hangi süreç grubunda yaparsınız ve ne ile karşılaştırırsınız?",o:["Başlatma; iş vakası ile","Planlama; risk kaydı ile","İzleme ve Kontrol; takvim tabanı ile","Kapanış; öğrenilen dersler ile"],a:2,steps:[
+"Gerçek ilerlemeyi plana göre ölçmek İzleme ve Kontrol işidir.",
+"Karşılaştırma onaylı plana, yani takvim tabanına göre yapılır.",
+"Sapma bulunursa düzeltici aksiyon önerilir. Gerekirse değişiklik talebi açılır.",
+"Cevap C."]}},
+{d:"G",key:"temel5",title:"Temel Belgeler",tags:["temel5"],intro:"Belgeler projenin hafızasıdır. Hangi belgenin ne işe yaradığını bilmek, sınavda doğru şıkkı bulmanın yarısıdır.",points:[
+"Proje sözleşmesi (charter): projeyi resmen başlatır, PM'i atar, üst düzey hedefleri ve bütçeyi içerir.",
+"Proje yönetim planı: projenin nasıl yönetileceğini anlatır. Alt planları ve tabanları içerir.",
+"Paydaş kaydı: kimler var, ne istiyorlar, ne kadar etkililer. Risk kaydı: tanımlanan riskler ve yanıtları. Sorun günlüğü: gerçekleşmiş sorunlar ve sahipleri.",
+"WBS: işi teslimatlara ve iş paketlerine böler. RACI: kim Sorumlu, kim Hesap veren, kime Danışılır, kim Bilgilendirilir.",
+"Değişiklik günlüğü: değişiklik taleplerini ve sonuçlarını izler. Öğrenilen dersler kaydı: proje boyunca çıkarılan dersler.",
+"Çevik projelerde ürün backlog'u, sprint backlog'u ve bilgi radyatörleri (pano, burndown) öne çıkar."],
+tip:"Risk henüz olmadıysa risk kaydına, olduysa sorun günlüğüne yazılır.",
+ex:{q:"Test sunucusu bugün çöktü ve takım çalışamıyor. Bu bilgi öncelikle nereye kaydedilir?",o:["Risk kaydına","Sorun günlüğüne (issue log)","Paydaş kaydına","Proje sözleşmesine"],a:1,steps:[
+"Sunucu zaten çöktü. Bu bir belirsizlik değil, gerçekleşmiş bir durumdur.",
+"Gerçekleşmiş durumlar sorun günlüğünde takip edilir: sahibi, önceliği ve çözüm tarihi yazılır.",
+"Benzer bir olayın tekrar etme ihtimali varsa ayrıca risk kaydı da güncellenebilir.",
+"Cevap B."]}},
+{d:"G",key:"temel6",title:"PMP Sınavını Tanı",tags:["temel6"],intro:"Sınav, ezberden çok 'gerçek hayatta PMI'ın önerdiği proje yöneticisi ne yapardı?' sorusunu sorar. Önce oyunun kurallarını öğrenelim.",points:[
+"Sınav içerik çerçevesi (ECO) üç alandan oluşur: İnsanlar, Süreç, İş Ortamı. Güncel ağırlıklar yaklaşık %33, %41 ve %26'dır. Çevik ve hibrit konular bu üç alana yayılmıştır.",
+"Soruların çoğu senaryo sorusudur: 'Bu durumda PM ne yapmalı?' Birkaç şık doğru görünür. En iyi veya ilk yapılacak olanı seçersin.",
+"Soru sayısı, süre ve başvuru şartları değişebilir. Güncel bilgiyi PMI'ın resmî sitesinden kontrol et.",
+"PMI zihniyeti: proaktif ol, önce analiz et, takımla birlikte çöz, süreci izle, etik davran, gereksiz tırmandırma yapma.",
+"Çalışma stratejisi: önce temelleri öğren, sonra konu konu ilerle, en sonda süreli karışık sorularla pratik yap. Bu oyun da tam olarak bu sırayı izliyor."],
+tip:"'Önce ne yaparsın?' sorusunda bilgi toplama ve analiz şıkları genellikle doğrudur. 'Hemen tırmandır' ve 'hiçbir şey yapma' şıkları genellikle yanlıştır.",
+ex:{q:"Bir takım üyesi, müşterinin bir teslimattan memnun olmadığını duyduğunu söylüyor. PM önce ne yapmalı?",o:["Hemen sponsora bildirmek","Takımı suçlamak","Müşteriyle görüşüp memnuniyetsizliğin nedenini anlamak","Teslimatı baştan yapmak"],a:2,steps:[
+"Elimizde sadece duyum var. Henüz gerçek sorunu bilmiyoruz.",
+"Sponsora gitmek ve teslimatı baştan yapmak, analiz yapmadan atılan adımlardır.",
+"Doğru ilk adım bilgi toplamaktır: müşteriyle görüşüp sorunu anlamak.",
+"Cevap C."]}}
+];
+LESSONS.forEach(l=>l.key=l.tags[0]);
+const OLD_KEYS=LESSONS.map(l=>l.key);
+const CURR=["temel1","temel2","temel3","temel4","temel5","temel6","scrum","takim","paydas","iletisim","kalite","takvim","risk","degisiklik","evm","tedarik","catisma","liderlik","kanban","deger","yonetisim"];
+LESSONS.push(...BASICS);
+LESSONS.sort((a,b)=>CURR.indexOf(a.key)-CURR.indexOf(b.key));
+const LK=k=>LESSONS.find(l=>l.key===k)||LESSONS[0];
+const BASIC_KEYS=BASICS.map(l=>l.key);
+function tierCap(){
+  const done=S.lessonsDone, b=BASIC_KEYS.filter(k=>done.includes(k)).length, core=done.length-b;
+  if(b<BASIC_KEYS.length) return 1;
+  if(core<8) return 2;
+  return 3;
+}
+function tierInfo(){
+  const done=S.lessonsDone, b=BASIC_KEYS.filter(k=>done.includes(k)).length, core=done.length-b, cap=tierCap();
+  if(cap===1) return {cap,name:"Temel",next:`Orta kademe için ${BASIC_KEYS.length-b} temel ders daha`,pct:b/BASIC_KEYS.length};
+  if(cap===2) return {cap,name:"Orta",next:`Sınav kademesi için ${8-core} konu dersi daha`,pct:core/8};
+  return {cap,name:"Sınav",next:"Tüm sorular açık. Sınav seviyesindesin.",pct:1};
+}
+function pickPool(ids){
+  const cap=tierCap();
+  let p=ids.filter(id=>QB[id].t<=cap);
+  const top=p.filter(id=>QB[id].t===cap);
+  if(top.length>=3 && Math.random()<.6) p=top;
+  return p.length?p:ids;
+}
+const GLOSS=[
+["Proje","Benzersiz bir sonuç üretmek için yapılan geçici çaba."],["Operasyon","Sürekli tekrar eden, devam eden iş."],["Program","İlişkili projelerin birlikte yönetimi."],["Portföy","Stratejiye göre seçilen proje ve programların bütünü."],
+["Sponsor","Projeyi başlatan, finanse eden ve destekleyen kişi."],["Paydaş","Projeyi etkileyen veya projeden etkilenen herkes."],["Charter","Projeyi resmen başlatan ve PM'i yetkilendiren belge."],["İş vakası","Projenin neden yapıldığını gerekçelendiren belge."],
+["Kapsam","Projede yapılacak işlerin ve teslimatların toplamı."],["WBS","İşi teslimatlara ve iş paketlerine bölen hiyerarşi."],["İş paketi","WBS'nin en alt seviyesi."],["Taban (baseline)","Onaylı plan sürümü. Sadece değişiklik süreciyle değişir."],
+["Kritik yol","Proje süresini belirleyen en uzun faaliyet zinciri."],["Bolluk (float)","Bir faaliyetin projeyi geciktirmeden kayabileceği süre."],["Kilometre taşı","Süresi sıfır olan önemli olay veya nokta."],["Risk","Gerçekleşirse projeyi etkileyecek belirsiz olay."],
+["Sorun (issue)","Gerçekleşmiş ve çözülmesi gereken durum."],["Varsayım","Kanıtlanmadan doğru kabul edilen bilgi."],["Kısıt","Projeyi sınırlayan faktör (bütçe, tarih, yasa)."],["CCB","Değişiklik Kontrol Kurulu. Değişiklikleri onaylar veya reddeder."],
+["EV / PV / AC","Kazanılan değer, planlanan değer, gerçek maliyet."],["CPI / SPI","Maliyet ve takvim performans endeksleri. 1'in altı kötüdür."],["RACI","Sorumlu, Hesap veren, Danışılan, Bilgilendirilen tablosu."],["OPA","Kurumun şablon, politika ve tarihsel bilgileri."],
+["EEF","Projeyi etkileyen iç ve dış koşullar (kültür, pazar, yasa)."],["PMO","Kurumdaki projelere standart ve destek sağlayan birim."],["Sprint","Çevik takımların sabit süreli çalışma döngüsü (en fazla 1 ay)."],["Product Owner","Backlog'u sıralayan ve değerden sorumlu rol."],
+["Scrum Master","Takıma hizmet eden lider ve süreç koçu."],["Backlog","Yapılacak işlerin öncelik sıralı listesi."],["Hız (velocity)","Takımın bir sprintte tamamladığı ortalama iş miktarı."],["MVP","Öğrenmek için yapılan en küçük çalışan ürün."],
+["WIP limiti","Bir aşamada aynı anda olabilecek en fazla iş sayısı."],["Hibrit","Öngörücü ve çevik yaklaşımların birlikte kullanılması."],["Gold plating","İstenmeyen ekstra özellik eklemek."],["Scope creep","Kapsamın kontrolsüz şekilde büyümesi."]
+];
+
+const CARDS=[
+["P","Tuckman Sırası","Forming → Storming → Norming → Performing → Adjourning. Yeni bir üye takımı önceki aşamalara geri götürebilir."],
+["P","Çatışmada Altın Kural","Önce taraflar kendi aralarında, sonra PM ile, en son tırmandırma. Kişisel konular birebir ve özel konuşulur."],
+["P","Hizmetkâr Lider","Engelleri kaldırır, takımı korur, koçluk yapar. Emir vermez, kolaylaştırır."],
+["P","Herzberg","Maaş ve koşullar hijyen faktörüdür. Takdir, gelişim ve sorumluluk gerçek motivasyon kaynağıdır."],
+["P","Güç/İlgi Tablosu","İkisi de yüksekse yakından yönet. Yalnız güç yüksekse memnun tut. Yalnız ilgi yüksekse bilgilendir. İkisi de düşükse izle."],
+["P","Duygusal Zekâ","Öz farkındalık, öz düzenleme, motivasyon, empati, sosyal beceri. PMP liderliğinin temelidir."],
+["P","Takım Sözleşmesi","Takımın değerleri, kuralları, karar alma ve çatışma yöntemleri. Takımla birlikte yazılır."],
+["S","EV Önce Gelir","CV = EV − AC, SV = EV − PV, CPI = EV/AC, SPI = EV/PV. Negatif veya 1'in altı kötüdür."],
+["S","EAC Kısayolu","Sapma devam edecekse EAC = BAC / CPI. Sapma tek seferlikse EAC = AC + (BAC − EV)."],
+["S","Kanal Formülü","n(n−1)/2. 10 kişi = 45 kanal. PM'i saymayı unutma."],
+["S","PERT","Beklenen süre (O + 4M + P) / 6. Standart sapma (P − O) / 6."],
+["S","Crash mi, Fast Track mi?","Crash para ekler. Fast track paralel yürütür ve risk ekler. İkisi de yalnızca kritik yolda işe yarar."],
+["S","Risk mi, Sorun mu?","Risk henüz gerçekleşmemiştir ve risk kaydında durur. Sorun gerçekleşmiştir ve sorun günlüğünde durur."],
+["S","Fırsat Stratejileri","Sömür (garanti et), paylaş (ortakla), geliştir (olasılığı artır), kabul et, tırmandır."],
+["S","Rezervler","Contingency bilinen riskler içindir ve PM kullanır. Yönetim rezervi bilinmeyenler içindir ve yönetim onayı gerekir."],
+["S","Doğrula mı, Kontrol mü?","Kaliteyi Kontrol Et: doğru mu? (içeride). Kapsamı Doğrula: kabul ediliyor mu? (müşteriyle)."],
+["S","Yedili Kural","Kontrol çizelgesinde 7 ardışık nokta ortalamanın aynı tarafındaysa süreç incelenmelidir."],
+["S","Sözleşme Riski","Sabit fiyatta risk satıcıda, maliyet artıda alıcıda, zaman ve malzemede ikisinin arasındadır."],
+["S","Kapsam Tabanı","Kapsam beyanı + WBS + WBS sözlüğü. İş paketi en alt seviyedir."],
+["S","Değişiklik Akışı","Etki analizi → değişiklik talebi → CCB kararı → planları güncelle → bildir → uygula."],
+["B","OPA mı, EEF mi?","OPA kurumun kendi varlıklarıdır (şablon, ders, prosedür). EEF ise koşullardır (kültür, pazar, yasa)."],
+["B","Charter","Sponsor yayımlar. Projeyi yetkilendirir ve PM'e kaynak kullanma yetkisi verir."],
+["B","Finansal Seçim","Yüksek NPV, yüksek IRR, kısa geri ödeme süresi tercih edilir. Batık maliyet yok sayılır."],
+["B","Etik","Sorumluluk, saygı, adalet, dürüstlük. Çıkar çatışmasını açıkla, hediye politikasına uy."],
+["B","PMO Türleri","Kontrol seviyesine göre: destekleyici < kontrol edici < yönlendirici."],
+["A","Review mı, Retro mu?","Review ürünü ve paydaş geri bildirimini konuşur. Retrospektif takımın sürecini ve iyileştirmeyi konuşur."],
+["A","Hız (Velocity)","Takıma özeldir ve tahmin için kullanılır. Takımlar arasında karşılaştırılmaz."],
+["A","WIP Limiti","Başlamayı bırak, bitirmeye başla. WIP limiti darboğazı görünür kılar."],
+["A","INVEST","Independent, Negotiable, Valuable, Estimable, Small, Testable."],
+["A","MoSCoW","Must, Should, Could, Won't (bu sefer değil)."],
+["A","Done Tanımı","Tüm işler için ortak kalite standardıdır. Kabul kriterleri ise hikâyeye özeldir."],
+["A","Spike","Belirsizliği azaltmak için yapılan zaman kutulu araştırma."],
+["G","PMI Zihniyeti","Önce analiz et, sonra harekete geç. Proaktif ol, takımla birlikte çöz, gereksiz tırmandırma yapma."],
+["G","Sınav Ağırlıkları","2026 sınav içerik çerçevesi: İnsanlar yaklaşık %33, Süreç %41, İş Ortamı %26. Çevik ve hibrit konular tüm alanlara yayılır."],
+["G","Situasyonel Sorular","'İlk olarak ne yaparsın?' sorusunda önce bilgi topla ve değerlendir. 'En iyi' sorusunda en kapsamlı ve kalıcı çözümü seç."]
+].map((c,i)=>({id:i,d:c[0],t:c[1],b:c[2]}));
+
+const REG={
+P:{n:"İnsanlar Diyarı",desc:"Sessiz paydaşlar ve çatışma goblinleri köyleri sarmış. Liderliğinle onları yatıştır.",mons:[["Sessiz Paydaş Hayaleti","👻"],["Çatışma Goblini","👺"],["Motivasyon Emici","🦇"],["Mikro Yönetim Trolü","🧌"]],boss:["Storming Ejderhası","🐉"]},
+S:{n:"Süreç Kalesi",desc:"Kalenin koridorlarında kapsam sürünür, bütçe kan kaybeder. Planınla düzeni geri getir.",mons:[["Kapsam Sürüngeni","🦎"],["Altın Kaplama Golemi","🗿"],["Kritik Yol Örümceği","🕷️"],["Bütçe Vampiri","🧛"]],boss:["Değişiklik Kaosu Hidrası","🐍"]},
+B:{n:"İş Ortamı Limanı",desc:"Limana yasa fırtınaları ve pazar dalgaları vuruyor. İş değerini koru.",mons:[["Uyum Krakeni","🦑"],["Batık Maliyet Sireni","🧜"],["Bürokrasi Çarkı","⚙️"],["Direnç Yengeci","🦀"]],boss:["Pazar Fırtınası Leviathanı","🐋"]},
+A:{n:"Çevik Orman",desc:"Ormanda backlog sarmaşıkları büyüyor, burndown yılanları süzülüyor. Akışı yeniden başlat.",mons:[["WIP Taşkını","🌊"],["Düz Burndown Yılanı","🐍"],["Sonsuz Toplantı Baykuşu","🦉"],["Backlog Sarmaşığı","🌿"]],boss:["Şelale Titanı","🗻"]}
+};
+const CLASSES={
+war:{n:"Savaşçı Lider",d:"+20 maksimum can. Zindanda daha uzun dayanırsın."},
+sage:{n:"Bilge Planlamacı",d:"Tüm XP kazançlarına +%15. Daha hızlı seviye atlarsın."},
+bard:{n:"Çevik Ozan",d:"Tüm altın kazançlarına +%30. Dükkânda daha çok iksir alırsın."}
+};
+const TITLES=[[1,"Çırak Planlamacı"],[3,"Görev Takipçisi"],[5,"Risk Avcısı"],[8,"Paydaş Diplomatı"],[11,"Çevik Şövalye"],[15,"Portföy Bilgesi"],[20,"PMP Efsanesi"]];
+const TASKS=[
+{k:"quest",t:"Günün görevini tamamla",need:1,xp:0,g:0,note:"ders ödülü"},
+{k:"kill",t:"Zindanda 2 canavar yen",need:2,xp:25,g:15},
+{k:"duel",t:"Bir şimşek düellosu bitir",need:1,xp:20,g:10},
+{k:"cards",t:"3 bilgi parşömeni oku",need:3,xp:15,g:10}
+];
+
+/* ============ DURUM ============ */
+const KEY="pmp-diyari-v1";
+const fmt=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const today=()=>fmt(new Date());
+const yesterday=()=>{const d=new Date();d.setDate(d.getDate()-1);return fmt(d)};
+const dayIdx=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const need=l=>60+l*40;
+const maxHp=()=>100+(S.lvl-1)*10+(S.cls==="war"?20:0);
+const titleOf=l=>TITLES.filter(t=>l>=t[0]).pop()[1];
+
+function load(){try{const r=localStorage.getItem(KEY);return r?JSON.parse(r):null}catch(e){return null}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+let S=load();
+const ui={view:"kamp",battle:null,duel:null,ls:null,lib:{tab:"cards",f:"all",open:null},cls:"sage",confirmReset:false,camp:null};
+
+function newDaily(){
+  const nx=LESSONS.find(l=>!S.lessonsDone.includes(l.key));
+  const lid=nx?nx.key:LESSONS[dayIdx()%LESSONS.length].key;
+  return {day:today(),lesson:lid,prog:{quest:0,kill:0,duel:0,cards:0},paid:{}};
+}
+function dayCheck(){
+  if(!S) return;
+  if(S.daily.day!==today()){
+    S.hp=maxHp();
+    S.daily=newDaily();
+    if(S.lastQuest!==yesterday() && S.lastQuest!==today()) S.streak=0;
+    ui.camp="Yeni bir gün doğdu. Kampta dinlendin ve canın tamamen doldu.";
+    save();
+  }
+}
+function createChar(name,cls){
+  S={ver:2,name,cls,lvl:1,xp:0,gold:40,hp:0,potions:2,hints:2,streak:0,lastQuest:null,lessonsDone:[],cardsSeen:[],
+     stats:{P:[0,0],S:[0,0],B:[0,0],A:[0,0]},kills:{P:0,S:0,B:0,A:0},bosses:{},wrong:[],bestDuel:0,daily:null};
+  S.hp=maxHp(); S.daily=newDaily(); save();
+}
+function gainXP(n){
+  n=Math.round(n*(S.cls==="sage"?1.15:1)); S.xp+=n;
+  while(S.xp>=need(S.lvl)){S.xp-=need(S.lvl);S.lvl++;S.hp=maxHp();addGold(20,true);toast("Seviye atladın! Seviye "+S.lvl+" · "+titleOf(S.lvl))}
+  return n;
+}
+function addGold(n,silent){n=Math.round(n*(S.cls==="bard"?1.3:1));S.gold+=n;return n}
+function rec(q,ok){
+  const d=q.d==="G"?"S":q.d; S.stats[d][1]++; if(ok) S.stats[d][0]++;
+  const w=S.wrong.indexOf(q.id);
+  if(!ok && w<0) S.wrong.push(q.id);
+}
+function prog(k,n){
+  const t=TASKS.find(x=>x.k===k); const p=S.daily.prog;
+  const before=p[k]; p[k]=Math.min(t.need,p[k]+(n||1));
+  if(before<t.need && p[k]>=t.need && !S.daily.paid[k]){
+    S.daily.paid[k]=1;
+    if(t.xp){const x=gainXP(t.xp),g=addGold(t.g);toast("Günlük görev tamam: "+t.t+" (+"+x+" XP, +"+g+" altın)")}
+  }
+}
+
+/* ============ ARAYÜZ ============ */
+const app=document.getElementById("app"),hdr=document.getElementById("hdr"),nav=document.getElementById("nav");
+function toast(m){const t=document.createElement("div");t.className="toast";t.textContent=m;document.getElementById("toasts").appendChild(t);setTimeout(()=>t.remove(),2800)}
+
+function headerHTML(){
+  const mh=maxHp();
+  return `<div class="hrow">
+    <div class="lvl" title="Seviye">${S.lvl}</div>
+    <div class="bars">
+      <div class="bar hp"><i style="width:${Math.max(0,S.hp)/mh*100}%"></i><span>CAN ${Math.max(0,S.hp)}/${mh}</span></div>
+      <div class="bar xp"><i style="width:${S.xp/need(S.lvl)*100}%"></i><span>XP ${S.xp}/${need(S.lvl)}</span></div>
+    </div>
+    <div class="purse"><div>${S.gold} altın</div><div>🧪${S.potions} 📜${S.hints}</div></div>
+  </div>`;
+}
+
+function qHTML(q,st){
+  let h=`<div class="row"><span class="dom dom-${q.d}">${DOM[q.d].n}</span>${q.t?`<span class="muted" style="font-size:12.5px;letter-spacing:.06em;text-transform:uppercase">${TIERN[q.t]} soru</span>`:""}</div><p class="qtext">${q.q}</p><div class="opts">`;
+  st.order.forEach((oi,k)=>{
+    let c="opt"; const gone=st.hidden&&st.hidden.includes(oi);
+    if(st.picked!=null){ if(oi===q.a)c+=" right"; else if(oi===st.picked)c+=" wrong"; else c+=" dim"; }
+    else if(gone) c+=" gone";
+    h+=`<button class="${c}" data-act="ans" data-i="${oi}" ${st.picked!=null||gone?"disabled":""}><span class="key">${"ABCD"[k]}</span><span>${q.o[oi]}</span></button>`;
+  });
+  h+="</div>";
+  if(st.picked!=null){
+    const ok=st.picked===q.a;
+    h+=`<div class="explain ${ok?"ok":"no"}"><b>${ok?"Doğru!":st.picked===-1?"Süre doldu.":"Yanlış."}</b>${ok?"":"Doğru cevap: <em>"+q.o[q.a]+"</em>. "}${q.e}</div>`;
+  }
+  return h;
+}
+
+/* ----- Karakter oluşturma ----- */
+function createHTML(){
+  return `<section class="sec" style="padding-top:12px">
+    <p class="eyebrow">Proje Krallığı · Sefer başlıyor</p>
+    <h1 class="title-xl">PMP Diyarı</h1>
+    <p class="scene">Krallıkta projeler kaosa sürükleniyor. Kapsam sürüngenleri bütçeleri kemiriyor, paydaş hayaletleri toplantılara gelmiyor. Krallık, sertifikalı bir Proje Yöneticisi olacak bir kahraman arıyor.</p>
+  </section>
+  <section class="sec">
+    <label class="eyebrow" for="nm">Kahramanının adı</label>
+    <input type="text" id="nm" maxlength="20" placeholder="Örneğin: Cal" autocomplete="off">
+  </section>
+  <section class="sec">
+    <p class="eyebrow">Sınıfını seç</p>
+    <div class="classes">${Object.entries(CLASSES).map(([k,c])=>`<button class="cls ${ui.cls===k?"on":""}" data-act="cls" data-k="${k}"><b>${c.n}</b><span class="muted">${c.d}</span></button>`).join("")}</div>
+  </section>
+  <section class="sec">
+    <p class="muted" style="font-size:14.5px">Her gün bir ders görevi alırsın: konu anlatımı, usta çözümü ve kısa sınav. Zindanda soru çözerek canavarlarla savaşır, Düello'da süreye karşı yarışır, Kütüphane'de bilgi parşömenleri toplarsın.</p>
+    <button class="btn wide" data-act="create">Maceraya başla</button>
+  </section>`;
+}
+
+/* ----- Kamp ----- */
+function campHTML(){
+  const L=LK(S.daily.lesson); const card=CARDS[dayIdx()%CARDS.length]; const ti=tierInfo();
+  const seen=S.cardsSeen.includes(card.id);
+  const tasks=TASKS.map(t=>{const p=S.daily.prog[t.k],done=p>=t.need;return `<div class="task ${done?"done":""}"><span class="box">${done?"✓":""}</span><span class="t">${t.t} <span class="muted num">${p}/${t.need}</span></span><span class="r">${t.xp?"+"+t.xp+" XP":"+60 XP"}</span></div>`}).join("");
+  const mast=["P","S","B","A"].map(d=>{const [c,n]=S.stats[d];const pct=n?Math.round(c/n*100):0;return `<div class="mrow"><span style="color:${DOM[d].c}">${DOM[d].n}</span><span class="track"><i style="width:${pct}%;background:${DOM[d].c}"></i></span><span class="num muted" style="text-align:right">${n?pct+"%":"—"}</span></div>`}).join("");
+  const done=S.daily.prog.quest>=1;
+  return `
+  ${ui.camp?`<p class="scene">${ui.camp}</p>`:""}
+  <section class="sec">
+    <p class="eyebrow">${CLASSES[S.cls].n} · ${titleOf(S.lvl)}</p>
+    <div class="spread"><h1 style="font-size:30px">${esc(S.name)}</h1><span class="num" style="color:var(--gold)">🔥 ${S.streak} gün seri</span></div>
+  </section>
+  <section class="panel">
+    <div class="spread"><h2 style="font-size:20px">Günlük görev panosu</h2><span class="muted num" style="font-size:13px">${today()}</span></div>
+    <div class="tasks">${tasks}</div>
+    ${done?`<p class="muted" style="font-size:14.5px">Günün dersi tamam. Yarın yeni bir ders seni bekliyor.</p>`:`<button class="btn wide" data-act="nav" data-v="gorev">Bugünün görevi: ${L.title}</button>`}
+  </section>
+  <section class="panel">
+    <div class="spread"><h2 style="font-size:20px">Öğrenme yolu</h2><span class="dom dom-G">Kademe: ${ti.name}</span></div>
+    <div class="stepper">${[1,2,3].map(i=>`<i class="${i<=ti.cap?"on":""}"></i>`).join("")}</div>
+    <div class="mrow" style="grid-template-columns:1fr 44px"><span class="track"><i style="width:${Math.round(ti.pct*100)}%;background:var(--gold)"></i></span><span class="num muted" style="text-align:right">${Math.round(ti.pct*100)}%</span></div>
+    <p class="muted" style="font-size:14px">${ti.next}. Zindan ve Düello soruları kademene göre gelir: önce temel, sonra orta, en son sınav seviyesi.</p>
+  </section>
+  <section class="sec">
+    <p class="eyebrow">Günün parşömeni</p>
+    <button class="card ${seen||ui.lib.open===("c"+card.id)?"":"closed"}" data-act="card" data-id="${card.id}">
+      <div class="spread"><span class="dom dom-${card.d}">${DOM[card.d].n}</span><span class="seen">${seen?"okundu":"açmak için dokun · +3 XP"}</span></div>
+      <h3>${card.t}</h3><p class="b">${card.b}</p>
+    </button>
+  </section>
+  <section class="panel">
+    <h2 style="font-size:20px">Ustalık</h2>
+    <div class="mast">${mast}</div>
+    <p class="muted" style="font-size:13.5px">Doğru cevap oranı. Hata Mezarlığı'nda ${S.wrong.length} hayalet seni bekliyor.</p>
+  </section>
+  <section class="panel">
+    <h2 style="font-size:20px">Gezgin tüccar</h2>
+    <div class="spread"><span>🧪 Can iksiri <span class="muted">(+40 can)</span></span><span class="row"><button class="btn small ghost" data-act="drink" ${S.potions<1||S.hp>=maxHp()?"disabled":""}>İç</button><button class="btn small" data-act="buy" data-k="potion" ${S.gold<25?"disabled":""}>25 altın</button></span></div>
+    <div class="spread"><span>📜 Yarı yarıya parşömeni <span class="muted">(2 yanlış şıkkı siler)</span></span><button class="btn small" data-act="buy" data-k="hint" ${S.gold<15?"disabled":""}>15 altın</button></div>
+  </section>
+  <section class="sec">
+    <p class="muted" style="font-size:13.5px">İlerlemen bu telefonda, uygulamanın içinde saklanır. Uygulamayı kaldırırsan ilerleme de silinir.</p>
+    ${ui.confirmReset?`<div class="row"><span>Tüm ilerleme silinsin mi?</span><button class="btn small" style="background:var(--hp)" data-act="reset2">Evet, sil</button><button class="btn small ghost" data-act="reset0">Vazgeç</button></div>`:`<button class="btn small ghost" data-act="reset1" style="justify-self:start">İlerlemeyi sıfırla</button>`}
+  </section>`;
+}
+
+/* ----- Ders oturumu (görev ve kütüphane) ----- */
+function startLesson(lid,mode){
+  const L=LK(lid);
+  let pool=shuffle(QB.filter(q=>L.tags.includes(q.tag)));
+  if(pool.length<3) pool=pool.concat(shuffle(QB.filter(q=>q.d===L.d&&!pool.includes(q))));
+  const qs=pool.slice(0,3).map(q=>q.id);
+  ui.ls={lid,mode,step:0,exPick:null,qs,qi:0,st:null,correct:0,reward:null};
+  newLsQ();
+}
+function newLsQ(){const q=QB[ui.ls.qs[ui.ls.qi]];ui.ls.st={order:shuffle([0,1,2,3]),picked:null}}
+function lessonHTML(){
+  const s=ui.ls,L=LK(s.lid);
+  const stepper=`<div class="stepper">${[0,1,2,3].map(i=>`<i class="${i<=s.step?"on":""}"></i>`).join("")}</div>`;
+  const head=`<section class="sec">${stepper}<p class="eyebrow">${s.mode==="quest"?"Günlük görev":"Kütüphane çalışması"} · <span style="color:${DOM[L.d].c}">${DOM[L.d].n}</span></p><h1 style="font-size:28px">${L.title}</h1></section>`;
+  if(s.step===0) return head+`
+    <p class="scene">Bilge Arşivci tozlu bir parşömeni açıyor: "Bunu bilmeden ${L.d==="A"?"ormana":"yola"} çıkma."</p>
+    ${L.intro?`<section class="panel"><p class="eyebrow">Önce basit bir örnek</p><p>${L.intro}</p></section>`:""}
+    <section class="panel"><p class="eyebrow">1 · Konu anlatımı</p><ul class="points">${L.points.map(p=>`<li>${p}</li>`).join("")}</ul>
+    <div class="tip"><b>Sınav ipucu:</b> ${L.tip}</div></section>
+    <button class="btn wide" data-act="ls-next">Ustanın sorusuna geç</button>`;
+  if(s.step===1){
+    const ex=L.ex, st={order:[0,1,2,3],picked:s.exPick};
+    let h=head+`<section class="panel"><p class="eyebrow">2 · Usta çözümü</p><p class="muted" style="font-size:14.5px">Önce sen dene, sonra usta adım adım çözsün.</p>`;
+    h+=qHTML({d:L.d,q:ex.q,o:ex.o,a:ex.a,e:""},st).replace(/<div class="explain[\s\S]*$/,"");
+    if(s.exPick!=null) h+=`<div class="steps"><p class="eyebrow" style="border:0;padding:0">Ustanın çözümü</p>${ex.steps.map((x,i)=>`<p><b class="num">${i+1}.</b> ${x}</p>`).join("")}</div>`;
+    h+=`</section>`;
+    if(s.exPick!=null) h+=`<button class="btn wide" data-act="ls-next">Sınava geç (3 soru)</button>`;
+    return h;
+  }
+  if(s.step===2){
+    const q=QB[s.qs[s.qi]];
+    let h=head+`<section class="panel"><div class="spread"><p class="eyebrow">3 · Sınav</p><span class="num muted">${s.qi+1}/${s.qs.length}</span></div>${qHTML(q,s.st)}</section>`;
+    if(s.st.picked!=null) h+=`<button class="btn wide" data-act="ls-q">${s.qi<s.qs.length-1?"Sonraki soru":"Görevi bitir"}</button>`;
+    return h;
+  }
+  const r=s.reward;
+  return head+`<section class="panel">
+    <p class="eyebrow">Görev tamamlandı</p>
+    <h2 style="font-size:24px;color:var(--gold)">${s.correct===3?"Kusursuz!":s.correct===2?"Güzel iş!":"Görev bitti, tekrar etmeye değer."}</h2>
+    <p>Sınavda <b class="num">${s.correct}/3</b> doğru yaptın.</p>
+    <div class="reward"><div><span>+${r.xp}</span> XP</div><div><span>+${r.g}</span> altın</div>${s.mode==="quest"?`<div>🔥 <span>${S.streak}</span> gün seri</div>`:""}</div>
+    ${s.correct<3?`<p class="muted" style="font-size:14.5px">Yanlış yaptığın sorular Hata Mezarlığı'na gitti. Zindanda onları tekrar yenebilirsin.</p>`:""}
+  </section>
+  <button class="btn wide" data-act="ls-close">${s.mode==="quest"?"Kampa dön":s.here?"Göreve dön":"Kütüphaneye dön"}</button>`;
+}
+function finishLesson(){
+  const s=ui.ls;
+  if(s.mode==="quest"){
+    const x=gainXP(60+s.correct*10),g=addGold(30);
+    if(!S.lessonsDone.includes(s.lid)) S.lessonsDone.push(s.lid);
+    if(S.lastQuest!==today()){S.streak=(S.lastQuest===yesterday()?S.streak:0)+1;S.lastQuest=today()}
+    prog("quest");
+    s.reward={xp:x,g};
+  } else {
+    const first=!S.lessonsDone.includes(s.lid);
+    if(first) S.lessonsDone.push(s.lid);
+    const x=gainXP(s.correct*5+(first?30:0)),g=first?addGold(10):0; s.reward={xp:x,g,first};
+  }
+  s.step=3;
+}
+
+function questHTML(){
+  if(ui.ls&&(ui.ls.mode==="quest"||ui.ls.here)) return lessonHTML();
+  const L=LK(S.daily.lesson);
+  if(S.daily.prog.quest>=1){ const nx=LESSONS.find(l=>!S.lessonsDone.includes(l.key)); return `<section class="sec"><p class="eyebrow">Günlük görev</p><h1 style="font-size:28px">Bugünün görevi tamamlandı</h1></section>
+    <p class="scene">Arşivci başını sallıyor: "Yarın yeni bir parşömenle gel. Seri bozulmasın."</p>
+    <section class="panel"><div class="reward"><div>🔥 <span>${S.streak}</span> gün seri</div><div><span>${S.lessonsDone.length}</span>/${LESSONS.length} ders</div></div>
+    <p class="muted" style="font-size:14.5px">Eski dersleri tekrar etmek için Kütüphane'deki Dersler bölümünü kullanabilirsin. Günün diğer görevleri için Zindan ve Düello açık.</p></section>
+    ${nx?`<section class="panel"><p class="eyebrow">Hızlı ilerlemek ister misin?</p><h3 style="font-size:19px">Sıradaki ders: ${nx.title}</h3><p class="muted" style="font-size:14.5px">Bugün bir ders daha çalışabilirsin. İlk kez tamamladığın derslerde +30 XP ve +10 altın kazanırsın. Seri sadece günlük görevle artar.</p><button class="btn small" data-act="study-here" data-id="${nx.key}" style="justify-self:start">Sıradaki dersi çalış</button></section>`:""}
+    <button class="btn wide" data-act="nav" data-v="zindan">Zindana in</button>`;}
+  return `<section class="sec"><p class="eyebrow">Günlük görev · ${today()}</p><h1 style="font-size:28px">${L.title}</h1><span class="dom dom-${L.d}" style="justify-self:start">${DOM[L.d].n}</span></section>
+    <p class="scene">Kampın önüne bir haberci geliyor. Elinde mühürlü bir mektup var: "Arşivci seni bekliyor. Bugünün dersi: ${L.title}."</p>
+    <section class="panel"><p class="eyebrow">Görev adımları</p>
+      <div class="tasks">
+        <div class="task"><span class="box">1</span><span>Konu anlatımını oku</span><span></span></div>
+        <div class="task"><span class="box">2</span><span>Usta çözümünü incele</span><span></span></div>
+        <div class="task"><span class="box">3</span><span>3 soruluk sınavı geç</span><span></span></div>
+      </div>
+      <div class="reward"><div><span>+60</span> XP</div><div><span>+10</span> XP her doğru</div><div><span>+30</span> altın</div></div>
+    </section>
+    <button class="btn wide" data-act="quest-start">Göreve başla</button>`;
+}
+
+/* ----- Zindan ----- */
+function dungeonHTML(){
+  const b=ui.battle;
+  if(!b){
+    const regs=Object.entries(REG).map(([k,r])=>{
+      const bossOpen=S.kills[k]>=4;
+      return `<div class="region"><div class="spread"><h3 style="color:${DOM[k].c}">${r.n}</h3><span class="num muted" style="font-size:13px">${S.kills[k]} zafer${S.bosses[k]?" · boss ✓":""}</span></div>
+      <p class="desc">${r.desc}</p>
+      <div class="row"><button class="btn small" data-act="fight" data-r="${k}">Canavarla savaş</button>
+      <button class="btn small ghost" data-act="fight" data-r="${k}" data-boss="1" ${bossOpen?"":"disabled"}>${r.boss[1]} ${bossOpen?r.boss[0]:"Boss · "+(4-S.kills[k])+" zafer daha"}</button></div></div>`}).join("");
+    const g=S.wrong.length;
+    return `<section class="sec"><p class="eyebrow">Zindan</p><h1 style="font-size:28px">Bir bölge seç</h1></section>
+      <p class="scene">Her doğru cevap bir kılıç darbesidir. Her yanlış cevapta canavar sana saldırır.</p>
+      ${S.hp<=0?`<p class="tip">Canın tükenmiş. Kamptan iksir içebilir veya yarını bekleyebilirsin.</p>`:""}
+      ${regs}
+      <div class="region"><div class="spread"><h3>Hata Mezarlığı</h3><span class="num muted" style="font-size:13px">${g} hayalet</span></div>
+      <p class="desc">Yanlış cevapladığın sorular burada hayalete dönüşür. Doğru cevaplarsan huzura kavuşur ve listeden silinir.</p>
+      <div class="row"><button class="btn small" data-act="fight" data-r="G" ${g?"":"disabled"}>Hayaletlerle yüzleş</button></div></div>`;
+  }
+  const m=b.mon, q=QB[b.q];
+  let h=`<section class="panel">
+    <div class="mon ${b.hit?"hit":""}"><div class="face" aria-hidden="true">${m.e}</div>
+    <div><p class="eyebrow">${b.r==="G"?"Hata Mezarlığı":REG[b.r].n}${m.boss?" · BOSS":""}</p><h2 style="font-size:21px">${m.n}</h2>
+    <div class="pips">${Array.from({length:m.max},(_,i)=>`<i class="${i<m.hp?"":"off"}"></i>`).join("")}</div></div></div>
+    <div class="log">${b.log.slice(-3).map(l=>`<div>› ${l}</div>`).join("")}</div>
+  </section>`;
+  if(b.over){
+    h+= b.over==="win"
+      ? `<section class="panel"><h2 style="font-size:24px;color:var(--gold)">Zafer!</h2><p>${m.n} yenildi.</p><div class="reward"><div><span>+${b.rw.xp}</span> XP</div><div><span>+${b.rw.g}</span> altın</div>${b.rw.p?`<div>🧪 <span>+1</span> iksir</div>`:""}</div></section>`
+      : `<section class="panel"><h2 style="font-size:24px;color:var(--hp)">Yenildin…</h2><p>Kampa taşındın. ${b.rw.g} altın düşürdün ama canının bir kısmı geri geldi. Açıklamaları oku, tekrar dene.</p></section>`;
+    h+=`<div class="row" style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><button class="btn ghost" data-act="leave">Bölgelere dön</button><button class="btn" data-act="fight" data-r="${b.r}" ${b.r==="G"&&!S.wrong.length?"disabled":""}>Yeni savaş</button></div>`;
+    return h;
+  }
+  h+=`<section class="panel">${qHTML(q,b.st)}</section>`;
+  if(b.st.picked==null){
+    h+=`<div class="row"><button class="btn small ghost" data-act="hint" ${S.hints<1||b.st.hidden?"disabled":""}>📜 Yarı yarıya (${S.hints})</button>
+    <button class="btn small ghost" data-act="drink" ${S.potions<1||S.hp>=maxHp()?"disabled":""}>🧪 İksir iç (${S.potions})</button>
+    <button class="btn small ghost" data-act="leave" style="margin-left:auto">Kaç</button></div>`;
+  } else h+=`<button class="btn wide" data-act="turn">Saldırıya devam</button>`;
+  return h;
+}
+function startBattle(r,boss){
+  if(S.hp<=0){toast("Canın yok. Önce iksir iç.");return}
+  let mon;
+  if(r==="G"){mon={n:"Geçmiş Hatalar Ruhu",e:"👻",max:Math.min(3,S.wrong.length),boss:false}}
+  else if(boss){const x=REG[r].boss;mon={n:x[0],e:x[1],max:5,boss:true}}
+  else{const x=REG[r].mons[Math.floor(Math.random()*4)];mon={n:x[0],e:x[1],max:3,boss:false}}
+  mon.hp=mon.max;
+  ui.battle={r,mon,used:[],log:[`${mon.n} yolunu kesti!`],over:null,hit:false};
+  nextBattleQ();
+}
+function nextBattleQ(){
+  const b=ui.battle;
+  let pool=b.r==="G"?S.wrong.slice():pickPool(QB.filter(q=>q.d===b.r).map(q=>q.id));
+  let fresh=pool.filter(id=>!b.used.includes(id)&&!(ui.recent||[]).includes(id));
+  if(!fresh.length) fresh=pool.filter(id=>!b.used.includes(id));
+  if(!fresh.length) fresh=pool;
+  const id=fresh[Math.floor(Math.random()*fresh.length)];
+  b.used.push(id); ui.recent=(ui.recent||[]).concat(id).slice(-20);
+  b.q=id; b.st={order:shuffle([0,1,2,3]),picked:null,hidden:null}; b.hit=false;
+}
+function battleAnswer(i){
+  const b=ui.battle,q=QB[b.q],ok=i===q.a; b.st.picked=i;
+  rec(q,ok);
+  if(ok){
+    b.mon.hp--; b.hit=true; const x=gainXP(5);
+    if(b.r==="G"){S.wrong=S.wrong.filter(id=>id!==q.id)}
+    b.log.push(`Doğru! ${b.mon.n} darbeyi yedi. (+${x} XP)`);
+    if(b.mon.hp<=0) winBattle();
+  } else {
+    const dmg=b.mon.boss?25:15; S.hp=Math.max(0,S.hp-dmg);
+    b.log.push(`Yanlış! ${b.mon.n} saldırdı: −${dmg} can.`);
+    if(S.hp<=0) loseBattle();
+  }
+  save();
+}
+function winBattle(){
+  const b=ui.battle,m=b.mon;
+  const xp=gainXP(m.boss?100:b.r==="G"?20:30), g=addGold(m.boss?60:12);
+  let p=false; if(m.boss||Math.random()<.25){S.potions++;p=true}
+  if(b.r!=="G"){S.kills[b.r]++; if(m.boss) S.bosses[b.r]=1}
+  prog("kill");
+  b.rw={xp,g,p}; b.over="win"; b.log.push(`${m.n} yere serildi!`);
+}
+function loseBattle(){
+  const b=ui.battle; const g=Math.min(S.gold,10); S.gold-=g; S.hp=Math.ceil(maxHp()*.3);
+  b.rw={g}; b.over="lose";
+}
+
+/* ----- Düello ----- */
+let tick=null;
+function duelHTML(){
+  const d=ui.duel;
+  if(!d) return `<section class="sec"><p class="eyebrow">Şimşek Düellosu</p><h1 style="font-size:28px">Süreye karşı 5 soru</h1></section>
+    <p class="scene">Arenanın ortasında bir kum saati duruyor. Her soru için 20 saniyen var. Art arda doğru cevaplar kombo yapar.</p>
+    <section class="panel"><div class="reward"><div>Rekor <span>${S.bestDuel}</span> puan</div><div>Doğru başına <span>10</span> + kombo bonusu</div></div>
+    <p class="muted" style="font-size:14.5px">Düelloda can kaybetmezsin. Tüm alanlardan, kademene uygun karışık sorular gelir. Şu anki kademen: <b>${tierInfo().name}</b>.</p></section>
+    <button class="btn wide" data-act="duel-start">Düelloya gir</button>`;
+  if(d.done){
+    return `<section class="sec"><p class="eyebrow">Şimşek Düellosu</p><h1 style="font-size:28px">${d.newBest?"Yeni rekor!":"Düello bitti"}</h1></section>
+    <section class="panel"><div class="big">${d.score}</div><p>${d.correct}/5 doğru · en uzun kombo ${d.maxCombo}</p>
+    <div class="reward"><div><span>+${d.rw.xp}</span> XP</div><div><span>+${d.rw.g}</span> altın</div></div></section>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><button class="btn ghost" data-act="duel-exit">Arenadan çık</button><button class="btn" data-act="duel-start">Tekrar düello</button></div>`;
+  }
+  const q=QB[d.qs[d.i]];
+  let h=`<section class="panel"><div class="spread"><span class="num">Soru ${d.i+1}/5</span><span class="num" style="color:var(--gold)">${d.score} puan${d.combo>1?" · x"+d.combo+" kombo":""}</span></div>
+    <div class="timer ${d.t<=5?"low":""}" id="tbar"><i style="width:${d.t/20*100}%"></i></div>
+    <div class="spread"><span class="muted" style="font-size:13px">Kalan süre</span><span class="num" id="tnum">${d.t} sn</span></div></section>
+    <section class="panel">${qHTML(q,d.st)}</section>`;
+  if(d.st.picked!=null) h+=`<button class="btn wide" data-act="duel-next">${d.i<4?"Sonraki soru":"Sonucu gör"}</button>`;
+  return h;
+}
+function startDuel(){
+  const cap=tierCap(); let src=QB.filter(q=>q.t<=cap); const top=src.filter(q=>q.t===cap); if(top.length>=8) src=shuffle(top).slice(0,3).concat(shuffle(src.filter(q=>q.t<cap)).slice(0,2));
+  const qs=shuffle(src).slice(0,5).map(q=>q.id);
+  ui.duel={qs,i:0,score:0,combo:0,maxCombo:0,correct:0,t:20,st:{order:shuffle([0,1,2,3]),picked:null},done:false};
+  runTimer();
+}
+function runTimer(){
+  clearInterval(tick);
+  tick=setInterval(()=>{
+    const d=ui.duel; if(!d||d.done||d.st.picked!=null){clearInterval(tick);return}
+    d.t--;
+    const bar=document.getElementById("tbar"),num=document.getElementById("tnum");
+    if(bar){bar.firstElementChild.style.width=(d.t/20*100)+"%";bar.classList.toggle("low",d.t<=5)}
+    if(num) num.textContent=d.t+" sn";
+    if(d.t<=0){clearInterval(tick);duelAnswer(-1);render()}
+  },1000);
+}
+function duelAnswer(i){
+  const d=ui.duel,q=QB[d.qs[d.i]],ok=i===q.a; d.st.picked=i; clearInterval(tick);
+  rec(q,ok);
+  if(ok){d.combo++;d.maxCombo=Math.max(d.maxCombo,d.combo);d.correct++;d.score+=10+(d.combo-1)*5+Math.floor(d.t/4)}
+  else d.combo=0;
+  save();
+}
+function duelNext(){
+  const d=ui.duel;
+  if(d.i<4){d.i++;d.t=20;d.st={order:shuffle([0,1,2,3]),picked:null};runTimer();return}
+  d.done=true; d.newBest=d.score>S.bestDuel; if(d.newBest) S.bestDuel=d.score;
+  d.rw={xp:gainXP(Math.round(d.score/2)),g:addGold(d.correct*3)};
+  prog("duel"); save();
+}
+
+/* ----- Kütüphane ----- */
+function libHTML(){
+  if(ui.ls&&ui.ls.mode==="study"&&!ui.ls.here) return lessonHTML();
+  const t=ui.lib.tab;
+  let h=`<section class="sec"><p class="eyebrow">Kütüphane</p><h1 style="font-size:28px">Arşivcinin rafları</h1></section>
+  <div class="tabs" style="grid-template-columns:1fr 1fr 1fr"><button class="${t==="cards"?"on":""}" data-act="lib-tab" data-t="cards">Parşömen <span class="num">${S.cardsSeen.length}/${CARDS.length}</span></button><button class="${t==="lessons"?"on":""}" data-act="lib-tab" data-t="lessons">Dersler <span class="num">${S.lessonsDone.length}/${LESSONS.length}</span></button><button class="${t==="gloss"?"on":""}" data-act="lib-tab" data-t="gloss">Sözlük</button></div>`;
+  if(t==="gloss") return h+`<p class="muted" style="font-size:14.5px">Sınavda en sık geçen ${GLOSS.length} terim, en basit haliyle.</p><section class="panel" style="gap:10px">${GLOSS.map(g=>`<div style="display:grid;gap:2px;padding-bottom:10px;border-bottom:1px solid var(--line)"><b style="font-family:var(--f-display);font-size:17px;color:var(--gold)">${g[0]}</b><span>${g[1]}</span></div>`).join("")}</section>`;
+  if(t==="cards"){
+    const f=ui.lib.f;
+    h+=`<div class="chips">${["all","P","S","B","A","G"].map(k=>`<button class="chip ${f===k?"on":""}" data-act="lib-f" data-f="${k}">${k==="all"?"Tümü":DOM[k].n}</button>`).join("")}</div>`;
+    h+=`<div class="sec">${CARDS.filter(c=>f==="all"||c.d===f).map(c=>{const seen=S.cardsSeen.includes(c.id),open=ui.lib.open==="c"+c.id;
+      return `<button class="card ${open?"":"closed"}" data-act="card" data-id="${c.id}"><div class="spread"><span class="dom dom-${c.d}">${DOM[c.d].n}</span><span class="seen">${seen?"okundu":"yeni · +3 XP"}</span></div><h3>${c.t}</h3><p class="b">${c.b}</p></button>`}).join("")}</div>`;
+  } else {
+    h+=`<p class="muted" style="font-size:14.5px">Dersler temelden ileriye doğru sıralıdır. Günlük görev her gün sıradaki dersi verir, ama istediğin dersi istediğin zaman çalışabilirsin. İlk kez bitirdiğin ders +30 XP verir.</p>`;
+    let stage="";
+    h+=`<div class="sec">${LESSONS.map((L,i)=>{const st=BASIC_KEYS.includes(L.key)?"1. Aşama · Temeller":"2. Aşama · Konu dersleri";const head=st!==stage?`<p class="eyebrow" style="margin-top:6px">${st}</p>`:"";stage=st;return head+`<div class="region"><div class="spread"><span class="dom dom-${L.d}">${i+1}. ${DOM[L.d].n}</span><span class="muted" style="font-size:13px">${S.lessonsDone.includes(L.key)?"tamamlandı ✓":"henüz değil"}</span></div><h3 style="font-size:19px">${L.title}</h3><div class="row"><button class="btn small ghost" data-act="study" data-id="${L.key}">Çalış</button></div></div>`}).join("")}</div>`;
+  }
+  return h;
+}
+
+/* ============ OLAYLAR ============ */
+function render(){
+  if(!S){hdr.hidden=true;nav.hidden=true;app.innerHTML=createHTML();return}
+  hdr.hidden=false;nav.hidden=false;hdr.innerHTML=headerHTML();
+  nav.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.v===ui.view));
+  app.innerHTML=({kamp:campHTML,gorev:questHTML,zindan:dungeonHTML,duello:duelHTML,kutuphane:libHTML})[ui.view]();
+}
+function go(v){
+  if(v===ui.view) {window.scrollTo(0,0);return}
+  ui.view=v; ui.confirmReset=false;
+  if(location.hash!=="#"+v) try{history.replaceState(null,"","#"+v)}catch(e){location.hash=v}
+  render(); window.scrollTo(0,0);
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-act]"); if(!b||b.disabled) return;
+  const a=b.dataset.act; let top=false;
+  switch(a){
+    case "nav": go(b.dataset.v); return;
+    case "cls": ui.cls=b.dataset.k; {const n=document.getElementById("nm").value; render(); document.getElementById("nm").value=n;} return;
+    case "create": {const n=document.getElementById("nm").value.trim()||"İsimsiz Kahraman"; createChar(n,ui.cls); ui.camp="Kamp ateşinin başındasın. Haberci ilk görevini getirdi."; ui.view="kamp"; top=true; break}
+    case "ans": {const i=+b.dataset.i;
+      if(ui.view==="zindan"&&ui.battle) battleAnswer(i);
+      else if(ui.view==="duello"&&ui.duel) duelAnswer(i);
+      else if(ui.ls){ if(ui.ls.step===1) ui.ls.exPick=i; else {const q=QB[ui.ls.qs[ui.ls.qi]];ui.ls.st.picked=i;const ok=i===q.a;if(ok)ui.ls.correct++;rec(q,ok);save()} }
+      break}
+    case "quest-start": startLesson(S.daily.lesson,"quest"); top=true; break;
+    case "study": startLesson(b.dataset.id,"study"); top=true; break;
+    case "study-here": startLesson(b.dataset.id,"study"); ui.ls.here=true; top=true; break;
+    case "ls-next": ui.ls.step++; top=true; break;
+    case "ls-q": if(ui.ls.qi<ui.ls.qs.length-1){ui.ls.qi++;newLsQ()} else {finishLesson();save()} top=true; break;
+    case "ls-close": {const m=ui.ls.mode,here=ui.ls.here; ui.ls=null; if(m==="quest"&&!here){go("kamp");return} top=true; break}
+    case "fight": startBattle(b.dataset.r,!!b.dataset.boss); top=true; break;
+    case "turn": if(!ui.battle.over) nextBattleQ(); top=true; break;
+    case "leave": ui.battle=null; top=true; break;
+    case "hint": {const bt=ui.battle; if(S.hints<1) return; S.hints--; const q=QB[bt.q]; bt.st.hidden=shuffle([0,1,2,3].filter(x=>x!==q.a)).slice(0,2); save(); break}
+    case "drink": if(S.potions>0){S.potions--;S.hp=Math.min(maxHp(),S.hp+40);toast("İksiri içtin: +40 can");save()} break;
+    case "buy": {const k=b.dataset.k,c=k==="potion"?25:15; if(S.gold<c) return; S.gold-=c; if(k==="potion")S.potions++; else S.hints++; toast(k==="potion"?"Can iksiri alındı":"Yarı yarıya parşömeni alındı"); save(); break}
+    case "duel-start": startDuel(); top=true; break;
+    case "duel-next": duelNext(); top=true; break;
+    case "duel-exit": ui.duel=null; top=true; break;
+    case "lib-tab": ui.lib.tab=b.dataset.t; break;
+    case "lib-f": ui.lib.f=b.dataset.f; break;
+    case "card": {const id=+b.dataset.id; ui.lib.open=ui.lib.open==="c"+id?null:"c"+id;
+      if(!S.cardsSeen.includes(id)){S.cardsSeen.push(id);const x=gainXP(3);prog("cards");toast("Parşömen okundu: +"+x+" XP");save()} break}
+    case "reset1": ui.confirmReset=true; break;
+    case "reset0": ui.confirmReset=false; break;
+    case "reset2": try{localStorage.removeItem(KEY)}catch(e){} S=null; ui.battle=ui.duel=ui.ls=null; ui.confirmReset=false; clearInterval(tick); top=true; break;
+  }
+  render(); if(top) window.scrollTo(0,0);
+});
+window.addEventListener("hashchange",()=>{const v=location.hash.slice(1);if(S&&["kamp","gorev","zindan","duello","kutuphane"].includes(v)&&v!==ui.view){ui.view=v;render()}});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&S){const d=S.daily.day;dayCheck();if(d!==S.daily.day)render()}});
+
+(function boot(){
+  const v=location.hash.slice(1);
+  if(["kamp","gorev","zindan","duello","kutuphane"].includes(v)) ui.view=v;
+  if(S&&S.ver!==2){ S.lessonsDone=(S.lessonsDone||[]).map(i=>typeof i==="number"?OLD_KEYS[i]:i).filter(Boolean); S.ver=2; S.daily=null; }
+  if(S){ if(!S.daily) S.daily=newDaily(); dayCheck(); save(); }
+  render();
+})();
+</script>
+</body></html>
