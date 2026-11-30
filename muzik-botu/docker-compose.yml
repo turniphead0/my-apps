@@ -1,0 +1,8 @@
+services:
+  muzik-botu:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      # cookies.txt kullanırsan bu klasöre koy, .env'de YTDLP_COOKIES=/app/veri/cookies.txt yaz
+      - ./veri:/app/veri
